@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__.'/../modules/AiReception/Native/ReceptionAct.php';
 require __DIR__.'/../modules/AiReception/Native/DialogueState.php';
 $s=Modules\AiReception\Native\DialogueState::advance(['intent'=>'cancel','phase'=>'cancelled','booking_id'=>17,'selection'=>['service_id'=>1,'professional_id'=>1,'day'=>'2026-12-04']],['service_id'=>1,'professional_id'=>1,'day'=>'2026-12-07'],'Quiero una nueva cita');
 if($s['intent']!=='book'||$s['booking_id']!==null)throw new RuntimeException('A new booking after cancellation must not retain cancellation intent or old booking identity');

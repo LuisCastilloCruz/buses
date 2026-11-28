@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {localHeadroom} from './ollama.mjs';
+const response=models=>({ok:true,text:async()=>JSON.stringify({models})});
+test('transient read-only health timeout recovers without lowering cold RAM guard',async()=>{let n=0;await localHeadroom('qwen3:1.7b',{fetcher:async url=>{assert.equal(url,'http://127.0.0.1:11434/api/ps');if(++n===1)throw new DOMException('fixture timeout','TimeoutError');return response([])},freeMemory:()=>4*1024**3,delay:async()=>{}});assert.equal(n,2);});
+test('unavailable health stops after three attempts',async()=>{let n=0;await assert.rejects(localHeadroom('qwen3:1.7b',{fetcher:async()=>{n++;throw new TypeError('fixture offline')},delay:async()=>{}}));assert.equal(n,3);});
+test('RAM safeguards are never retried or bypassed',async()=>{for(const [models,ram] of [[[],3.24],[ [{name:'qwen3:1.7b'}],2.29]]){let n=0;await assert.rejects(localHeadroom('qwen3:1.7b',{fetcher:async()=>{n++;return response(models)},freeMemory:()=>ram*1024**3,delay:async()=>{}}),/resource guard/);assert.equal(n,1);}});
+test('invalid health is rejected rather than treated as a loaded model',async()=>{await assert.rejects(localHeadroom('qwen3:1.7b',{fetcher:async()=>({ok:true,text:async()=>'{"models":{}}'}),freeMemory:()=>10*1024**3}),/Invalid local health/);});

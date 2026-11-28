@@ -47,7 +47,7 @@ final class ChannelReception {
      // Pending confirmation survives informational questions; begin() invalidates changed selections.
     }
    }catch(\Symfony\Component\HttpKernel\Exception\HttpExceptionInterface $e){if(isset($call)&&in_array($e->getStatusCode(),[409,422],true))$reply=app(DialogueSession::class)->recoverable();else $reply=['reply'=>'Recepcion humana revisara la solicitud autorizada.','handoff'=>true];}catch(\Throwable $e){$reply=['reply'=>'No se ha confirmado una nueva operacion. Recepcion humana revisara tu solicitud.','handoff'=>true];}
-   $reply=ReceptionReply::present($reply,$text);
+   $reply=ReceptionReply::present($reply,$text,app(AgentSettings::class)->privateConfiguration()['profile']??[]);
    return $db->transaction(function()use($db,$c,$claim,$reply){
     $current=$db->table('aireception_conversations')->where('id',$c->id)->lockForUpdate()->first();
     if($current->status!=='automated' && empty($reply['booking']))$reply=['reply'=>'La conversacion esta en atencion humana.','handoff'=>true];

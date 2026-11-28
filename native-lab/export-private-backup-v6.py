@@ -29,7 +29,7 @@ def main():
    dest=target/('private-'+name);shutil.copy2(source_file,dest)
    if sha(dest)!=sha(source_file):raise ValueError('Private configuration backup mismatch')
    files[dest.name]=sha(dest)
- base='241e4ce8bf38e3447fb2c97fe32cc723aa57af51'
+ base='b91ac53bb7aa35eb027eaf9727ab8cc9a713714a'
  bundle=target/'v7.bundle';git('bundle','create',str(bundle),'HEAD','^'+base)
  git('bundle','verify',str(bundle));files[bundle.name]=sha(bundle)
  report={'commit':git('rev-parse','HEAD'),'base_required':base,'branch':git('branch','--show-current'),'files':files,'database_restore_verified':verified}

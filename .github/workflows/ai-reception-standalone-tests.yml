@@ -9,6 +9,7 @@ on:
       - feature/multifactura-ai-reception-release-candidate-v6
       - feature/multifactura-ollama-universal-v7
       - feature/multifactura-ollama-coherence-v7-1
+      - feature/multifactura-aireception-finish-local
       - feature/multifactura-ollama-quality-v7-2
       - feature/ai-reception-agenda-v1
       - feature/multifactura-native-aireception-odontologia-v3
@@ -17,6 +18,9 @@ on:
       - 'modules/AiReception/**'
       - 'gateway/**'
       - 'app/Auth/**'
+      - 'app/CoreFacturalo/Helpers/Xml/**'
+      - 'app/Models/Tenant/Person.php'
+      - 'app/Http/Controllers/Tenant/PurchaseController.php'
       - 'app/Providers/AuthServiceProvider.php'
       - 'qa/performance/**'
       - 'qa/ai-reception-evaluation/**'
@@ -90,6 +94,7 @@ jobs:
           php native-lab/v71-state-tests.php
           php native-lab/v71-new-request-test.php
           php native-lab/v72-policy-tests.php
+          php native-lab/finish-intent-tests.php
 
   gateway:
     name: Isolated gateway contracts
@@ -101,4 +106,4 @@ jobs:
           node-version: '26'
           package-manager-cache: false
       - name: Test gateway without external providers
-        run: node --test gateway/core.test.mjs gateway/http.test.mjs gateway/concurrency.test.mjs gateway/stress.test.mjs gateway/recovery.test.mjs gateway/provider-failures.test.mjs gateway/ollama.test.mjs gateway/ollama-gateway.test.mjs gateway/inference-jobs.test.mjs gateway/private-worker.test.mjs gateway/v71-recovery.test.mjs
+        run: node --test gateway/local-health.test.mjs gateway/core.test.mjs gateway/http.test.mjs gateway/concurrency.test.mjs gateway/stress.test.mjs gateway/recovery.test.mjs gateway/provider-failures.test.mjs gateway/ollama.test.mjs gateway/ollama-gateway.test.mjs gateway/inference-jobs.test.mjs gateway/private-worker.test.mjs gateway/v71-recovery.test.mjs

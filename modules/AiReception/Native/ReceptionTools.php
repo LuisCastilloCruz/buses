@@ -16,6 +16,7 @@ final class ReceptionTools {
   foreach($this->definitions() as $tool){
    if($tool['name']==='greeting'&&$act!=='greeting'&&trim($text)!=='')continue;
    if($booking&&$act==='change'&&empty($state['booking_id'])&&$tool['name']!=='own_bookings')continue;
+   if($act==='greeting'&&$tool['name']!=='greeting')continue;
    if($act==='staff'&&$tool['name']!=='list_professionals')continue;
    if($act==='human'&&$tool['name']!=='human_handoff')continue;
    if($act==='information'&&$tool['name']!=='business_info')continue;
@@ -29,7 +30,7 @@ final class ReceptionTools {
    if($tool['name']==='prepare_cancellation'&&(($state['intent']??'')!=='cancel'||empty($state['booking_id'])))continue;
    if($tool['name']==='prepare_rescheduling'&&(($state['intent']??'')!=='reschedule'||empty($state['booking_id'])))continue;
 
-   if($booking&&$act==='booking'&&in_array('service_id',$state['explicit_fields']??[],true)){
+   if($booking && (($act==='booking'&&in_array('service_id',$state['explicit_fields']??[],true)) || (in_array($act,['booking','other'],true)&&($state['intent']??'')==='book'&&!empty($state['explicit_fields'])))){
     $next=isset($selection['service_id'],$selection['professional_id'],$selection['day'])?'availability':'clarify_selection';
     if(isset($selection['start'])&&in_array($selection['start'],$state['offered']??[],true))$next='prepare_booking';
     if($tool['name']!==$next)continue;
@@ -66,7 +67,7 @@ final class ReceptionTools {
   if($name==='knowledge_search'){$sources=app(KnowledgeBase::class)->search($arguments['query']);return ['reply'=>$sources?implode("\n",array_map(function($s){return $s['excerpt'].' [Fuente: '.$s['source'].' v'.$s['version'].']';},$sources)):'No dispongo de una fuente verificada. Consulta a recepcion humana.','sources'=>$sources];}
   if(in_array($name,['availability','prepare_booking','prepare_cancellation','prepare_rescheduling'],true)&&!app(DomainRegistry::class)->supportsBookings())return ['reply'=>'Este negocio no tiene una agenda conectada para esa operacion. Te derivo a una persona del equipo.','handoff'=>true];
   $engine=app(EngineFactory::class)->make('aireception');
-  if($name==='list_services'){$rows=$db->table('aireception_services as s')->leftJoin('items as i','i.id','=','s.item_id')->where('s.business_id',$business)->where('s.active',true)->select('s.name','s.duration_minutes','i.sale_unit_price','i.currency_type_id')->limit(20)->get();$lines=[];foreach($rows as $s)$lines[]=$s->name.' ('.$s->duration_minutes.' min)'.($s->sale_unit_price!==null?' / precio de catalogo '.number_format((float)$s->sale_unit_price,2).' '.$s->currency_type_id:' / precio no confirmado');return ['reply'=>$lines?implode("\n",$lines):'No hay servicios habilitados. Consulta a recepcion.'];}
+  if($name==='list_services'){$lines=app(VerifiedCatalog::class)->lines();return ['reply'=>$lines?implode("\n",$lines):'No hay servicios o productos publicados. Puedo ayudarte a consultar con el equipo.'];}
   if($name==='list_professionals'){$names=$db->table('aireception_professionals')->where('business_id',$business)->where('active',true)->pluck('name')->all();return ['reply'=>$names?'Profesionales: '.implode(', ',$names).'.':'No hay profesionales habilitados.'];}
   if($name==='own_bookings'){$rows=$db->table('aireception_bookings')->where('business_id',$business)->where('person_id',$person)->orderByDesc('day')->limit(10)->get();$lines=[];foreach($rows as $b)$lines[]='Cita #'.$b->id.': '.$b->day.' '.$b->start.' / '.ReceptionReply::status($b->status);return ['reply'=>$lines?implode("\n",$lines):'No hay citas para el cliente seleccionado.'];}
   if($name==='availability'){$v=app('validator')->make($arguments,['professional_id'=>'required|integer|min:1','service_id'=>'required|integer|min:1','day'=>'required|date_format:Y-m-d'])->validate();$slots=$engine->availability($actor,$business,(int)$v['professional_id'],(int)$v['service_id'],$v['day']);return ['reply'=>$slots?'Horarios disponibles el '.$v['day'].': '.implode(', ',array_column(array_slice($slots,0,12),'start')).'. El horario se revalida al confirmar.':'No hay horarios disponibles para esa seleccion.','slots'=>$slots];}

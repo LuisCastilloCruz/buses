@@ -35,7 +35,7 @@ final class ConversationCoordinator {
     }
    }
   }catch(\Throwable $e){$reply=['reply'=>'No puedo completar la solicitud automaticamente. La he derivado a recepcion humana; no se ha confirmado ninguna cita.','handoff'=>true];}
-  $reply=ReceptionReply::present($reply,$text);
+  $reply=ReceptionReply::present($reply,$text,app(AgentSettings::class)->privateConfiguration()['profile']??[]);
   $reply['conversation_id']=$turn['conversation_id'];
   $reply=$db->transaction(function()use($db,$turn,$reply){
    $current=$db->table('aireception_conversations')->where('id',$turn['conversation_id'])->lockForUpdate()->first();

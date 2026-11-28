@@ -18,7 +18,7 @@ final class ReceptionAct {
   if(preg_match('/(?:informacion|revisar|mostrar|consultar|ver|conocer).*servici|que servicios|cuales.*servicios|catalogo/',$t))return 'catalogue';
   if(preg_match('/(?:tienen|ofrecen|realizan|hacen|disponen|cuentan con)\b/',$t))return 'service_inquiry';
   if(preg_match('/cancel|reprogram|mover mi cita|cambiar mi cita/',$t))return 'change';
-  if(preg_match('/^(?:hola|buenas|buenos dias|buenas tardes|saludos|buen dia)(?:[,.! ]|$)/',$t)&&!preg_match('/(?:quier|necesit|reserv|agend|servic|precio|con |para |fecha)/',$t))return 'greeting';
+  if(preg_match('/^(?:hola|buenas|buenos dias|buenas tardes|saludos|buen dia)(?:[,.! ]|$)/',$t)&&!preg_match('/(?:quier|necesit|reserv|agend|cita|turno|servic|precio|fecha)/',$t))return 'greeting';
   if(preg_match('/reserv|agend|cita|turno|quiero|quisiera|gustaria|mejor (?:el|con|a las)/',$t)&&!preg_match('/no se|no quiero|no necesito/',$t))return 'booking';
   return 'other';
  }

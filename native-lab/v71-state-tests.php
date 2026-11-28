@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__.'/../modules/AiReception/Native/ReceptionAct.php';
 require __DIR__.'/../modules/AiReception/Native/DialogueState.php';
 use Modules\AiReception\Native\DialogueState as State;
 $n=0;function ok($x,$name){global $n;if(!$x)throw new RuntimeException($name);echo 'PASS '.++$n.' '.$name.PHP_EOL;}
