@@ -11,7 +11,7 @@ final class ChannelReception {
   $actor=(int)config('aireception.channel_actors.'.$business.'.'.$channel->id,0);if(!$actor)return ['state'=>'actor_unconfigured'];
   $user=\App\Models\Tenant\User::find($actor);if(!$user || $user->aireception_suspended)abort(403);$guard=auth('web');$previous=$guard->user();$guard->setUser($user);
   try{
-   foreach(['conversations','calendar','book'] as $level)$access->require('aireception',$level);
+   $access->require('aireception','conversations');
    $claim=$db->transaction(function()use($db,$c,$m){
     $current=$db->table('aireception_conversations')->where('id',$c->id)->lockForUpdate()->first();
     $old=$db->table('aireception_channel_turns')->where('channel_id',$m->channel_id)->where('message_id',$m->message_id)->first();
@@ -42,7 +42,7 @@ final class ChannelReception {
      elseif(config('aireception.ollama_enabled',false))$response=app(LocalResponses::class)->propose($messages,$tools->availableDefinitions($memory,$text,$state,app(DomainRegistry::class)->supportsBookings()),'channel-turn-'.$claim['id']);
      elseif(config('aireception.external_connections_enabled',false))$response=app(BudgetedResponses::class)->propose($messages,$tools->availableDefinitions($memory,$text,$state,app(DomainRegistry::class)->supportsBookings()),'channel-turn-'.$claim['id']);
      else throw new \RuntimeException('Provider disabled.');
-     if(count($response['proposals']??[])!==1)throw new \RuntimeException('Verified tool required.');$call=$response['proposals'][0];if(!in_array($call['name'],array_column($tools->definitions(),'name'),true))throw new \RuntimeException('Unknown tool');if(!DialogueState::permitted($state,$call['name'],$call['arguments'])){$reply=$dialogue->recoverable($state);}else{$reply=$tools->run($call['name'],$call['arguments'],(int)$c->person_id,(int)$c->id);app(ConversationMemory::class)->record((int)$c->id,(int)$c->person_id,$call['name'],$call['arguments']);$dialogue->result((int)$c->id,(int)$c->person_id,$call['name'],$reply);}
+     if(count($response['proposals']??[])!==1)throw new \RuntimeException('Verified tool required.');$call=$response['proposals'][0];if(!in_array($call['name'],array_column($tools->definitions(),'name'),true))throw new \RuntimeException('Unknown tool');if(!in_array($call['name'],array_column($tools->availableDefinitions($memory,$text,$state,app(DomainRegistry::class)->supportsBookings()),'name'),true)||!DialogueState::permitted($state,$call['name'],$call['arguments'])){$reply=$dialogue->recoverable($state);}else{$reply=$tools->run($call['name'],$call['arguments'],(int)$c->person_id,(int)$c->id);app(ConversationMemory::class)->record((int)$c->id,(int)$c->person_id,$call['name'],$call['arguments']);$dialogue->result((int)$c->id,(int)$c->person_id,$call['name'],$reply);}
      if(isset($reply['proposal'])){$p=$reply['proposal'];$code=strtoupper(substr(hash('sha256',$p['confirmation_token']),0,8));$db->table('aireception_pending_confirmations')->updateOrInsert(['conversation_id'=>$c->id],['encrypted_token'=>app('encrypter')->encrypt($p['confirmation_token']),'code'=>$code,'expires_at'=>$p['expires_at'],'actor_id'=>$actor]);unset($reply['proposal']);$reply['reply'].=' Responde exactamente CONFIRMAR '.$code.' antes de 5 minutos.';}
      // Pending confirmation survives informational questions; begin() invalidates changed selections.
     }

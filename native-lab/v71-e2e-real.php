@@ -12,9 +12,9 @@ $c=$db->table('aireception_conversations')->where('channel_id',$channel->id)->wh
 config(['aireception.channel_actors.'.$business.'.'.$channel->id=>1,'aireception.v5_transport_mode'=>'simulated']);
 function incoming($text,$type='text'){
  global $db,$channel,$system,$cid,$sender;$id='v5-'.bin2hex(random_bytes(12));$secret='fixture-signed-secret-v5';
- $settings=app('encrypter')->decrypt($channel->encrypted_settings);$settings['app_secret']=$secret;$settings['waba_id']='99888266';$system->table('aireception_channels')->where('id',$channel->id)->update(['encrypted_settings'=>app('encrypter')->encrypt($settings)]);
+ $settings=app('encrypter')->decrypt($channel->encrypted_settings);$settings['app_secret']=$secret;$settings['waba_id']='99888366';$system->table('aireception_channels')->where('id',$channel->id)->update(['encrypted_settings'=>app('encrypter')->encrypt($settings)]);
  $message=['id'=>$id,'from'=>substr($sender,6),'timestamp'=>(string)time(),'type'=>$type];if($type==='text')$message['text']=['body'=>$text];else $message['audio']=['id'=>'12345678'];
- $raw=json_encode(['object'=>'whatsapp_business_account','entry'=>[['id'=>'99888266','changes'=>[['field'=>'messages','value'=>['metadata'=>['phone_number_id'=>$channel->phone_id],'messages'=>[$message]]]]]]]);
+ $raw=json_encode(['object'=>'whatsapp_business_account','entry'=>[['id'=>'99888366','changes'=>[['field'=>'messages','value'=>['metadata'=>['phone_number_id'=>$channel->phone_id],'messages'=>[$message]]]]]]]);
  $request=Illuminate\Http\Request::create('/internal','POST',[],[],[],['HTTP_X_HUB_SIGNATURE_256'=>'sha256='.hash_hmac('sha256',$raw,$secret)],$raw);
  app(Modules\AiReception\Native\WebhookController::class)->receive($request,$channel->id);$event=$system->table('aireception_webhook_events')->where('channel_id',$channel->id)->where('message_id',$id)->first();
  (new Modules\AiReception\Jobs\ProcessInbound((int)$event->id))->handle();return (int)$db->table('aireception_inbound_messages')->where('channel_id',$channel->id)->where('message_id',$id)->value('id');
@@ -22,7 +22,7 @@ function incoming($text,$type='text'){
 
 if(($argv[3]??'')==='prepare'){echo "Fictional channel and verified identity prepared.\n";exit;}
 $cfg=json_decode(file_get_contents(dirname(__DIR__).'/.native-runtime/ollama-gateway.json'),true);if(!$cfg)throw new RuntimeException('Configure private local gateway after fixture channels exist.');
-config(['aireception.ollama_enabled'=>true,'aireception.gateway_authorized'=>true,'aireception.gateway'=>['client'=>'nativeV7','secret'=>$cfg['keys']['nativeV7']['secret'],'port'=>8900,'node_binary'=>'C:/Program Files/nodejs/node.exe'],'aireception.gateway_channels.'.$business=>(int)$channel->id]);
+config(['aireception.ollama_enabled'=>true,'aireception.gateway_authorized'=>true,'aireception.gateway'=>['client'=>'nativeV7','secret'=>$cfg['keys']['nativeV7']['secret'],'port'=>8901,'node_binary'=>'C:/Program Files/nodejs/node.exe'],'aireception.gateway_channels.'.$business=>(int)$channel->id]);
 $old=$db->table('aireception_agent_settings')->where('id',1)->first();$transcript=[];
 function askReal($text){global $service,$transcript;$mid=incoming($text);$r=$service->process($mid);$transcript[]=['user'=>$text,'reply'=>$r];if(!empty($r['handoff']))throw new RuntimeException('Unexpected handoff; inspect fictional transcript');return [$mid,$r];}
 try{
@@ -47,5 +47,5 @@ check(!config('aireception.external_connections_enabled'),'all external provider
  echo "RESULT $n real Ollama end-to-end assertions; host $host.\n";
 }finally{
  if($old)$db->table('aireception_agent_settings')->where('id',1)->update((array)$old);else $db->table('aireception_agent_settings')->where('id',1)->delete();
- $dir=dirname(__DIR__).'/audit/native-v7-2';if(!is_dir($dir))mkdir($dir,0777,true);file_put_contents($dir.'/E2E_'.$host.'_'.date('Ymd_His').'.json',json_encode(['fictional'=>true,'model'=>'real qwen3:1.7b','assertions'=>$n,'transcript'=>$transcript],JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE));
+ $dir=dirname(__DIR__).'/audit/finish-local';if(!is_dir($dir))mkdir($dir,0777,true);file_put_contents($dir.'/E2E_'.$host.'_'.date('Ymd_His').'.json',json_encode(['fictional'=>true,'model'=>'real qwen3:1.7b','assertions'=>$n,'transcript'=>$transcript],JSON_PRETTY_PRINT|JSON_UNESCAPED_UNICODE));
 }

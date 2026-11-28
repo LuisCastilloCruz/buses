@@ -20,6 +20,7 @@ class CalendarGuard implements \Modules\AiReception\Contracts\CalendarGuard
     {
         $link = $db->table('aireception_professional_links')->where('professional_id', $professional)->first();
         if (!$link) {
+            if(GenericAppointments::enabled($db))return (new GenericAppointments())->permits($db,$business,$professional,$day,$duration,$policy);
             return true;
         }
         if (!isset($this->adapters[$link->domain])) {

@@ -18,7 +18,9 @@ final class DomainRegistry
         $access=app(Access::class);$business=$access->business();
         if(!$access->allows('aireception','calendar')||!$access->allows('aireception','book'))return false;
         $domains=app('db')->connection('tenant')->table('aireception_professional_links as l')->join('aireception_professionals as p','p.id','=','l.professional_id')->where('p.business_id',$business)->where('p.active',true)->pluck('l.domain')->all();
-        return count(array_intersect($domains,array_keys($this->calendars())))>0;
+        if(count(array_intersect($domains,array_keys($this->calendars())))>0)return true;
+        $db=app('db')->connection('tenant');
+        return GenericAppointments::enabled($db)&&$db->table('aireception_professionals as p')->leftJoin('aireception_professional_links as l','l.professional_id','=','p.id')->where('p.business_id',$business)->where('p.active',true)->whereNull('l.professional_id')->exists();
     }
     public function capabilities():array {
         $a=app(Access::class);$a->require('aireception','calendar');$db=app('db')->connection('tenant');$business=$a->business();

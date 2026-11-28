@@ -7,6 +7,7 @@ class Provider extends ServiceProvider
 {
     public function register()
     {
+        $this->app->bind('aireception.domain.generic', GenericAppointments::class);
         $this->app->bind(\Modules\AiReception\ProvidersApi\ResponsesClient::class,function(){return new \Modules\AiReception\ProvidersApi\ResponsesClient(new \Modules\AiReception\ProvidersApi\GatewayTransport());});
     }
     public function boot()

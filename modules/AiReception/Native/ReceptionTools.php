@@ -10,10 +10,14 @@ final class ReceptionTools {
  }
  public function availableDefinitions(array $selection,string $text='',array $state=[],bool $booking=true):array {
   $act=ReceptionAct::kind($text);
+  if($act==='service_inquiry')$act=in_array('service_id',$state['explicit_fields']??[],true)?'catalogue':'knowledge';
   $tools=[];$fields=['service'=>'service_id','professional'=>'professional_id','day'=>'day','time'=>'start'];$missing=[];
   foreach($fields as $field=>$key)if(!isset($selection[$key]))$missing[]=$field;
   foreach($this->definitions() as $tool){
    if($tool['name']==='greeting'&&$act!=='greeting'&&trim($text)!=='')continue;
+   if($booking&&$act==='change'&&empty($state['booking_id'])&&$tool['name']!=='own_bookings')continue;
+   if($act==='staff'&&$tool['name']!=='list_professionals')continue;
+   if($act==='human'&&$tool['name']!=='human_handoff')continue;
    if($act==='information'&&$tool['name']!=='business_info')continue;
    if(preg_match('/^(si|s\x{ed}|ok|dale|de acuerdo)[.!]?$/iu',trim($text))&&$missing){
     $next=$missing===['time']&&empty($state['offered'])?'availability':'clarify_selection';
@@ -21,7 +25,7 @@ final class ReceptionTools {
    }
 
    if($act==='knowledge'&&$tool['name']!=='knowledge_search')continue;
-   if($act==='catalogue'&&!in_array($tool['name'],['list_services','knowledge_search'],true))continue;
+   if($act==='catalogue'&&$tool['name']!=='list_services')continue;
    if($tool['name']==='prepare_cancellation'&&(($state['intent']??'')!=='cancel'||empty($state['booking_id'])))continue;
    if($tool['name']==='prepare_rescheduling'&&(($state['intent']??'')!=='reschedule'||empty($state['booking_id'])))continue;
 
@@ -64,7 +68,7 @@ final class ReceptionTools {
   $engine=app(EngineFactory::class)->make('aireception');
   if($name==='list_services'){$rows=$db->table('aireception_services as s')->leftJoin('items as i','i.id','=','s.item_id')->where('s.business_id',$business)->where('s.active',true)->select('s.name','s.duration_minutes','i.sale_unit_price','i.currency_type_id')->limit(20)->get();$lines=[];foreach($rows as $s)$lines[]=$s->name.' ('.$s->duration_minutes.' min)'.($s->sale_unit_price!==null?' / precio de catalogo '.number_format((float)$s->sale_unit_price,2).' '.$s->currency_type_id:' / precio no confirmado');return ['reply'=>$lines?implode("\n",$lines):'No hay servicios habilitados. Consulta a recepcion.'];}
   if($name==='list_professionals'){$names=$db->table('aireception_professionals')->where('business_id',$business)->where('active',true)->pluck('name')->all();return ['reply'=>$names?'Profesionales: '.implode(', ',$names).'.':'No hay profesionales habilitados.'];}
-  if($name==='own_bookings'){$rows=$db->table('aireception_bookings')->where('business_id',$business)->where('person_id',$person)->orderByDesc('day')->limit(10)->get();$lines=[];foreach($rows as $b)$lines[]='Cita #'.$b->id.': '.$b->day.' '.$b->start.' / '.$b->status;return ['reply'=>$lines?implode("\n",$lines):'No hay citas para el cliente seleccionado.'];}
+  if($name==='own_bookings'){$rows=$db->table('aireception_bookings')->where('business_id',$business)->where('person_id',$person)->orderByDesc('day')->limit(10)->get();$lines=[];foreach($rows as $b)$lines[]='Cita #'.$b->id.': '.$b->day.' '.$b->start.' / '.ReceptionReply::status($b->status);return ['reply'=>$lines?implode("\n",$lines):'No hay citas para el cliente seleccionado.'];}
   if($name==='availability'){$v=app('validator')->make($arguments,['professional_id'=>'required|integer|min:1','service_id'=>'required|integer|min:1','day'=>'required|date_format:Y-m-d'])->validate();$slots=$engine->availability($actor,$business,(int)$v['professional_id'],(int)$v['service_id'],$v['day']);return ['reply'=>$slots?'Horarios disponibles el '.$v['day'].': '.implode(', ',array_column(array_slice($slots,0,12),'start')).'. El horario se revalida al confirmar.':'No hay horarios disponibles para esa seleccion.','slots'=>$slots];}
   if(in_array($name,['prepare_cancellation','prepare_rescheduling'],true)){$action=$name==='prepare_cancellation'?'cancel':'reschedule';$proposal=app(BookingProposals::class)->prepareChange($action,$person,$arguments);$booking=$db->table('aireception_bookings')->where('business_id',$business)->where('person_id',$person)->where('id',$arguments['booking_id'])->first();if(!$booking)abort(409);$detail=$action==='reschedule'?' al '.$arguments['day'].' a las '.$arguments['start']:' del '.$booking->day.' a las '.$booking->start;return ['reply'=>'Solicitud de '.($action==='cancel'?'cancelacion':'reprogramacion').' para cita #'.$arguments['booking_id'].$detail.'. Requiere confirmacion explicita; aun no se ha modificado.','proposal'=>$proposal];}
   $proposal=app(BookingProposals::class)->prepare($arguments+['person_id'=>$person]);$serviceName=$db->table('aireception_services')->where('business_id',$business)->where('id',$arguments['service_id'])->value('name');$professionalName=$db->table('aireception_professionals')->where('business_id',$business)->where('id',$arguments['professional_id'])->value('name');if(!$serviceName||!$professionalName)abort(409);return ['reply'=>'Propuesta: '.$serviceName.' con '.$professionalName.' para '.$proposal['proposal']['day'].' a las '.$proposal['proposal']['start'].'. Aun no esta reservada. Confirma explicitamente para guardarla.','proposal'=>$proposal];
