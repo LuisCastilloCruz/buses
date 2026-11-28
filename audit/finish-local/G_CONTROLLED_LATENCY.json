@@ -1,0 +1,33 @@
+{
+  "scope": "Same100 conversational turns; real Ollama, synthetic backend. No backup/restore during controlled repeat; background Windows activity uncontrolled.",
+  "turns": 100,
+  "controlled_correct": 100,
+  "before": {
+    "p50_ms": 1312.42,
+    "p95_ms": 2663.98,
+    "p99_ms": 6077.67,
+    "median_tokens_per_second": 65.3
+  },
+  "after_during_backup_activity": {
+    "p50_ms": 1447.97,
+    "p95_ms": 2626.19,
+    "p99_ms": 7237.02,
+    "median_tokens_per_second": 66.21
+  },
+  "controlled_after": {
+    "p50_ms": 1528.97,
+    "p95_ms": 2857.69,
+    "p99_ms": 10716.94,
+    "median_tokens_per_second": 54.18
+  },
+  "gpu_observation": {
+    "temperature_c": 65,
+    "memory_mib": 1721,
+    "sm_clock_mhz": 1395,
+    "memory_clock_mhz": 3500,
+    "power_w": 28.1,
+    "utilization_percent": 56
+  },
+  "single_client_target_p95_ms": 20000,
+  "target_passed": true
+}

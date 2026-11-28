@@ -18,12 +18,15 @@ final class LocalResponses {
   $hash=hash('sha256',json_encode(['actor'=>(int)auth('web')->id(),'payload'=>$payload]));// Local inference has a call quota, never an invented USD price.
   $entry=$db->transaction(function()use($db,$business,$period,$key,$hash,$plan,$configuration){
    $db->table('companies')->orderBy('id')->lockForUpdate()->first();
-   $old=$db->table('aireception_local_usage')->where('business_id',$business)->where('period',$period)->where('request_key',$key)->first();
-   if($old){if(!hash_equals($old->request_hash,$hash))abort(409,'Idempotencia incompatible.');if($old->state==='settled' && $old->encrypted_response)return ['replay'=>app('encrypter')->decrypt($old->encrypted_response)];abort(409,'Inferencia pendiente de conciliacion.');}
+   // Request identity survives the billing period; the company lock serializes claims.
+   $old=$db->table('aireception_local_usage')->where('business_id',$business)->where('request_key',$key)->orderBy('id')->first();
+   if($old){if(!hash_equals($old->request_hash,$hash))abort(409,'Idempotencia incompatible.');if($old->state==='settled' && $old->encrypted_response)return ['replay'=>app('encrypter')->decrypt($old->encrypted_response)];if($old->state==='pending')return ['id'=>$old->id,'recovering'=>true];abort(409,'Inferencia pendiente de conciliacion.');}
    if($db->table('aireception_local_usage')->where('business_id',$business)->where('period',$period)->count()>=(int)$plan->message_limit)abort(409,'Cuota local agotada; atencion humana.');
    $now=date('Y-m-d H:i:s');return ['id'=>$db->table('aireception_local_usage')->insertGetId(['business_id'=>$business,'period'=>$period,'request_key'=>$key,'request_hash'=>$hash,'model'=>$configuration['model'],'state'=>'pending','created_at'=>$now,'updated_at'=>$now])];
   },3);
   if(isset($entry['replay']))return $entry['replay'];
+  // Retry only the identical authenticated gateway request. Its durable ledger returns
+  // completed results or rejects uncertain work; PHP never retries a provider directly.
   $r=$this->transport->request('POST','ar://ollama',['headers'=>['X-AR-Request-Key'=>$key],'json'=>$payload]);
   if($r->getStatusCode()!==200)throw new \RuntimeException('Inferencia local no disponible.');
   $body=(string)$r->getBody();if(strlen($body)>262144)throw new \RuntimeException('Respuesta demasiado grande.');$response=json_decode($body,true);

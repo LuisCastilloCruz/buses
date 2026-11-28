@@ -1,0 +1,59 @@
+{
+  "request_sha256": "c85e408cc667131d17f96733e950324b4947487ead6b840fec8c60b200942adb",
+  "business_writes": false,
+  "result": {
+    "proposals": [
+      {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2027-01-09"
+        }
+      }
+    ],
+    "unverified_text": "",
+    "usage": {
+      "input_tokens": 1142,
+      "output_tokens": 31
+    },
+    "metrics": {
+      "elapsed_ms": 10397.3285,
+      "load_ms": 6684.4934,
+      "generation_ms": 624.319,
+      "tokens_per_second": 49.654103110749475
+    }
+  },
+  "original_failure": {
+    "suite": "finish-validation-20261128-183707",
+    "tenant": "tattoo",
+    "passed_before_failure": 15,
+    "failed_assertion": "availability inquiry never creates an appointment",
+    "ledger_state": "unknown",
+    "cause": "NOT_IDENTIFIED: previous gateway did not retain sanitized exception category"
+  },
+  "diagnostic_replay": {
+    "exact_input_hash_verified": true,
+    "operation_execution": false,
+    "result": "availability proposal only; no database booking created"
+  },
+  "resolution": "Resource admission is now explicitly deferred before inference, gateway quota released, stable idempotency retained. Native pending quota row remains a single reservation. Errors after provider I/O remain unknown. Native lab uses keep_alive=0 with unchanged memory/context guards. Full E2E repeat in progress.",
+  "unit_checks": {
+    "local_gateway": 5,
+    "provider_resource_TLS_combined": 14,
+    "gateway_HTTP_concurrency_recovery": 31,
+    "overlap_note": "The 5 local gateway checks are included in the combined14; do not sum them twice."
+  },
+  "reproduction": {
+    "suite": "finish-validation-20261128-185009",
+    "tenant": "tattoo",
+    "request": "channel-turn-161",
+    "gateway_code": "resource_guard",
+    "provider_io": "not_started",
+    "assertions_before_failure": 15
+  },
+  "tests_after_fix": {
+    "related_gateway_resource_recovery_tests": 19,
+    "passed": 19
+  }
+}

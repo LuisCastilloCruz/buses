@@ -1,0 +1,32 @@
+{
+  "real_ollama": true,
+  "real_authenticated_gateway": true,
+  "real_mysql": true,
+  "loss_injected_after_gateway_response": true,
+  "same_result_hash": true,
+  "gateway_http_requests": 2,
+  "native_quota_rows": 1,
+  "cross_month_replay": true,
+  "changed_payload_rejected": true,
+  "gateway_ledger_verification": {
+    "state": "completed",
+    "attempts": 1,
+    "rows": 1,
+    "duplicate_inference": false
+  },
+  "request_key": "live-recovery-a3ea2fd99d5048cf",
+  "business": 2,
+  "channel": 1,
+  "usage": {
+    "input_tokens": 326,
+    "output_tokens": 16
+  },
+  "metrics": {
+    "elapsed_ms": 7860.501699999906,
+    "load_ms": 6655.9949,
+    "generation_ms": 250.729,
+    "tokens_per_second": 63.81391861332355
+  },
+  "mysql_fixture_rolled_back": true,
+  "booking_writes": false
+}

@@ -1,0 +1,33 @@
+{
+  "commit": "e5d5ec16c75f49980f894ae7932bf753584e480c",
+  "database": "isolated MySQL13329, fictional dental tenant, transaction rolled back",
+  "provider": "mock ledger; no inference or external traffic",
+  "failures": [
+    {
+      "case": "lost acknowledgement after gateway persisted response",
+      "actual": "HTTP409 Inferencia pendiente de conciliacion",
+      "expected": "replay original gateway result, one inference, one quota record"
+    },
+    {
+      "case": "same key across billing month boundary",
+      "actual": {
+        "inferences": 2,
+        "quota_rows": 2
+      },
+      "expected": {
+        "inferences": 1,
+        "quota_rows": 1
+      }
+    }
+  ],
+  "fixtures": {
+    "native-local-recovery.php": {
+      "sha256": "065c7d3ed67f87b4ed406bedb8bfc9ce981c0ee8c372f06ab8d01821c5a2320e",
+      "source": "<?php\r\nrequire __DIR__.'/../native-lab/test-bootstrap.php';\r\nuse Modules\\AiReception\\Native\\AgentSettings;\r\nuse Modules\\AiReception\\Native\\LocalResponses;\r\nclass LostAckLedgerFixture {\r\n public $calls=0;public $inferences=0;private $ledger=[];\r\n public function request($method,$url,$options){\r\n  if($url!=='ar://ollama')throw new RuntimeException('Unexpected external destination');\r\n  $this->calls++;$key=$options['headers']['X-AR-Request-Key'];$hash=hash('sha256',json_encode($options['json']));\r\n  if(isset($this->ledger[$key])){if($this->ledger[$key][0]!==$hash)throw new RuntimeException('Payload changed');return new GuzzleHttp\\Psr7\\Response(200,[],$this->ledger[$key][1]);}\r\n  $this->inferences++;$body=json_encode(['proposals'=>[['name'=>'list_services','arguments'=>[]]],'usage'=>['input_tokens'=>20,'output_tokens'=>5]]);$this->ledger[$key]=[$hash,$body];\r\n  throw new RuntimeException('Simulated connection loss AFTER gateway persisted result');\r\n }\r\n}\r\n$db->beginTransaction();\r\ntry{\r\n config(['aireception.ollama_enabled'=>true]);app(AgentSettings::class)->save(['enabled'=>true,'mode'=>'local','model'=>'qwen3:1.7b','max_output_tokens'=>256]);\r\n $transport=new LostAckLedgerFixture;$service=new LocalResponses($transport);$key='recover-native-'.bin2hex(random_bytes(8));$messages=[['role'=>'user','content'=>'Catalogo ficticio']];$tools=app(Modules\\AiReception\\Native\\ReceptionTools::class)->definitions();\r\n try{$service->propose($messages,$tools,$key);throw new LogicException('Expected lost response');}catch(RuntimeException $e){if($e->getMessage()!=='Simulated connection loss AFTER gateway persisted result')throw $e;}\r\n if($db->table('aireception_local_usage')->where('request_key',$key)->value('state')!=='pending')throw new LogicException('Missing recovery record');\r\n $result=$service->propose($messages,$tools,$key);\r\n if($transport->inferences!==1||$transport->calls!==2||$db->table('aireception_local_usage')->where('request_key',$key)->count()!==1||$db->table('aireception_local_usage')->where('request_key',$key)->value('state')!=='settled')throw new LogicException('Recovery duplicated inference or budget');\r\n echo \"PASS native response recovered from gateway ledger without duplicate inference or quota\\n\";\r\n}finally{$db->rollBack();}\r\n"
+    },
+    "native-local-month.php": {
+      "sha256": "e8373b316227af284c6223bce17bbffcbc54faef8a30460b08cb86c69066e3ad",
+      "source": "<?php\r\nrequire __DIR__.'/../native-lab/test-bootstrap.php';\r\nclass MonthLedgerFixture {\r\n public $calls=0;\r\n public function request($method,$url,$options){$this->calls++;return new GuzzleHttp\\Psr7\\Response(200,[],json_encode(['proposals'=>[['name'=>'list_services','arguments'=>[]]],'usage'=>['input_tokens'=>20,'output_tokens'=>5]]));}\r\n}\r\n$db->beginTransaction();try{\r\n config(['aireception.ollama_enabled'=>true]);app(Modules\\AiReception\\Native\\AgentSettings::class)->save(['enabled'=>true,'mode'=>'local','model'=>'qwen3:1.7b','max_output_tokens'=>256]);\r\n $transport=new MonthLedgerFixture;$s=new Modules\\AiReception\\Native\\LocalResponses($transport);$key='month-native-'.bin2hex(random_bytes(8));$messages=[['role'=>'user','content'=>'Catalogo ficticio']];$tools=app(Modules\\AiReception\\Native\\ReceptionTools::class)->definitions();\r\n $a=$s->propose($messages,$tools,$key);$db->table('aireception_local_usage')->where('request_key',$key)->update(['period'=>'2000-01']);$b=$s->propose($messages,$tools,$key);$rows=$db->table('aireception_local_usage')->where('request_key',$key)->count();\r\n echo json_encode(['inferences'=>$transport->calls,'quota_rows'=>$rows,'same_response'=>$a===$b]).PHP_EOL;\r\n if($transport->calls!==1||$rows!==1)throw new RuntimeException('Cross-month retry duplicated inference and quota ledger');\r\n echo \"PASS idempotency survives billing month boundary\\n\";\r\n}finally{$db->rollBack();}\r\n"
+    }
+  }
+}
