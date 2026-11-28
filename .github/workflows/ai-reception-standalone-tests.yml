@@ -19,6 +19,9 @@ on:
       - 'gateway/**'
       - 'app/Auth/**'
       - 'app/CoreFacturalo/Helpers/Xml/**'
+      - 'app/CoreFacturalo/WS/Reader/**'
+      - 'app/CoreFacturalo/WS/Signed/**'
+      - 'modules/ApiPeruDev/Helpers/CdrRead.php'
       - 'app/Models/Tenant/Person.php'
       - 'app/Http/Controllers/Tenant/PurchaseController.php'
       - 'app/Providers/AuthServiceProvider.php'
@@ -97,6 +100,8 @@ jobs:
           php native-lab/finish-intent-tests.php
           php native-lab/finish-ambiguous-change-test.php
           php native-lab/finish-policy-question-tests.php
+          php qa/ai-reception-evaluation/topic-regression.php
+          php qa/ai-reception-evaluation/profile-form-regression.php
           php native-lab/finish-http-boundary-tests.php
 
   gateway:
@@ -104,9 +109,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Ephemeral localhost TLS certificate fixture
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: openssl
+          coverage: none
       - uses: actions/setup-node@v7
         with:
           node-version: '26'
           package-manager-cache: false
       - name: Test gateway without external providers
-        run: node --test gateway/local-health.test.mjs gateway/core.test.mjs gateway/http.test.mjs gateway/concurrency.test.mjs gateway/stress.test.mjs gateway/recovery.test.mjs gateway/provider-failures.test.mjs gateway/ollama.test.mjs gateway/ollama-gateway.test.mjs gateway/inference-jobs.test.mjs gateway/private-worker.test.mjs gateway/v71-recovery.test.mjs
+        run: node --test gateway/private-worker-tls.test.mjs qa/ai-reception-evaluation/fixture-response.test.mjs gateway/local-health.test.mjs gateway/core.test.mjs gateway/http.test.mjs gateway/concurrency.test.mjs gateway/stress.test.mjs gateway/recovery.test.mjs gateway/provider-failures.test.mjs gateway/ollama.test.mjs gateway/ollama-gateway.test.mjs gateway/inference-jobs.test.mjs gateway/private-worker.test.mjs gateway/v71-recovery.test.mjs

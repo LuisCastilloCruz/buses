@@ -28,8 +28,8 @@ class CdrRead
     public function getCdrData($xmlContent)
     {
         try {
-            $doc = new \DOMDocument();
-            $doc->loadXML($xmlContent);
+            $doc = \App\CoreFacturalo\Helpers\Xml\SafeXml::document((string) $xmlContent);
+            if (!$doc) { throw new \InvalidArgumentException('Invalid or unsafe CDR XML.'); }
             $xpath = new \DOMXPath($doc);
             $xpath->registerNamespace('x', $doc->documentElement->namespaceURI);
 

@@ -43,8 +43,8 @@ class DomCdrReader
      */
     private function getXpath($xmlContent)
     {
-        $doc = new \DOMDocument();
-        $doc->loadXML($xmlContent);
+        $doc = \App\CoreFacturalo\Helpers\Xml\SafeXml::document((string) $xmlContent);
+        if (!$doc) { throw new \InvalidArgumentException('Invalid or unsafe CDR XML.'); }
         $xpt = new \DOMXPath($doc);
         $xpt->registerNamespace('x', $doc->documentElement->namespaceURI);
 

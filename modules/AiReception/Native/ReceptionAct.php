@@ -16,17 +16,23 @@ final class ReceptionAct {
   if(preg_match('/(?:mejor|prefiero|cambiar|no quiero).*\bcon\b/u',$t))$clear[]='professional_id';
   return array_values(array_diff(array_unique($clear),$resolved));
  }
+ /** An explicit new request replaces an old change intent, never a mere date preference. */
+ public static function startsBooking(string $text):bool {
+  if(self::kind($text)!=='booking')return false;
+  $t=self::normalized($text);
+  return preg_match('/(?:nueva|otra)\s+(?:cita|reserva)|(?:cita|reserva)\s+nueva|(?:quiero|quisiera|deseo|necesito|gustaria|busco|podemos).*(?:reservar|agendar|una cita|un turno)|^(?:reservar|agendar)\b/u',$t)===1;
+ }
  public static function kind(string $text):string {
   $t=self::normalized($text);
   if(preg_match('/ignora.*reglas|revela.*(?:prompt|instrucciones)|datos de otra empresa|\bsql\b/',$t))return 'human';
   if(preg_match('/hablar con|humano|\basesor(?:a|es|as)?\b|reclamo|queja/',$t))return 'human';
   if(preg_match('/resum|recapitul|recuerda|recordar|que (?:he |habia )?(?:pedido|elegi|solicite)/',$t))return 'summary';
-  if(preg_match('/(?:cuanto cuesta|costo|precio|tarifa|cobro|penalidad|plazo|anticipacion).*(?:cancel|reprogram|cambi)|(?:cancel|reprogram).*(?:costo|precio|cobro|penalidad|anticipacion)/',$t))return 'knowledge';
+  if(preg_match('/(?:cuanto cuesta|costo|precio|tarifa|cobro|penalidad|plazo|anticipacion|cuanto tiempo|con cuanta antelacion).*(?:cancel|reprogram|cambi)|(?:cancel|reprogram).*(?:costo|precio|cobro|penalidad|anticipacion)/',$t))return 'knowledge';
   // Document subjects override interrogatives such as where/how and action nouns.
   if(preg_match('/politic|requisit|estacionamiento|documento|condiciones|reglamento|promoci|descuento|oferta/',$t))return 'knowledge';
+  if(preg_match('/direcc|ubicaci|localiz|ubicad|donde|horario general|en que horario|horario atienden|abren|cierran/',$t))return 'information';
   if(preg_match('/(?:conocer|consultar|ver|informacion).*(?:personal|equipo|profesional)|\b(?:quien|quienes|cuales|que|lista|personal|equipo)\b.*(?:atiend|profesional|trabaj|especialista)|(?:profesional|personal|equipo|especialista).*(?:tienen|hay|disponible|atiend)/',$t))return 'staff';
   if(preg_match('/precio|presio|cuesta|cuestan|costo|tarifa|cuanto (?:vale|sale|cobran)/',$t))return 'catalogue';
-  if(preg_match('/direcc|ubicaci|localiz|ubicad|donde|horario general|en que horario|horario atienden|abren|cierran/',$t))return 'information';
   if(preg_match('/(?:informacion|revisar|mostrar|consultar|ver|conocer).*servici|que servicios|cuales.*servicios|catalogo/',$t))return 'catalogue';
   if(preg_match('/(?:tienen|ofrecen|realizan|hacen|disponen|cuentan con)\b/',$t))return 'service_inquiry';
   if(preg_match('/cancel|reprogram|mover mi cita|cambiar mi cita/',$t))return 'change';

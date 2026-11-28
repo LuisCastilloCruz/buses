@@ -299,8 +299,8 @@ class XmlSigned
      */
     private function getDocXml($content)
     {
-        $doc = new \DOMDocument();
-        $doc->loadXML($content);
+        $doc = \App\CoreFacturalo\Helpers\Xml\SafeXml::document((string) $content);
+        if (!$doc) { throw new \InvalidArgumentException('Invalid or unsafe signature XML.'); }
 
         return $doc;
     }

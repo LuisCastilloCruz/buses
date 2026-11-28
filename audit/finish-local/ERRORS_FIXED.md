@@ -11,3 +11,21 @@ B scored480/500 (96%), but dental and Tattoo44/50 (88%); not accepted. Informati
 
 ## Fourth company local mapping
 The gateway channel was added but the application's private tenant/channel map was not. Sync now persists both while preserving activation state. Native E2E and live HTTP integration must be repeated before marking verified.
+
+
+## D: horario, plazo y nueva solicitud
+
+D independiente completo: 475/500 (95%), minimo por giro 94%. Se conservaron 25 fallos. Regla de personal capturaba preguntas de horario; consulta temporal de cancelacion se interpretaba como accion; una peticion nueva podia conservar cancelacion anterior. Reproduccion deterministica: 6 fallos en 9 controles. Correccion: precedencia del tema informativo y transicion explicita de nueva reserva que revoca identidad/token antiguos, sin alterar una simple preferencia durante reprogramacion. Reintento: 9/9; regresiones de estado, perfil y permisos aprobadas. Repeticion real D en curso, no contabilizar aun como aprobada.
+
+## Formulario nativo completo
+
+Chrome y HTTP reprodujeron HTTP422 al guardar el agente. Laravel convierte campos vacios en null; el validador de perfil solo admitia cadenas. Ahora solo los textos opcionales conocidos normalizan null a cadena vacia. Enums, arrays, campos desconocidos y secretos siguen rechazados. Prueba5/5, perfil14controles y flujo Chrome7controles con reserva real aprobados. MySQL verifico cita, consumo de Ollama y auditoria. El primer fallo de Chrome fue ademas un selector del test que enviaba logout: se corrigio el selector al formulario del modo, sin cambiar autenticacion.
+
+## Lectores XML adicionales
+
+Reproduccion: seis fallos en doce controles de CDR/formato/firma (DTD aceptado y errores no controlados). Se reutilizo SafeXml en DomCdrReader, ApiPeruDev CdrRead, XmlFormat y entrada de XmlSigned. Reintento12/12 y suite XML previa8/8. Firma no fiscal real con certificado efimero:3/3 (verificacion, alteracion rechazada, DTD rechazado). Ningun certificado historico utilizado, ninguna llamada SUNAT. Esto no elimina los avisos de dependencias ni certifica todos los formatos fiscales.
+
+
+## Worker privado: cobertura de transporte real local
+
+Se agrego una prueba de HTTPS real en loopback con certificado efimero fijado, usando el cliente privado y el handler real del gateway. Comprueba rechazo de certificado no confiable y tenant ajeno, idempotencia de enqueue, cierre de conexion, reapertura del almacenamiento cifrado y envio del resultado persistido sin repetir inferencia. Aprobada. El proveedor de esta prueba es simulado; no acredita VPS real ni despliegue.

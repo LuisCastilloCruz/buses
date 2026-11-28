@@ -12,7 +12,7 @@ final class DialogueState {
   $changed=false;foreach(['service_id','professional_id','day','start'] as $key)if(($state['selection'][$key]??null)!==($selection[$key]??null))$changed=true;
   if($changed){$state['pending']=null;$state['phase']='collecting';foreach(['service_id','professional_id','day'] as $key)if(($state['selection'][$key]??null)!==($selection[$key]??null)){$state['offered']=[];break;}}
   $state['selection']=$selection;if(preg_match('/^(no|mejor no|ya no)\b/iu',trim($text))){$state['pending']=null;$state['offered']=[];$state['phase']='clarification';}
-  $newBooking=preg_match('/(?:nueva|otra)\s+(?:cita|reserva)|(?:cita|reserva)\s+nueva/iu',$text)===1;
+  $newBooking=ReceptionAct::startsBooking($text);
   if($newBooking){$state['intent']='book';$state['booking_id']=null;$state['pending']=null;$state['offered']=[];$state['phase']='collecting';}
   $act=ReceptionAct::kind($text);
   // Information about a change is not a request to change an existing booking.
