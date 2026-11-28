@@ -1,0 +1,35 @@
+{
+  "isolated_renderer": true,
+  "global_vendor_changed": false,
+  "production_pdf_switched": false,
+  "cases": [
+    {
+      "php": "7.4",
+      "original_template_rendered": true,
+      "verified_pdf_facts": 3,
+      "sha256": "27a15e40ed9debc57d0c221c6c03c82497c48c59cd5ca43da1ea0d2ed09ee20a"
+    },
+    {
+      "php": "8.3",
+      "original_template_rendered": true,
+      "verified_pdf_facts": 3,
+      "sha256": "bf45fe8038c7636aaa38c95891a091a592d8cd14bd07b99a6229c3eac97be052"
+    },
+    {
+      "case": "unsupported-paper",
+      "rejected": true
+    },
+    {
+      "case": "forbidden-option",
+      "rejected": true
+    },
+    {
+      "case": "oversized-input",
+      "rejected": true
+    },
+    {
+      "case": "invalid-html-type",
+      "rejected": true
+    }
+  ]
+}

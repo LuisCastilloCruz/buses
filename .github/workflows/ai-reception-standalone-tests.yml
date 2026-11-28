@@ -28,6 +28,7 @@ on:
       - 'qa/performance/**'
       - 'qa/regressions/**'
       - 'qa/recovery/**'
+      - 'compatibility/pdf-modern/**'
       - 'qa/ai-reception-evaluation/**'
       - 'audit/native-v7-1/**'
       - 'audit/native-v7-2/**'
@@ -126,3 +127,26 @@ jobs:
           package-manager-cache: false
       - name: Test gateway without external providers
         run: node --test gateway/resource-guard.test.mjs gateway/private-worker-tls.test.mjs qa/ai-reception-evaluation/fixture-response.test.mjs gateway/local-health.test.mjs gateway/core.test.mjs gateway/http.test.mjs gateway/concurrency.test.mjs gateway/stress.test.mjs gateway/recovery.test.mjs gateway/provider-failures.test.mjs gateway/ollama.test.mjs gateway/ollama-gateway.test.mjs gateway/inference-jobs.test.mjs gateway/private-worker.test.mjs gateway/v71-recovery.test.mjs
+
+  isolated-pdf:
+    name: Isolated PDF PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.3']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          extensions: dom, mbstring, gd
+      - name: Install only isolated PDF lock, no application update
+        run: composer install --working-dir=compatibility/pdf-modern --no-dev --no-plugins --no-scripts --prefer-dist --no-interaction
+      - name: Audit isolated PDF dependencies
+        run: composer audit --working-dir=compatibility/pdf-modern --locked --no-dev --no-plugins
+      - name: Ephemeral configuration without databases or credentials
+        run: python compatibility/pdf-modern/init-ci.py
+      - name: Render captured fictional original template and reject invalid contracts
+        run: python compatibility/pdf-modern/verify-cli.py --php php

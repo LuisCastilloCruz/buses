@@ -1,0 +1,2014 @@
+{
+  "executed_at": "2026-11-28T21:33:04.270219+00:00",
+  "tool": "Composer2.9.4,PHP8.3.30, audit --locked --no-dev --no-plugins",
+  "result": {
+    "advisories": {
+      "binarytorch/larecipe": [
+        {
+          "advisoryId": "PKSA-9rk6-2q3x-vpcm",
+          "packageName": "binarytorch/larecipe",
+          "affectedVersions": "<2.8.1",
+          "title": "LaRecipe is vulnerable to Server-Side Template Injection attacks",
+          "cve": "CVE-2025-53833",
+          "link": "https://github.com/advisories/GHSA-jv7x-xhv2-p5v2",
+          "reportedAt": "2025-07-14T21:22:01+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-jv7x-xhv2-p5v2"
+            }
+          ],
+          "severity": "critical"
+        }
+      ],
+      "dompdf/dompdf": [
+        {
+          "advisoryId": "PKSA-cv56-2228-pzr6",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<3.1.6",
+          "title": "Dompdf: Embedded SVG images can leak existence of files and directories within the filesystem",
+          "cve": "CVE-2026-59943",
+          "link": "https://github.com/advisories/GHSA-j8qw-6jw8-r297",
+          "reportedAt": "2026-07-22T22:52:44+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-j8qw-6jw8-r297"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-6r8f-nxsb-67bq",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<3.1.6",
+          "title": "Dompdf: Denial of Service (DoS) via Resource Exhaustion using Oversized Image Bitmaps",
+          "cve": "CVE-2026-59942",
+          "link": "https://github.com/advisories/GHSA-f5gf-2cj8-52g2",
+          "reportedAt": "2026-07-22T22:51:40+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-f5gf-2cj8-52g2"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-gh7h-hhy4-byg7",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<3.1.6",
+          "title": "Dompdf: Uncontrolled resource consumption based on declared BMP dimensions",
+          "cve": "CVE-2026-59941",
+          "link": "https://github.com/advisories/GHSA-8hg6-c449-896m",
+          "reportedAt": "2026-07-22T22:50:34+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-8hg6-c449-896m"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-mwt3-h9tv-kx78",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<3.1.6",
+          "title": "Dompdf: Local file read due to improper file path validation in SVG images encoded as data-URI",
+          "cve": "CVE-2026-56722",
+          "link": "https://github.com/advisories/GHSA-cx96-42px-69fm",
+          "reportedAt": "2026-07-22T21:30:01+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-cx96-42px-69fm"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-hp6n-n4kz-21wk",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<3.1.6",
+          "title": "Dompdf: File existence oracle via font-face stylesheet declaration",
+          "cve": "CVE-2026-55555",
+          "link": "https://github.com/advisories/GHSA-7x2p-4jvh-6384",
+          "reportedAt": "2026-07-22T21:07:07+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-7x2p-4jvh-6384"
+            }
+          ],
+          "severity": "low"
+        },
+        {
+          "advisoryId": "PKSA-mckv-s5hg-868k",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<3.1.6",
+          "title": "Dompdf: Chroot Validation Bypass",
+          "cve": "CVE-2026-55554",
+          "link": "https://github.com/advisories/GHSA-wvh6-f5jh-8gw4",
+          "reportedAt": "2026-07-22T21:06:48+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-wvh6-f5jh-8gw4"
+            }
+          ],
+          "severity": "low"
+        },
+        {
+          "advisoryId": "PKSA-qstp-ffwg-8hp6",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<2.0.0",
+          "title": "Improper Restriction of XML External Entity Reference in dompdf/dompdf",
+          "cve": "CVE-2021-3902",
+          "link": "https://github.com/advisories/GHSA-3vjh-xrhf-v9xh",
+          "reportedAt": "2024-11-15T12:31:44+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-3vjh-xrhf-v9xh"
+            }
+          ],
+          "severity": "critical"
+        },
+        {
+          "advisoryId": "PKSA-5vz3-q51h-7mg4",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<2.0.0",
+          "title": "Deserialization of Untrusted Data in dompdf/dompdf",
+          "cve": "CVE-2021-3838",
+          "link": "https://github.com/advisories/GHSA-577p-7j7h-2jgf",
+          "reportedAt": "2024-11-15T12:31:44+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-577p-7j7h-2jgf"
+            }
+          ],
+          "severity": "critical"
+        },
+        {
+          "advisoryId": "PKSA-7ztm-rpt3-qqzk",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<2.0.4",
+          "title": "Denial of service caused by infinite recursion when parsing SVG images",
+          "cve": "CVE-2023-50262",
+          "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-50262",
+          "reportedAt": "2023-12-12T09:17:00+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "dompdf/dompdf/CVE-2023-50262.yaml"
+            },
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-3qx2-6f78-w2j2"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-4jrs-y99s-q8j6",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<2.0.2",
+          "title": "Dompdf vulnerable to URI validation failure on SVG parsing",
+          "cve": "CVE-2023-23924",
+          "link": "https://github.com/advisories/GHSA-3cw5-7cxw-v5qg",
+          "reportedAt": "2023-01-31T14:30:00+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "dompdf/dompdf/CVE-2023-23924.yaml"
+            },
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-3cw5-7cxw-v5qg"
+            }
+          ],
+          "severity": "critical"
+        },
+        {
+          "advisoryId": "PKSA-hbk6-2vfz-8f8n",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<2.0.1",
+          "title": "Remote file inclusion",
+          "cve": "CVE-2022-41343",
+          "link": "https://github.com/advisories/GHSA-6x28-7h8c-chx4",
+          "reportedAt": "2022-09-22T13:54:00+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "dompdf/dompdf/CVE-2022-41343.yaml"
+            },
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-6x28-7h8c-chx4"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-kj9c-tr41-t8mj",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<2.0.0",
+          "title": "Dompdf before v2.0.0 vulnerable to chroot check bypass",
+          "cve": "CVE-2022-2400",
+          "link": "https://github.com/advisories/GHSA-5qj8-6xxj-hp9h",
+          "reportedAt": "2022-07-19T00:00:26+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-5qj8-6xxj-hp9h"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-872h-8556-2chm",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<2.0.0",
+          "title": "Server-Side Request Forgery in dompdf/dompdf",
+          "cve": "CVE-2022-0085",
+          "link": "https://github.com/advisories/GHSA-pf6p-25r2-fx45",
+          "reportedAt": "2022-06-23T13:55:00+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "dompdf/dompdf/CVE-2022-0085.yaml"
+            },
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-pf6p-25r2-fx45"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-99tj-gg5v-4g74",
+          "packageName": "dompdf/dompdf",
+          "affectedVersions": "<1.2.1",
+          "title": "Remote code injection via remote fonts",
+          "cve": "CVE-2022-28368",
+          "link": "https://github.com/advisories/GHSA-x752-qjv4-c4hc",
+          "reportedAt": "2022-03-24T13:59:00+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "dompdf/dompdf/CVE-2022-28368.yaml"
+            },
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-x752-qjv4-c4hc"
+            }
+          ],
+          "severity": "critical"
+        }
+      ],
+      "guzzlehttp/guzzle": [
+        {
+          "advisoryId": "PKSA-gcrk-3vtt-1r14",
+          "packageName": "guzzlehttp/guzzle",
+          "affectedVersions": ">=8.0.0,<8.0.1|<7.15.2",
+          "title": "Guzzle: Noncanonical host can bypass host-based checks",
+          "cve": "CVE-2026-69246",
+          "link": "https://github.com/advisories/GHSA-v5mv-p594-2x33",
+          "reportedAt": "2026-08-03T21:07:26+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-v5mv-p594-2x33"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-cnw1-2ytm-cgr8",
+          "packageName": "guzzlehttp/guzzle",
+          "affectedVersions": ">=8.0.0,<8.0.1|<7.15.2",
+          "title": "Guzzle: Noncanonical cookie domain keeps subdomain scope",
+          "cve": "CVE-2026-69245",
+          "link": "https://github.com/advisories/GHSA-f7vp-7xgx-4w4r",
+          "reportedAt": "2026-08-03T21:05:26+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-f7vp-7xgx-4w4r"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-fy2t-3c5f-827y",
+          "packageName": "guzzlehttp/guzzle",
+          "affectedVersions": "<7.15.1",
+          "title": "Guzzle: URI fragments disclosed in redirect Referer headers",
+          "cve": "CVE-2026-67354",
+          "link": "https://github.com/advisories/GHSA-h95v-h523-3mw8",
+          "reportedAt": "2026-07-20T23:28:36+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-h95v-h523-3mw8"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-qxvb-2bpp-dnk6",
+          "packageName": "guzzlehttp/guzzle",
+          "affectedVersions": "<7.15.1",
+          "title": "Guzzle: Host-only cookie scope is not preserved",
+          "cve": "CVE-2026-67355",
+          "link": "https://github.com/advisories/GHSA-wm3w-8rrp-j577",
+          "reportedAt": "2026-07-20T23:27:49+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-wm3w-8rrp-j577"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-bbs6-q5q9-f3t4",
+          "packageName": "guzzlehttp/guzzle",
+          "affectedVersions": "<7.15.1",
+          "title": "Guzzle: Unbounded response cookies risk denial of service",
+          "cve": "CVE-2026-67353",
+          "link": "https://github.com/advisories/GHSA-f283-ghqc-fg79",
+          "reportedAt": "2026-07-20T23:27:02+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-f283-ghqc-fg79"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-bcdd-5xc7-gwfb",
+          "packageName": "guzzlehttp/guzzle",
+          "affectedVersions": "<7.12.3",
+          "title": "Guzzle: Cookie Disclosure and Injection via IP-Address Domains",
+          "cve": "CVE-2026-59883",
+          "link": "https://github.com/advisories/GHSA-g446-98w2-8p5w",
+          "reportedAt": "2026-07-20T22:00:09+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-g446-98w2-8p5w"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-pwsk-hy21-4gby",
+          "packageName": "guzzlehttp/guzzle",
+          "affectedVersions": "<7.14.2",
+          "title": "Guzzle: Proxy-Authorization headers can be sent to origin servers",
+          "cve": "CVE-2026-67339",
+          "link": "https://github.com/advisories/GHSA-94pj-82f3-465w",
+          "reportedAt": "2026-07-20T21:46:02+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-94pj-82f3-465w"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-93qv-9n9h-6k6p",
+          "packageName": "guzzlehttp/guzzle",
+          "affectedVersions": "<7.12.1",
+          "title": "Dot-only cookie domains match all hosts",
+          "cve": "CVE-2026-55767",
+          "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-cwxw-98qj-8qjx",
+          "reportedAt": "2026-06-18T14:12:49+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-cwxw-98qj-8qjx"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "guzzlehttp/guzzle/CVE-2026-55767.yaml"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-k22t-f949-t9g6",
+          "packageName": "guzzlehttp/guzzle",
+          "affectedVersions": "<7.12.1",
+          "title": "Silent HTTPS proxy downgrade to cleartext",
+          "cve": "CVE-2026-55568",
+          "link": "https://github.com/guzzle/guzzle/security/advisories/GHSA-wpwq-4j6v-78m3",
+          "reportedAt": "2026-06-18T14:12:49+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-wpwq-4j6v-78m3"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "guzzlehttp/guzzle/CVE-2026-55568.yaml"
+            }
+          ],
+          "severity": "medium"
+        }
+      ],
+      "guzzlehttp/psr7": [
+        {
+          "advisoryId": "PKSA-vznr-tgp9-fd7d",
+          "packageName": "guzzlehttp/psr7",
+          "affectedVersions": "<2.12.3",
+          "title": "guzzlehttp/psr7: Host Confusion via Weak URI Host Validation",
+          "cve": "CVE-2026-59882",
+          "link": "https://github.com/advisories/GHSA-c2w2-prh8-qm98",
+          "reportedAt": "2026-07-21T18:35:25+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-c2w2-prh8-qm98"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-7qs6-zvnz-h66r",
+          "packageName": "guzzlehttp/psr7",
+          "affectedVersions": "<2.12.1",
+          "title": "CRLF injection in HTTP start-line serialization",
+          "cve": "CVE-2026-55766",
+          "link": "https://github.com/guzzle/psr7/security/advisories/GHSA-vm85-hxw5-5432",
+          "reportedAt": "2026-06-18T09:49:37+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-vm85-hxw5-5432"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "guzzlehttp/psr7/CVE-2026-55766.yaml"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-gm5x-j3mz-71n9",
+          "packageName": "guzzlehttp/psr7",
+          "affectedVersions": "<2.10.2",
+          "title": "CRLF injection via URI host component",
+          "cve": "CVE-2026-49214",
+          "link": "https://github.com/guzzle/psr7/security/advisories/GHSA-hq7v-mx3g-29hw",
+          "reportedAt": "2026-05-25T22:58:15+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-hq7v-mx3g-29hw"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "guzzlehttp/psr7/CVE-2026-49214.yaml"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-jj5t-2zs1-dcfm",
+          "packageName": "guzzlehttp/psr7",
+          "affectedVersions": "<2.10.2",
+          "title": "Host confusion via authority reinterpretation",
+          "cve": "CVE-2026-48998",
+          "link": "https://github.com/guzzle/psr7/security/advisories/GHSA-34xg-wgjx-8xph",
+          "reportedAt": "2026-05-25T22:58:15+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-34xg-wgjx-8xph"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "guzzlehttp/psr7/CVE-2026-48998.yaml"
+            }
+          ],
+          "severity": "medium"
+        }
+      ],
+      "laravel/framework": [
+        {
+          "advisoryId": "PKSA-yxbx-3c9s-cjt9",
+          "packageName": "laravel/framework",
+          "affectedVersions": ">=13.0.0,<13.40.0|<12.71.0",
+          "title": "Laravel: Task Output Injection - Concurrency Process",
+          "cve": "CVE-2026-128083",
+          "link": "https://github.com/advisories/GHSA-63hm-g96r-2m2q",
+          "reportedAt": "2026-11-13T18:54:31+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-63hm-g96r-2m2q"
+            }
+          ],
+          "severity": "low"
+        },
+        {
+          "advisoryId": "PKSA-b41t-wbzk-9q51",
+          "packageName": "laravel/framework",
+          "affectedVersions": "<10.50.4|>=11.0.0,<11.56.1|>=12.0.0,<12.68.0|>=13.0.0,<13.27.0",
+          "title": "Laravel TokenGuard authentication bypass through non-string API credentials",
+          "cve": "CVE-2026-114509",
+          "link": "https://github.com/advisories/GHSA-f9x3-7vq9-cph6",
+          "reportedAt": "2026-10-23T21:50:27+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-f9x3-7vq9-cph6"
+            }
+          ],
+          "severity": "critical"
+        },
+        {
+          "advisoryId": "PKSA-d5tc-s1qs-h781",
+          "packageName": "laravel/framework",
+          "affectedVersions": ">=13.0.0,<13.30.0|<12.69.0",
+          "title": "Laravel: XSS in Debug Page Information",
+          "cve": "CVE-2026-102279",
+          "link": "https://github.com/advisories/GHSA-jh5r-qr3c-85q8",
+          "reportedAt": "2026-09-29T18:24:25+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-jh5r-qr3c-85q8"
+            }
+          ],
+          "severity": "low"
+        },
+        {
+          "advisoryId": "PKSA-m5cs-t1y6-qpcs",
+          "packageName": "laravel/framework",
+          "affectedVersions": "<12.61.1|>=13.0.0,<13.12.0",
+          "title": "Laravel Framework: Temporary Signed URL Path Confusion",
+          "cve": null,
+          "link": "https://github.com/advisories/GHSA-crmm-hgp2-wgrp",
+          "reportedAt": "2026-06-17T13:54:13+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-crmm-hgp2-wgrp"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-3r5d-mb8f-1qw9",
+          "packageName": "laravel/framework",
+          "affectedVersions": "<12.60.0|>=13.0.0,<=13.9.0",
+          "title": "Laravel Framework: CRLF injection in default email rule ",
+          "cve": null,
+          "link": "https://github.com/advisories/GHSA-5vg9-5847-vvmq",
+          "reportedAt": "2026-06-17T13:53:44+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-5vg9-5847-vvmq"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-8qx3-n5y5-vvnd",
+          "packageName": "laravel/framework",
+          "affectedVersions": "<10.48.29|>=11.0.0,<11.44.1|>=12.0.0,<12.1.1",
+          "title": "Laravel has a File Validation Bypass",
+          "cve": "CVE-2025-27515",
+          "link": "https://github.com/advisories/GHSA-78fx-h6xr-vch4",
+          "reportedAt": "2025-03-05T19:09:39+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-78fx-h6xr-vch4"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-w7xr-vk7n-rstm",
+          "packageName": "laravel/framework",
+          "affectedVersions": "<6.20.45|>=7.0.0,<7.30.7|>=8.0.0,<8.83.28|>=9.0.0,<9.52.17|>=10.0.0,<10.48.23|>=11.0.0,<11.31.0",
+          "title": "Laravel environment manipulation via query string",
+          "cve": "CVE-2024-52301",
+          "link": "https://github.com/advisories/GHSA-gv7v-rgg6-548h",
+          "reportedAt": "2024-11-12T15:29:00+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-gv7v-rgg6-548h"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "laravel/framework/CVE-2024-52301.yaml"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-dpt9-7cmv-dk65",
+          "packageName": "laravel/framework",
+          "affectedVersions": ">=5.7.0,<6.20.44",
+          "title": "Laravel Framework Deserialization Vulnerability",
+          "cve": "CVE-2019-9081",
+          "link": "https://github.com/advisories/GHSA-pfg4-p438-p874",
+          "reportedAt": "2022-05-14T01:31:22+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-pfg4-p438-p874"
+            }
+          ],
+          "severity": "critical"
+        },
+        {
+          "advisoryId": "PKSA-17kp-jm2n-vxzz",
+          "packageName": "laravel/framework",
+          "affectedVersions": "<5.8.17",
+          "title": "OS Command Injection in Laravel Framework",
+          "cve": "CVE-2020-19316",
+          "link": "https://github.com/advisories/GHSA-w2pm-r78h-4m7v",
+          "reportedAt": "2022-01-06T23:13:42+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-w2pm-r78h-4m7v"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-7ywf-hktb-jkn9",
+          "packageName": "laravel/framework",
+          "affectedVersions": ">=7.0.0,<7.24.0|<6.18.35",
+          "title": "Improper Input Validation in Laravel",
+          "cve": "CVE-2020-24941",
+          "link": "https://github.com/advisories/GHSA-w68r-5p45-5rqp",
+          "reportedAt": "2021-05-06T18:54:20+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-w68r-5p45-5rqp"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-njrm-6dtg-m2pc",
+          "packageName": "laravel/framework",
+          "affectedVersions": "<6.20.42|>=7.0.0,<7.30.6|>=8.0.0,<8.75.0",
+          "title": "Possible cross-site scripting (XSS) vulnerability in the Blade templating engine",
+          "cve": "CVE-2021-43808",
+          "link": "https://github.com/laravel/framework/security/advisories/GHSA-66hf-2p6w-jqfw",
+          "reportedAt": "2021-01-01T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-66hf-2p6w-jqfw"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "laravel/framework/CVE-2021-43808.yaml"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-nrj3-r2wg-yt8b",
+          "packageName": "laravel/framework",
+          "affectedVersions": ">=4.1.0,<=4.1.99999|>=4.2.0,<=4.2.99999|>=5.0.0,<=5.0.99999|>=5.1.0,<=5.1.99999|>=5.2.0,<=5.2.99999|>=5.3.0,<=5.3.99999|>=5.4.0,<=5.4.99999|>=5.5.0,<=5.5.49|>=5.6.0,<=5.6.99999|>=5.7.0,<=5.7.99999|>=5.8.0,<=5.8.99999|>=6.0.0,<6.18.31|>=7.0.0,<7.22.4",
+          "title": "RCE vulnerability in \"cookie\" session driver",
+          "cve": null,
+          "link": "https://blog.laravel.com/laravel-cookie-security-releases",
+          "reportedAt": "2020-07-27T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-vr95-p7q6-8m9q"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "laravel/framework/2020-07-27-1.yaml"
+            }
+          ],
+          "severity": "medium"
+        }
+      ],
+      "league/commonmark": [
+        {
+          "advisoryId": "PKSA-m2dq-1fhr-29b1",
+          "packageName": "league/commonmark",
+          "affectedVersions": ">=1.3.0,<=2.10.1",
+          "title": "league/commonmark: DisallowedRawHtml bypassed when a disallowed tag name ends the raw-HTML literal",
+          "cve": null,
+          "link": "https://github.com/advisories/GHSA-97jj-33gv-5xf9",
+          "reportedAt": "2026-09-30T15:36:33+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-97jj-33gv-5xf9"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-zyf5-hrxv-hrd7",
+          "packageName": "league/commonmark",
+          "affectedVersions": ">=1.5.0,<2.10.0",
+          "title": "league/commonmark: Denial of service via distinctly-named attributes in the Attributes extension",
+          "cve": null,
+          "link": "https://github.com/advisories/GHSA-8rr7-cvq3-gmfh",
+          "reportedAt": "2026-09-01T20:28:40+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-8rr7-cvq3-gmfh"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-nv44-1b4d-6gjg",
+          "packageName": "league/commonmark",
+          "affectedVersions": ">=1.5.0,<2.9.1",
+          "title": "league/commonmark: Denial of service in the SmartPunct and Attributes extensions",
+          "cve": null,
+          "link": "https://github.com/advisories/GHSA-jjv6-8j6v-6j52",
+          "reportedAt": "2026-09-01T20:21:45+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-jjv6-8j6v-6j52"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-9q1p-3s19-bp1q",
+          "packageName": "league/commonmark",
+          "affectedVersions": ">=0.6.0,<2.9.1",
+          "title": "league/commonmark: Denial of service via crafted code fences, reference links, and emphasis delimiters",
+          "cve": null,
+          "link": "https://github.com/advisories/GHSA-j8pm-gj4c-rq4x",
+          "reportedAt": "2026-09-01T20:17:59+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-j8pm-gj4c-rq4x"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-1q6p-sqkj-8mmj",
+          "packageName": "league/commonmark",
+          "affectedVersions": ">=1.5.0,<2.9.0",
+          "title": "league/commonmark:  Denial of service via duplicate footnote definitions",
+          "cve": null,
+          "link": "https://github.com/advisories/GHSA-jfm3-95jq-q3rf",
+          "reportedAt": "2026-08-06T20:40:53+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-jfm3-95jq-q3rf"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-mc58-w91n-f5gv",
+          "packageName": "league/commonmark",
+          "affectedVersions": ">=1.5.0,<2.9.0",
+          "title": "league/commonmark: Denial of service via adjacent inline attribute blocks",
+          "cve": null,
+          "link": "https://github.com/advisories/GHSA-g2gp-3wwq-f4ph",
+          "reportedAt": "2026-08-06T20:39:52+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-g2gp-3wwq-f4ph"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-t21r-vtr5-3mdz",
+          "packageName": "league/commonmark",
+          "affectedVersions": ">=0.6.0,<2.9.0",
+          "title": "league/commonmark: Quadratic-time denial of service when parsing crafted Markdown",
+          "cve": "CVE-2026-71488",
+          "link": "https://github.com/advisories/GHSA-2q4p-g7hv-5rgv",
+          "reportedAt": "2026-08-06T20:37:20+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-2q4p-g7hv-5rgv"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-scnn-p8mm-jbft",
+          "packageName": "league/commonmark",
+          "affectedVersions": ">=1.5.0,<=2.8.3",
+          "title": "league/commonmark: AttributesExtension href/src unsafe-link filter bypass via embedded control bytes",
+          "cve": "CVE-2026-71478",
+          "link": "https://github.com/advisories/GHSA-29pj-957v-52mc",
+          "reportedAt": "2026-08-06T20:30:39+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-29pj-957v-52mc"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-rqc2-tcc6-nc79",
+          "packageName": "league/commonmark",
+          "affectedVersions": ">=1.5.0,<2.7.0",
+          "title": "league/commonmark contains a XSS vulnerability in Attributes extension",
+          "cve": "CVE-2025-46734",
+          "link": "https://github.com/advisories/GHSA-3527-qv2q-pfvx",
+          "reportedAt": "2025-05-05T20:40:36+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-3527-qv2q-pfvx"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-fndg-qryc-dyc9",
+          "packageName": "league/commonmark",
+          "affectedVersions": "<2.6.0",
+          "title": "league/commonmark's quadratic complexity bugs may lead to a denial of service",
+          "cve": null,
+          "link": "https://github.com/advisories/GHSA-c2pc-g5qf-rfrf",
+          "reportedAt": "2024-12-09T20:42:07+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-c2pc-g5qf-rfrf"
+            }
+          ],
+          "severity": "high"
+        }
+      ],
+      "league/flysystem": [
+        {
+          "advisoryId": "PKSA-w9tt-7782-78jx",
+          "packageName": "league/flysystem",
+          "affectedVersions": "<=3.35.2",
+          "title": "Flysystem: WhitespacePathNormalizer's control-character (CorruptedPathDetected) check is bypassed by malformed UTF-8 in the path, affecting every adapter",
+          "cve": "CVE-2026-102601",
+          "link": "https://github.com/advisories/GHSA-cxf4-7mrp-vvpr",
+          "reportedAt": "2026-09-29T18:10:14+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-cxf4-7mrp-vvpr"
+            }
+          ],
+          "severity": "low"
+        }
+      ],
+      "maatwebsite/excel": [
+        {
+          "advisoryId": "PKSA-xgss-dh88-nswy",
+          "packageName": "maatwebsite/excel",
+          "affectedVersions": ">=3.1.8,<3.1.70",
+          "title": "Laravel Excel writes exports outside the configured filesystem disk when given a caller-controlled path",
+          "cve": "CVE-2026-84374",
+          "link": "https://github.com/advisories/GHSA-c7r6-vx3h-w5g2",
+          "reportedAt": "2026-09-08T20:40:47+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-c7r6-vx3h-w5g2"
+            }
+          ],
+          "severity": "high"
+        }
+      ],
+      "nesbot/carbon": [
+        {
+          "advisoryId": "PKSA-csyb-yc4p-mnbs",
+          "packageName": "nesbot/carbon",
+          "affectedVersions": "<2.72.6|>=3.0.0,<3.8.4",
+          "title": "Carbon has an arbitrary file include via unvalidated input passed to Carbon::setLocale",
+          "cve": "CVE-2025-22145",
+          "link": "https://github.com/advisories/GHSA-j3f9-p6hm-5w6q",
+          "reportedAt": "2025-01-08T21:03:28+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-j3f9-p6hm-5w6q"
+            }
+          ],
+          "severity": "medium"
+        }
+      ],
+      "phenx/php-svg-lib": [
+        {
+          "advisoryId": "PKSA-qsyb-3psh-f1t3",
+          "packageName": "phenx/php-svg-lib",
+          "affectedVersions": "<0.5.2",
+          "title": "Dompdf's usage of vulnerable version of phenx/php-svg-lib leads to restriction bypass and potential RCE",
+          "cve": null,
+          "link": "https://github.com/advisories/GHSA-97m3-52wr-xvv2",
+          "reportedAt": "2024-02-22T18:15:41+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-97m3-52wr-xvv2"
+            }
+          ],
+          "severity": "critical"
+        },
+        {
+          "advisoryId": "PKSA-3dsp-r6t7-8xmz",
+          "packageName": "phenx/php-svg-lib",
+          "affectedVersions": "<0.5.2",
+          "title": "php-svg-lib lacks path validation on font through SVG inline styles ",
+          "cve": "CVE-2024-25117",
+          "link": "https://github.com/advisories/GHSA-f3qr-qr4x-j273",
+          "reportedAt": "2024-02-21T18:04:16+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-f3qr-qr4x-j273"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-cwpj-dtf9-6fg1",
+          "packageName": "phenx/php-svg-lib",
+          "affectedVersions": "<0.5.1",
+          "title": "Denial of service caused by infinite recursion when parsing SVG document",
+          "cve": "CVE-2023-50251",
+          "link": "https://github.com/advisories/GHSA-ff5x-7qg5-vwf2",
+          "reportedAt": "2023-12-13T13:32:21+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-ff5x-7qg5-vwf2"
+            }
+          ],
+          "severity": "medium"
+        }
+      ],
+      "phpoffice/phpspreadsheet": [
+        {
+          "advisoryId": "PKSA-r15m-kszr-8n8q",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.6|>=2.0.0,<=2.1.18|>=2.2.0,<=2.4.7|>=3.3.0,<=3.10.7|>=4.0.0,<=5.9.0",
+          "title": "PhpSpreadsheet: SSRF whitelist bypass via unre-validated HTTP redirect in Drawing::setPath external image loading",
+          "cve": "CVE-2026-108360",
+          "link": "https://github.com/advisories/GHSA-2phh-27fw-q4gc",
+          "reportedAt": "2026-10-27T15:38:39+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-2phh-27fw-q4gc"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-dxd5-wy68-pq29",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.6|>=2.0.0,<=2.1.18|>=2.2.0,<=2.4.7|>=3.3.0,<=3.10.7|>=4.0.0,<=5.9.0",
+          "title": "PhpSpreadsheet ODS Reader: Unbounded number-rows-repeated → CPU & Memory Exhaustion (DoS)",
+          "cve": "CVE-2026-108359",
+          "link": "https://github.com/advisories/GHSA-j2w7-387v-m2rq",
+          "reportedAt": "2026-10-27T15:38:33+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-j2w7-387v-m2rq"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-96jv-mtjg-g2v8",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.6|>=2.0.0,<=2.1.18|>=2.2.0,<=2.4.7|>=3.3.0,<=3.10.7|>=4.0.0,<=5.9.0",
+          "title": "PhpSpreadsheet: XmlScanner Bypass via ISO-2022 Escape Sequences Allows XXE and Denial of Service",
+          "cve": "CVE-2026-108358",
+          "link": "https://github.com/advisories/GHSA-3x94-m842-937c",
+          "reportedAt": "2026-10-27T15:38:28+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-3x94-m842-937c"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-r22k-87hv-mfk4",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.5|>=2.0.0,<=2.1.17|>=2.2.0,<=2.4.6|>=3.3.0,<=3.10.6|>=4.0.0,<=5.8.0",
+          "title": "PHPSpreadsheet: XLS/OLE sector-chain self-loop causes memory exhaustion",
+          "cve": "CVE-2026-59933",
+          "link": "https://github.com/advisories/GHSA-xh5m-36r6-47m3",
+          "reportedAt": "2026-07-23T15:01:50+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-xh5m-36r6-47m3"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-m9cr-9614-rsf7",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.5|>=2.0.0,<=2.1.17|>=2.2.0,<=2.4.6|>=3.3.0,<=3.10.6|>=4.0.0,<=5.8.0",
+          "title": "PHPSpreadsheet: Gnumeric reader unbounded gzip expansion causes memory exhaustion",
+          "cve": "CVE-2026-59932",
+          "link": "https://github.com/advisories/GHSA-2mrg-gjxq-2gvr",
+          "reportedAt": "2026-07-23T15:00:17+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-2mrg-gjxq-2gvr"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-dqzt-yst9-1w9y",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.5|>=2.0.0,<=2.1.17|>=2.2.0,<=2.4.6|>=3.3.0,<=3.10.6|>=4.0.0,<=5.8.0",
+          "title": "PHPSpreadsheet: SSRF bypass via HTTP redirect in WEBSERVICE() domain whitelist",
+          "cve": "CVE-2026-59931",
+          "link": "https://github.com/advisories/GHSA-6hq5-7373-42rg",
+          "reportedAt": "2026-07-23T14:55:48+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-6hq5-7373-42rg"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-x678-4z45-v3d5",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.4",
+          "title": "PHPSpreadsheet has a patch bypass for CVE-2026-34084 ",
+          "cve": "CVE-2026-45034",
+          "link": "https://github.com/advisories/GHSA-87m4-826x-3crx",
+          "reportedAt": "2026-06-08T23:00:14+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-87m4-826x-3crx"
+            }
+          ],
+          "severity": "critical"
+        },
+        {
+          "advisoryId": "PKSA-gz3f-3cz3-3wsw",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.3|>=2.0.0,<=2.1.15|>=2.2.0,<=2.4.4|>=3.3.0,<=3.10.4|>=4.0.0,<=5.6.0",
+          "title": "PhpSpreadsheet has CPU Denial of Service via Unbounded Row Number in XLSX Row Dimensions",
+          "cve": "CVE-2026-40902",
+          "link": "https://github.com/advisories/GHSA-7c6m-4442-2x6m",
+          "reportedAt": "2026-04-29T20:24:13+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-7c6m-4442-2x6m"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-x13r-n4wc-4gcr",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.5|>=2.0.0,<=2.1.15|>=2.2.0,<=2.4.4|>=3.3.0,<=3.10.4|>=4.0.0,<=5.6.0",
+          "title": "PhpSpreadsheet has CPU Denial of Service via Unbounded Row Index in SpreadsheetML XML Reader",
+          "cve": "CVE-2026-40863",
+          "link": "https://github.com/advisories/GHSA-84wq-86v6-x5j6",
+          "reportedAt": "2026-04-29T20:23:27+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-84wq-86v6-x5j6"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-8cfg-tzhf-fr83",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.2|>=2.0.0,<=2.1.14|>=2.2.0,<=2.4.3|>=3.3.0,<=3.10.3|>=4.0.0,<=5.5.0",
+          "title": "PhpSpreadsheet has SSRF/RCE in IOFactory::load when $filename is user controlled",
+          "cve": "CVE-2026-34084",
+          "link": "https://github.com/advisories/GHSA-q4q6-r8wh-5cgh",
+          "reportedAt": "2026-04-29T20:22:30+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-q4q6-r8wh-5cgh"
+            }
+          ],
+          "severity": "critical"
+        },
+        {
+          "advisoryId": "PKSA-hznc-gbby-6w16",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.3|>=2.0.0,<=2.1.15|>=2.2.0,<=2.4.4|>=3.3.0,<=3.10.4|>=4.0.0,<=5.6.0",
+          "title": "PhpSpreadsheet has XSS via number format code with @ text placeholder bypasses htmlspecialchars in HTML writer",
+          "cve": "CVE-2026-40296",
+          "link": "https://github.com/advisories/GHSA-hrmw-qprp-wgmc",
+          "reportedAt": "2026-04-28T22:57:13+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-hrmw-qprp-wgmc"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-jtdk-dcr5-f11n",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<=1.30.3|>=2.0.0,<=2.1.15|>=2.2.0,<=2.4.4|>=3.3.0,<=3.10.4|>=4.0.0,<=5.6.0",
+          "title": "PhpSpreadsheet has XSS via NumberFormat @ Text Substitution in HTML Writer",
+          "cve": "CVE-2026-35453",
+          "link": "https://github.com/advisories/GHSA-6wpp-88cp-7q68",
+          "reportedAt": "2026-04-28T22:50:31+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-6wpp-88cp-7q68"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-64jn-3d9t-gncx",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<1.30.0|>=2.0.0,<2.1.0|>=2.1.0,<2.1.12|>=2.2.0,<2.3.0|>=2.3.0,<2.4.0|>=3.0.0,<3.10.0|>=4.0.0,<5.0.0",
+          "title": "PhpSpreadsheet vulnerable to SSRF when reading and displaying a processed HTML document in the browser",
+          "cve": "CVE-2025-54370",
+          "link": "https://github.com/PHPOffice/PhpSpreadsheet/security/advisories/GHSA-rx7m-68vc-ppxh",
+          "reportedAt": "2025-08-03T01:06:00+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-rx7m-68vc-ppxh"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "phpoffice/phpspreadsheet/CVE-2025-54370.yaml"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-8b16-mcgz-h4cz",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.0.0,<2.1.8|>=2.2.0,<2.3.7|<1.29.9|>=3.0.0,<3.9.0",
+          "title": "PhpSpreadsheet allows bypassing of XSS sanitizer using the javascript protocol and special characters",
+          "cve": "CVE-2025-23210",
+          "link": "https://github.com/advisories/GHSA-r57h-547h-w24f",
+          "reportedAt": "2025-02-03T15:39:31+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-r57h-547h-w24f"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-s99r-9yxm-hjvt",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.2.0,<2.3.6|>=2.0.0,<2.1.7|<1.29.8|>=3.0.0,<3.8.0",
+          "title": "Cross-Site Scripting (XSS) vulnerability in generateNavigation() function in PhpSpreadsheet",
+          "cve": "CVE-2025-22131",
+          "link": "https://github.com/advisories/GHSA-79xx-vf93-p7cx",
+          "reportedAt": "2025-01-21T21:09:13+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-79xx-vf93-p7cx"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-7jd6-nb49-bz4v",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.2.0,<=2.3.4|>=2.0.0,<=2.1.5|<=1.29.6|>=3.0.0,<3.7.0",
+          "title": "PhpSpreadsheet allows bypass XSS sanitizer using the javascript protocol and special characters",
+          "cve": "CVE-2024-56412",
+          "link": "https://github.com/advisories/GHSA-q9jv-mm3r-j47r",
+          "reportedAt": "2025-01-03T17:29:10+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-q9jv-mm3r-j47r"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-nm34-xhtz-ww9p",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.2.0,<=2.3.4|>=2.0.0,<=2.1.5|<=1.29.6|>=3.0.0,<3.7.0",
+          "title": "PhpSpreadsheet has a Cross-Site Scripting (XSS) vulnerability of the hyperlink base in the HTML page header",
+          "cve": "CVE-2024-56411",
+          "link": "https://github.com/advisories/GHSA-hwcp-2h35-p66w",
+          "reportedAt": "2025-01-03T17:28:50+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-hwcp-2h35-p66w"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-4ckb-wpj6-c29d",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.2.0,<=2.3.4|>=2.0.0,<=2.1.5|<=1.29.6|>=3.0.0,<3.7.0",
+          "title": "PhpSpreadsheet has a Cross-Site Scripting (XSS) vulnerability in custom properties",
+          "cve": "CVE-2024-56410",
+          "link": "https://github.com/advisories/GHSA-wv23-996v-q229",
+          "reportedAt": "2025-01-03T17:25:45+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-wv23-996v-q229"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-ybqb-vyrq-8pdt",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.2.0,<=2.3.4|>=2.0.0,<=2.1.5|<=1.29.6|>=3.0.0,<3.7.0",
+          "title": "PhpSpreadsheet allows unauthorized Reflected XSS in Currency.php file",
+          "cve": "CVE-2024-56409",
+          "link": "https://github.com/advisories/GHSA-j2xg-cjcx-4677",
+          "reportedAt": "2025-01-03T17:06:51+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-j2xg-cjcx-4677"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-285y-y5bt-kvd9",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.2.0,<=2.3.4|>=2.0.0,<=2.1.5|<=1.29.6|>=3.0.0,<3.7.0",
+          "title": "PhpSpreadsheet allows unauthorized Reflected XSS in the Accounting.php file",
+          "cve": "CVE-2024-56366",
+          "link": "https://github.com/advisories/GHSA-c6fv-7vh8-2rhr",
+          "reportedAt": "2025-01-03T17:06:23+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-c6fv-7vh8-2rhr"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-jw5c-q9nd-tzj9",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.2.0,<=2.3.4|>=2.0.0,<=2.1.5|<=1.29.6|>=3.0.0,<3.7.0",
+          "title": "PhpSpreadsheet allows unauthorized Reflected XSS in the constructor of the Downloader class",
+          "cve": "CVE-2024-56365",
+          "link": "https://github.com/advisories/GHSA-jmpx-686v-c3wx",
+          "reportedAt": "2025-01-03T17:06:05+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-jmpx-686v-c3wx"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-bcnb-9tc9-bjb8",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.2.0,<=2.3.4|>=2.0.0,<=2.1.5|<=1.29.6|>=3.0.0,<3.7.0",
+          "title": "PhpSpreadsheet allows unauthorized Reflected XSS in `Convert-Online.php` file",
+          "cve": "CVE-2024-56408",
+          "link": "https://github.com/advisories/GHSA-x88g-h956-m5xg",
+          "reportedAt": "2025-01-03T16:05:26+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-x88g-h956-m5xg"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-gst3-cdk3-bpqt",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=3.3.0,<3.4.0|>=2.2.0,<2.3.2|>=2.0.0,<2.1.3|<1.29.4",
+          "title": "XXE in PHPSpreadsheet's XLSX reader",
+          "cve": "CVE-2024-48917",
+          "link": "https://github.com/advisories/GHSA-7cc9-j4mv-vcjp",
+          "reportedAt": "2024-11-18T20:01:46+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-7cc9-j4mv-vcjp"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-dbrb-pvhs-h3st",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=3.3.0,<3.4.0|>=2.2.0,<2.3.2|>=2.0.0,<2.1.3|<1.29.4",
+          "title": "XmlScanner bypass leads to XXE",
+          "cve": "CVE-2024-47873",
+          "link": "https://github.com/advisories/GHSA-jw4x-v69f-hh5w",
+          "reportedAt": "2024-11-18T20:01:20+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-jw4x-v69f-hh5w"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-mkg2-1wyw-57y7",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.0.0,<2.1.1|<1.29.1|>=2.2.0,<2.3.0",
+          "title": "XXE in PHPSpreadsheet's XLSX reader",
+          "cve": "CVE-2024-45293",
+          "link": "https://github.com/advisories/GHSA-6hwr-6v2f-3m88",
+          "reportedAt": "2024-10-07T15:58:52+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-6hwr-6v2f-3m88"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-p1pj-q951-6f1x",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.0.0,<2.1.1|<1.29.2|>=2.2.0,<2.3.0",
+          "title": "PhpSpreadsheet HTML writer is vulnerable to Cross-Site Scripting via JavaScript hyperlinks",
+          "cve": "CVE-2024-45292",
+          "link": "https://github.com/advisories/GHSA-r8w8-74ww-j4wh",
+          "reportedAt": "2024-10-07T15:58:25+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-r8w8-74ww-j4wh"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-7f9v-sb8k-krfb",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.0.0,<2.1.1|<1.29.2|>=2.2.0,<2.3.0",
+          "title": "PhpSpreadsheet allows absolute path traversal and Server-Side Request Forgery in HTML writer when embedding images is enabled",
+          "cve": "CVE-2024-45291",
+          "link": "https://github.com/advisories/GHSA-w9xv-qf98-ccq4",
+          "reportedAt": "2024-10-07T15:58:06+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-w9xv-qf98-ccq4"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-xk3k-rd1m-pxmg",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.0.0,<2.1.1|<1.29.2|>=2.2.0,<2.3.0",
+          "title": "PhpSpreadsheet allows absolute path traversal and Server-Side Request Forgery when opening XLSX file",
+          "cve": "CVE-2024-45290",
+          "link": "https://github.com/advisories/GHSA-5gpr-w2p5-6m37",
+          "reportedAt": "2024-10-07T15:57:38+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-5gpr-w2p5-6m37"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-dvbq-8ft2-ngrw",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.0.0,<2.1.1|<1.29.2|>=2.2.0,<2.3.0",
+          "title": "PhpSpreadsheet has an Unauthenticated Cross-Site-Scripting (XSS) in sample file",
+          "cve": "CVE-2024-45060",
+          "link": "https://github.com/advisories/GHSA-v66g-p9x6-v98p",
+          "reportedAt": "2024-10-07T14:43:30+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-v66g-p9x6-v98p"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-xp7t-fbrb-qjv4",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": ">=2.0.0,<2.1.1|>=2.2.0,<2.2.1|<1.29.1",
+          "title": "XXE in PHPSpreadsheet encoding is returned",
+          "cve": "CVE-2024-45048",
+          "link": "https://github.com/advisories/GHSA-ghg6-32f9-2jp7",
+          "reportedAt": "2024-08-29T17:58:27+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-ghg6-32f9-2jp7"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-m4hk-rk8p-4t5p",
+          "packageName": "phpoffice/phpspreadsheet",
+          "affectedVersions": "<1.29.1|>=2.0.0,<2.1.0",
+          "title": "PhpSpreadsheet HTML writer is vulnerable to Cross-Site Scripting via style information",
+          "cve": "CVE-2024-45046",
+          "link": "https://github.com/advisories/GHSA-wgmf-q9vr-vww6",
+          "reportedAt": "2024-08-29T17:56:56+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-wgmf-q9vr-vww6"
+            }
+          ],
+          "severity": "medium"
+        }
+      ],
+      "phpseclib/phpseclib": [
+        {
+          "advisoryId": "PKSA-h7cz-q7zq-mdkt",
+          "packageName": "phpseclib/phpseclib",
+          "affectedVersions": ">=4.0.0,<4.0.3|>=3.0.0,<3.0.58|>=2.0.0,<2.0.56|>=1.0.0,<1.0.31",
+          "title": "phpseclib unbounded PBKDF iteration count in encrypted key/PFX/CMS parsing enables CPU-exhaustion DoS",
+          "cve": null,
+          "link": "https://github.com/phpseclib/phpseclib/security/advisories/GHSA-w3p9-g4p2-h3rr",
+          "reportedAt": "2026-11-02T00:00:00+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "phpseclib/phpseclib/2026-11-02-1.yaml"
+            }
+          ],
+          "severity": null
+        },
+        {
+          "advisoryId": "PKSA-12sz-bcny-pk4m",
+          "packageName": "phpseclib/phpseclib",
+          "affectedVersions": ">=4.0.0,<4.0.1|<3.0.57",
+          "title": "phpseclib — non-constant-time X25519 scalar multiplication permits full private-key recovery",
+          "cve": "CVE-2026-84308",
+          "link": "https://github.com/advisories/GHSA-q97c-8qh3-fpc6",
+          "reportedAt": "2026-09-08T21:24:29+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-q97c-8qh3-fpc6"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-432p-hv1d-chf7",
+          "packageName": "phpseclib/phpseclib",
+          "affectedVersions": ">=3.0.0,<=3.0.53|>=2.0.0,<=2.0.54|>=0.1.1,<=1.0.29",
+          "title": "phpseclib: X.509 certificate validation sends attacker-controlled outbound requests (server-side request forgery) via Authority Information Access",
+          "cve": "CVE-2026-55599",
+          "link": "https://github.com/advisories/GHSA-m557-wrgg-6rp4",
+          "reportedAt": "2026-06-16T15:03:58+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-m557-wrgg-6rp4"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-smrh-yx37-92ws",
+          "packageName": "phpseclib/phpseclib",
+          "affectedVersions": ">=0.1.1,<=1.0.28|>=3.0.0,<=3.0.51|>=2.0.0,<=2.0.53",
+          "title": "phpseclib has a CVE-2024-27355 mitigation bypass — OID amplification DoS in ASN1::decodeOID()",
+          "cve": "CVE-2026-44167",
+          "link": "https://github.com/advisories/GHSA-3qpq-r242-jqj7",
+          "reportedAt": "2026-05-05T21:17:57+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-3qpq-r242-jqj7"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-zh4j-by9m-7mz8",
+          "packageName": "phpseclib/phpseclib",
+          "affectedVersions": ">=0.1.1,<1.0.28|>=3.0.0,<3.0.51|>=2.0.0,<2.0.53",
+          "title": "phpseclib has a variable-time HMAC comparison in SSH2::get_binary_packet() using != instead of hash_equals()",
+          "cve": "CVE-2026-40194",
+          "link": "https://github.com/advisories/GHSA-r854-jrxh-36qx",
+          "reportedAt": "2026-04-10T20:58:10+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-r854-jrxh-36qx"
+            }
+          ],
+          "severity": "low"
+        },
+        {
+          "advisoryId": "PKSA-km2b-zc3b-mjm3",
+          "packageName": "phpseclib/phpseclib",
+          "affectedVersions": ">=0.1.1,<=1.0.26|>=2.0.0,<=2.0.51|>=3.0.0,<=3.0.49",
+          "title": "phpseclib's AES-CBC unpadding susceptible to padding oracle timing attack",
+          "cve": "CVE-2026-32935",
+          "link": "https://github.com/advisories/GHSA-94g3-g5v7-q4jg",
+          "reportedAt": "2026-03-19T16:42:18+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-94g3-g5v7-q4jg"
+            }
+          ],
+          "severity": "high"
+        }
+      ],
+      "psy/psysh": [
+        {
+          "advisoryId": "PKSA-4s4z-t146-6123",
+          "packageName": "psy/psysh",
+          "affectedVersions": "<=0.11.22|>=0.12.0,<=0.12.18",
+          "title": "PsySH has Local Privilege Escalation via CWD .psysh.php auto-load",
+          "cve": "CVE-2026-25129",
+          "link": "https://github.com/advisories/GHSA-4486-gxhx-5mg7",
+          "reportedAt": "2026-01-30T21:28:44+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-4486-gxhx-5mg7"
+            }
+          ],
+          "severity": "medium"
+        }
+      ],
+      "robrichards/xmlseclibs": [
+        {
+          "advisoryId": "PKSA-pr5h-1dpm-9x4k",
+          "packageName": "robrichards/xmlseclibs",
+          "affectedVersions": "<3.1.5",
+          "title": "xmlseclibs: Missing AES-GCM Authentication Tag Validation on Encrypted Nodes Allows for Unauthorized Decryption",
+          "cve": "CVE-2026-32313",
+          "link": "https://github.com/advisories/GHSA-4v26-v6cg-g6f9",
+          "reportedAt": "2026-03-13T20:04:21+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-4v26-v6cg-g6f9"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-pcdf-qvqm-w4tv",
+          "packageName": "robrichards/xmlseclibs",
+          "affectedVersions": "<=3.1.3",
+          "title": "robrichards/xmlseclibs has an Libxml2 Canonicalization error which can bypass Digest/Signature validation",
+          "cve": "CVE-2025-66578",
+          "link": "https://github.com/advisories/GHSA-c4cc-x928-vjw9",
+          "reportedAt": "2025-12-08T17:57:33+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-c4cc-x928-vjw9"
+            }
+          ],
+          "severity": "medium"
+        }
+      ],
+      "setasign/fpdi": [
+        {
+          "advisoryId": "PKSA-37cw-b473-k9np",
+          "packageName": "setasign/fpdi",
+          "affectedVersions": "<2.6.7",
+          "title": "FPDI: Memory Exhaustion and Endless Loop in FPDI leads to Denial of Service",
+          "cve": "CVE-2026-45802",
+          "link": "https://github.com/advisories/GHSA-2mgw-7q6p-8grg",
+          "reportedAt": "2026-05-19T19:56:17+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-2mgw-7q6p-8grg"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-p3w6-ybvq-zfbx",
+          "packageName": "setasign/fpdi",
+          "affectedVersions": "<2.6.4",
+          "title": "FPDI allows Memory Exhaustion (OOM) in PDF Parser which leads to Denial of Service",
+          "cve": "CVE-2025-54869",
+          "link": "https://github.com/advisories/GHSA-jxhh-4648-vpp3",
+          "reportedAt": "2025-08-05T15:23:54+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-jxhh-4648-vpp3"
+            }
+          ],
+          "severity": "medium"
+        }
+      ],
+      "symfony/dom-crawler": [
+        {
+          "advisoryId": "PKSA-5r1g-c7b7-y1zg",
+          "packageName": "symfony/dom-crawler",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
+          "title": "CVE-2026-45071: XXE (Local File Disclosure) in DomCrawler::addXmlContent() via validateOnParse = true",
+          "cve": "CVE-2026-45071",
+          "link": "https://symfony.com/cve-2026-45071",
+          "reportedAt": "2026-05-20T08:00:00+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-x6g4-fwcc-jj8w"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/dom-crawler/CVE-2026-45071.yaml"
+            }
+          ],
+          "severity": "low"
+        }
+      ],
+      "symfony/http-foundation": [
+        {
+          "advisoryId": "PKSA-7b9s-mkdg-qfhs",
+          "packageName": "symfony/http-foundation",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+          "title": "CVE-2026-133748: NoPrivateNetworkHttpClient With Custom Subnets Lets IPv4-Mapped Addresses Through",
+          "cve": "CVE-2026-133748",
+          "link": "https://symfony.com/cve-2026-133748",
+          "reportedAt": "2026-11-04T11:23:22+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/http-foundation/CVE-2026-133748.yaml"
+            }
+          ],
+          "severity": null
+        },
+        {
+          "advisoryId": "PKSA-qgp8-6q73-5w6n",
+          "packageName": "symfony/http-foundation",
+          "affectedVersions": ">=2.0.0,<2.1.0|>=2.1.0,<2.2.0|>=2.2.0,<2.3.0|>=2.3.0,<2.4.0|>=2.4.0,<2.5.0|>=2.5.0,<2.6.0|>=2.6.0,<2.7.0|>=2.7.0,<2.8.0|>=2.8.0,<3.0.0|>=3.0.0,<3.1.0|>=3.1.0,<3.2.0|>=3.2.0,<3.3.0|>=3.3.0,<3.4.0|>=3.4.0,<4.0.0|>=4.0.0,<4.1.0|>=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+          "title": "CVE-2026-135802: Generated URLs Can Point to a Host Chosen by the Client",
+          "cve": "CVE-2026-135802",
+          "link": "https://symfony.com/cve-2026-135802",
+          "reportedAt": "2026-11-04T10:45:07+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/http-foundation/CVE-2026-135802.yaml"
+            }
+          ],
+          "severity": null
+        },
+        {
+          "advisoryId": "PKSA-24ph-xkrh-y79j",
+          "packageName": "symfony/http-foundation",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+          "title": "CVE-2026-118514: HEAD Requests Bypass the methods Option of security.access_control Rules and Firewalls: Incomplete Fix for CVE-2026-45075",
+          "cve": "CVE-2026-118514",
+          "link": "https://symfony.com/cve-2026-118514",
+          "reportedAt": "2026-11-04T10:45:07+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/http-foundation/CVE-2026-118514.yaml"
+            }
+          ],
+          "severity": null
+        },
+        {
+          "advisoryId": "PKSA-365x-2zjk-pt47",
+          "packageName": "symfony/http-foundation",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.50|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.29|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.3.7",
+          "title": "CVE-2025-64500: Incorrect parsing of PATH_INFO can lead to limited authorization bypass",
+          "cve": "CVE-2025-64500",
+          "link": "https://symfony.com/blog/cve-2025-64500-incorrect-parsing-of-path-info-can-lead-to-limited-authorization-bypass",
+          "reportedAt": "2025-11-12T11:09:14+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-3rg7-wf37-54rm"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/http-foundation/CVE-2025-64500.yaml"
+            }
+          ],
+          "severity": "high"
+        },
+        {
+          "advisoryId": "PKSA-b35n-565h-rs4q",
+          "packageName": "symfony/http-foundation",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.46|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.14|>=7.0.0,<7.1.0|>=7.1.0,<7.1.7",
+          "title": "CVE-2024-50345: Open redirect via browser-sanitized URLs",
+          "cve": "CVE-2024-50345",
+          "link": "https://symfony.com/cve-2024-50345",
+          "reportedAt": "2024-11-05T08:00:00+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-mrqx-rp3w-jpjp"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/http-foundation/CVE-2024-50345.yaml"
+            }
+          ],
+          "severity": "low"
+        }
+      ],
+      "symfony/http-kernel": [
+        {
+          "advisoryId": "PKSA-k1tg-4k6j-w4xf",
+          "packageName": "symfony/http-kernel",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
+          "title": "CVE-2026-133743: Inline Fragments Let Untrusted Forwarded Headers Change the URLs of asset() and absolute_url(): Incomplete Fix for CVE-2026-123339",
+          "cve": "CVE-2026-133743",
+          "link": "https://symfony.com/cve-2026-133743",
+          "reportedAt": "2026-11-25T09:12:09+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/http-kernel/CVE-2026-133743.yaml"
+            }
+          ],
+          "severity": null
+        },
+        {
+          "advisoryId": "PKSA-3gxv-7xhq-mgmz",
+          "packageName": "symfony/http-kernel",
+          "affectedVersions": ">=2.8.44,<3.0.0|>=3.4.14,<4.0.0|>=4.0.14,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+          "title": "Inline Fragments Let Untrusted Forwarded Headers Set the Host, Scheme and Port of the URLs Generated for the Main Request",
+          "cve": "CVE-2026-123339",
+          "link": "https://github.com/symfony/symfony/security/advisories/GHSA-wg5q-m2ww-f3c9",
+          "reportedAt": "2026-11-04T10:45:07+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/http-kernel/CVE-2026-123339.yaml"
+            }
+          ],
+          "severity": null
+        }
+      ],
+      "symfony/mime": [
+        {
+          "advisoryId": "PKSA-wtxr-p26d-nn42",
+          "packageName": "symfony/mime",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.55|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.49|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.22|>=8.0.0,<8.1.0|>=8.1.0,<8.1.10",
+          "title": "CVE-2026-45070: Email Header Injection via Non-Token Characters in Mime Parameter Names",
+          "cve": "CVE-2026-45070",
+          "link": "https://symfony.com/cve-2026-45070",
+          "reportedAt": "2026-10-28T18:08:54+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-vqc8-7275-q272"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/mime/CVE-2026-45070.yaml"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-2n2k-66v2-bwg3",
+          "packageName": "symfony/mime",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
+          "title": "CVE-2026-45067: Email Header / SMTP Command Injection via CRLF in Symfony\\Component\\Mime\\Address",
+          "cve": "CVE-2026-45067",
+          "link": "https://symfony.com/cve-2026-45067",
+          "reportedAt": "2026-05-20T08:00:00+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-qpmx-3rfj-7rhv"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/mime/CVE-2026-45067.yaml"
+            }
+          ],
+          "severity": "high"
+        }
+      ],
+      "symfony/polyfill-intl-idn": [
+        {
+          "advisoryId": "PKSA-dwsq-ppd2-mb1x",
+          "packageName": "symfony/polyfill-intl-idn",
+          "affectedVersions": ">=1.17.1,<1.38.1",
+          "title": "CVE-2026-46644: symfony/polyfill-intl-idn accepts xn-- labels whose Punycode payload decodes to ASCII-only: insecure equivalence",
+          "cve": "CVE-2026-46644",
+          "link": "https://symfony.com/cve-2026-46644",
+          "reportedAt": "2026-05-26T08:00:00+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-2xf4-cg6j-vhgq"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/polyfill-intl-idn/CVE-2026-46644.yaml"
+            }
+          ],
+          "severity": "low"
+        }
+      ],
+      "symfony/process": [
+        {
+          "advisoryId": "PKSA-rkkf-636k-qjb3",
+          "packageName": "symfony/process",
+          "affectedVersions": ">=8.0,<8.0.5|>=7.4,<7.4.5|>=7.3,<7.3.11|>=6.4,<6.4.33|<5.4.51",
+          "title": "Symfony's incorrect argument escaping under MSYS2/Git Bash can lead to destructive file operations on Windows",
+          "cve": "CVE-2026-24739",
+          "link": "https://github.com/advisories/GHSA-r39x-jcww-82v6",
+          "reportedAt": "2026-01-28T21:28:10+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-r39x-jcww-82v6"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-wws7-mr54-jsny",
+          "packageName": "symfony/process",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.46|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.14|>=7.0.0,<7.1.0|>=7.1.0,<7.1.7",
+          "title": "CVE-2024-51736: Command execution hijack on Windows with Process class",
+          "cve": "CVE-2024-51736",
+          "link": "https://symfony.com/cve-2024-51736",
+          "reportedAt": "2024-11-05T08:00:00+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-qq5c-677p-737q"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/process/CVE-2024-51736.yaml"
+            }
+          ],
+          "severity": "high"
+        }
+      ],
+      "symfony/routing": [
+        {
+          "advisoryId": "PKSA-pbtx-4qgh-mmkh",
+          "packageName": "symfony/routing",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
+          "title": "CVE-2026-133746: UrlGenerator Can Still Generate URLs to Another Host: Incomplete Fix for CVE-2026-45065",
+          "cve": "CVE-2026-133746",
+          "link": "https://symfony.com/cve-2026-133746",
+          "reportedAt": "2026-11-25T09:12:09+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/routing/CVE-2026-133746.yaml"
+            }
+          ],
+          "severity": null
+        },
+        {
+          "advisoryId": "PKSA-2vy6-qchn-f13r",
+          "packageName": "symfony/routing",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.57|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.51|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.24|>=8.0.0,<8.1.0|>=8.1.0,<8.1.12",
+          "title": "CVE-2026-133754: UrlGenerator Lets Host Placeholder Values Send Generated URLs to Another Host",
+          "cve": "CVE-2026-133754",
+          "link": "https://symfony.com/cve-2026-133754",
+          "reportedAt": "2026-11-25T09:12:09+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/routing/CVE-2026-133754.yaml"
+            }
+          ],
+          "severity": null
+        },
+        {
+          "advisoryId": "PKSA-y8c5-1b7f-r1gj",
+          "packageName": "symfony/routing",
+          "affectedVersions": ">=4.1.0,<4.2.0|>=4.2.0,<4.3.0|>=4.3.0,<4.4.0|>=4.4.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.56|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.50|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.23|>=8.0.0,<8.1.0|>=8.1.0,<8.1.11",
+          "title": "CVE-2026-118516: Host Placeholders Can Match the Start of the Path in Compiled URL Matchers, Bypassing Path-Based Access Control",
+          "cve": "CVE-2026-118516",
+          "link": "https://symfony.com/cve-2026-118516",
+          "reportedAt": "2026-11-04T10:45:07+00:00",
+          "sources": [
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/routing/CVE-2026-118516.yaml"
+            }
+          ],
+          "severity": null
+        },
+        {
+          "advisoryId": "PKSA-bf7t-jnpz-492k",
+          "packageName": "symfony/routing",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.53|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.41|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.13|>=8.0.0,<8.0.13",
+          "title": "CVE-2026-48784: UrlGenerator Dot-Segment Encoding Skips Every Other Chained `../` or `./` → Generated URL Collapses Off-Route Under RFC 3986 Normalization",
+          "cve": "CVE-2026-48784",
+          "link": "https://symfony.com/cve-2026-48784",
+          "reportedAt": "2026-05-26T08:00:00+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-h5x3-xfc9-m39h"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/routing/CVE-2026-48784.yaml"
+            }
+          ],
+          "severity": "medium"
+        },
+        {
+          "advisoryId": "PKSA-yc7t-91v9-99xs",
+          "packageName": "symfony/routing",
+          "affectedVersions": ">=2.0.0,<3.0.0|>=3.0.0,<4.0.0|>=4.0.0,<5.0.0|>=5.0.0,<5.1.0|>=5.1.0,<5.2.0|>=5.2.0,<5.3.0|>=5.3.0,<5.4.0|>=5.4.0,<5.4.52|>=6.0.0,<6.1.0|>=6.1.0,<6.2.0|>=6.2.0,<6.3.0|>=6.3.0,<6.4.0|>=6.4.0,<6.4.40|>=7.0.0,<7.1.0|>=7.1.0,<7.2.0|>=7.2.0,<7.3.0|>=7.3.0,<7.4.0|>=7.4.0,<7.4.12|>=8.0.0,<8.0.12",
+          "title": "CVE-2026-45065: UrlGenerator Route-Requirement Bypass via Unanchored Regex Alternation → Off-Site //host URL Injection",
+          "cve": "CVE-2026-45065",
+          "link": "https://symfony.com/cve-2026-45065",
+          "reportedAt": "2026-05-20T08:00:00+00:00",
+          "sources": [
+            {
+              "name": "GitHub",
+              "remoteId": "GHSA-72xp-p242-47p9"
+            },
+            {
+              "name": "FriendsOfPHP/security-advisories",
+              "remoteId": "symfony/routing/CVE-2026-45065.yaml"
+            }
+          ],
+          "severity": "medium"
+        }
+      ]
+    },
+    "abandoned": {
+      "barryvdh/laravel-cors": null,
+      "doctrine/reflection": "roave/better-reflection",
+      "fabpot/goutte": "symfony/browser-kit",
+      "jakub-onderka/php-console-color": "php-parallel-lint/php-console-color",
+      "jakub-onderka/php-console-highlighter": "php-parallel-lint/php-console-highlighter",
+      "laravel/nexmo-notification-channel": "laravel/vonage-notification-channel",
+      "laravelcollective/html": "spatie/laravel-html",
+      "nexmo/client-core": null,
+      "php-http/guzzle6-adapter": "guzzlehttp/guzzle or php-http/guzzle7-adapter",
+      "swiftmailer/swiftmailer": "symfony/mailer",
+      "symfony/debug": "symfony/error-handler",
+      "zendframework/zend-diactoros": "laminas/laminas-diactoros"
+    }
+  }
+}

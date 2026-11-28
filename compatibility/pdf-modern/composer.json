@@ -1,0 +1,19 @@
+{
+  "name": "multifactura/isolated-pdf-compatibility",
+  "description": "Isolated compatibility dependency set; does not update the application vendor tree",
+  "type": "project",
+  "require": {
+    "php": "^7.4 || ^8.0",
+    "dompdf/dompdf": "3.1.6"
+  },
+  "config": {
+    "vendor-dir": "../../.native-runtime/pdf-modern/vendor",
+    "platform": {
+      "php": "7.4.33"
+    },
+    "allow-plugins": false,
+    "secure-http": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}

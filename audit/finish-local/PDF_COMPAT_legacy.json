@@ -1,0 +1,15 @@
+{
+    "mode": "legacy",
+    "original_template": "pdf.default.quotation_a4",
+    "original_laravel_wrapper": true,
+    "local_asset_control_valid": false,
+    "renderer_from_isolated_vendor": false,
+    "pdf_bytes": 1798,
+    "pdf_sha256": "e981443b7a7a444be81228b9c8ea818cbeacd606a12fcdc557e17d0512fc5d96",
+    "private_asset_images": 0,
+    "allowed_asset_images": 0,
+    "active_pdf_javascript": false,
+    "embedded_php_executed": false,
+    "remote_resources_enabled": false,
+    "fiscal_emission": false
+}
