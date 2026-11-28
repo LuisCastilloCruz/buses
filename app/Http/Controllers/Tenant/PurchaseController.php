@@ -1138,12 +1138,8 @@
 
         public function XMLtoArray($xml)
         {
-            $previous_value = libxml_use_internal_errors(true);
-            $dom = new DOMDocument('1.0', 'UTF-8');
-            $dom->preserveWhiteSpace = false;
-            $dom->loadXml($xml);
-            libxml_use_internal_errors($previous_value);
-            if (libxml_get_errors()) {
+            $dom = \App\CoreFacturalo\Helpers\Xml\SafeXml::document((string)$xml, false);
+            if ($dom === null) {
                 return [];
             }
             return $this->DOMtoArray($dom);

@@ -656,12 +656,25 @@
          */
         public function getOptionalEmailArray(): array
         {
-            $data = unserialize($this->optional_email);
-            if ($data === false) {
-                $data = [];
+            // Legacy storage uses PHP serialization. Never instantiate stored objects.
+            if (!is_string($this->optional_email) || $this->optional_email === '') {
+                return [];
             }
-
-            return $data;
+            $data = @unserialize($this->optional_email, ['allowed_classes' => false, 'max_depth' => 8]);
+            if (!is_array($data)) {
+                return [];
+            }
+            foreach ($data as $entry) {
+                if (!is_array($entry) || !isset($entry['email']) || !is_string($entry['email'])) {
+                    return [];
+                }
+                foreach ($entry as $value) {
+                    if (!is_scalar($value) && $value !== null) {
+                        return [];
+                    }
+                }
+            }
+            return array_values($data);
         }
 
         /**

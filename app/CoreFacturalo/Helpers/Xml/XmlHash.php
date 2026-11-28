@@ -14,9 +14,8 @@ final class XmlHash
      */
     public function getHashSign($xml)
     {
-        $doc = new \DOMDocument();
-        @$doc->loadXML($xml);
-        return $this->getHashSignFromDoc($doc);
+        $doc = SafeXml::document((string)$xml);
+        return $doc ? $this->getHashSignFromDoc($doc) : '';
     }
     /**
      * @param string $filename
@@ -25,9 +24,10 @@ final class XmlHash
      */
     public function getHashSignFromFile($filename)
     {
-        $doc = new \DOMDocument();
-        @$doc->load($filename);
-        return $this->getHashSignFromDoc($doc);
+        // Filesystem input only; never fetch a URL supplied as a filename.
+        if (!is_string($filename) || strpos($filename, '://') !== false || !is_file($filename)) return '';
+        $xml = file_get_contents($filename);
+        return $xml === false ? '' : $this->getHashSign($xml);
     }
     /**
      * @param \DOMDocument $document
