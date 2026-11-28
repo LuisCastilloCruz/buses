@@ -1,0 +1,66 @@
+{
+  "created_before_inference": true,
+  "created_at": "2026-11-28T20:19:29.875041+00:00",
+  "businesses": {
+    "dental": {
+      "name": "Dental Mirador Ficticio",
+      "hours": "lunes a viernes 08:00-16:00",
+      "location": "Jiron Ficticio del Laboratorio 510",
+      "notice_hours": 12
+    },
+    "tattoo": {
+      "name": "Trazo Pacifico Ficticio",
+      "hours": "martes a sabado 10:00-19:00",
+      "location": "Jiron Ficticio del Laboratorio 527",
+      "notice_hours": 24
+    },
+    "peluqueria": {
+      "name": "Cabello Serena Ficticio",
+      "hours": "lunes a sabado 09:00-17:00",
+      "location": "Jiron Ficticio del Laboratorio 544",
+      "notice_hours": 48
+    },
+    "barberia": {
+      "name": "Barba Central Ficticio",
+      "hours": "lunes a viernes 08:00-16:00",
+      "location": "Jiron Ficticio del Laboratorio 561",
+      "notice_hours": 36
+    },
+    "estetica": {
+      "name": "Estetica Marena Ficticio",
+      "hours": "martes a sabado 10:00-19:00",
+      "location": "Jiron Ficticio del Laboratorio 578",
+      "notice_hours": 72
+    },
+    "taller": {
+      "name": "Taller Ruta Clara Ficticio",
+      "hours": "lunes a sabado 09:00-17:00",
+      "location": "Jiron Ficticio del Laboratorio 595",
+      "notice_hours": 12
+    },
+    "restaurante": {
+      "name": "Mesa del Valle Ficticio",
+      "hours": "lunes a viernes 08:00-16:00",
+      "location": "Jiron Ficticio del Laboratorio 612",
+      "notice_hours": 24
+    },
+    "hotel": {
+      "name": "Hospedaje Aurora Ficticio",
+      "hours": "martes a sabado 10:00-19:00",
+      "location": "Jiron Ficticio del Laboratorio 629",
+      "notice_hours": 48
+    },
+    "tienda": {
+      "name": "Comercial Horizonte Ficticio",
+      "hours": "lunes a sabado 09:00-17:00",
+      "location": "Jiron Ficticio del Laboratorio 646",
+      "notice_hours": 36
+    },
+    "veterinaria": {
+      "name": "Veterinaria Huella Ficticia",
+      "hours": "lunes a viernes 08:00-16:00",
+      "location": "Jiron Ficticio del Laboratorio 663",
+      "notice_hours": 72
+    }
+  }
+}
