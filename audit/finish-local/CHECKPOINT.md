@@ -1,22 +1,15 @@
-# Checkpoint persistente de finalizacion local
+# Checkpoint finish-local
 
-Rama unica `feature/multifactura-aireception-finish-local`; ultimo commit `57066054`. Hay correcciones posteriores sin commit: precedencia de temas, nueva intencion de reserva y campos opcionales del formulario nativo. No tocar otras versiones ni repetir migraciones.
+Commit de producto: 89a08baa. Rama unica de finalizacion. F se interrumpio tras reproducir una consulta informativa que cambiaba la seleccion; se conserva su evidencia. La correccion de memoria y las restricciones de argumentos estan verificadas. F completo se repite como REGRESION, sesion 54695; no cuenta como evaluacion independiente. G500 esta congelado y aun no se ejecuto.
 
-## Ultima evidencia
-- D independiente: 475/500, 95% global, 94-96% por giro. Codigo congelado sin cambios durante la muestra. Cumple numericamente, conserva 25 errores de pertinencia.
-- Causas reproducidas: horario confundido con personal, plazo de cancelacion confundido con accion, intencion anterior retenida. 9 comprobaciones de regresion pasan tras corregir.
-- Formulario original completo devolvia HTTP422 por vacios convertidos a null. Corregido solo para textos opcionales conocidos; 5 pruebas estrictas y 14 de perfil/memoria pasan.
-- Chrome real: 7 comprobaciones de configuracion y reserva con Ollama desde el panel original. MySQL confirma cita, conversacion, consumo real y auditoria. Capturas 51 y52. Primer intento de la prueba cerro sesion por selector equivocado: corregido el test; no se relajo autenticacion.
-- E2E anterior: 32 comprobaciones por Tattoo, Dental y generico. Regresion196/196. Restauracion5bases/1425tablas previamente comprobada.
+E2E real: 39 comprobaciones por Dental, Tattoo y agenda generica. Dental repetido con guarda real de recursos y descarga del modelo tras cada respuesta. Concurrencia MySQL: 2/5/10/25 solicitudes, una reserva fisica. 50 no ejecutadas por recursos. Carga HTTP: cinco lectores comprobados; diez no aprobados. Ambos pools de carga estan detenidos.
 
-## En curso
-Sesion64523: repeticion completa D, intento independent-d-regression. Es regresion conocida, NO una muestra independiente nueva. No ejecutar otra inferencia simultanea.
+MySQL13329, HTTP8883, gateway8901, Ollama11434 locales. No iniciar otra inferencia mientras F este activo. Meta/OpenAI apagados. El renderer PDF moderno es aislado, no reemplaza el PDF del monolito. Auditoria Composer completa: 117 avisos,23 paquetes,15 abandonados.
 
-## Preparado, aun no ejecutado
-INDEPENDENT_510_E.json:30conversaciones/510turnos, perfiles nuevos y expectativas manuales adicionales sobre argumentos y memoria. No modificar sus expectativas ni usarlo para ajustar el producto antes de evaluarlo. El hash figura en el archivo congelado y se registrara junto al codigo antes de ejecutar.
+Cambios sin commit: fixture de persistencia, componente PDF aislado/CI, informes y evidencias. Ultimo respaldo Git restaurado: 3e30c5ba,9838 archivos; falta exportar los commits siguientes. Revision humana pendiente.
 
-## Servicios
-MySQL13329,HTTP8883,gateway8901 activos solo en loopback; autorizacion local24horas. Meta/OpenAI externos desactivados. Ollama11434 privado. No detener procesos ajenos.
+Siguiente paso: resumir F, ejecutar G500 con codigo congelado, estres de conversaciones y recuperacion del worker, respaldar/restaurar estado final, escanear secretos y publicar solo la rama autorizada. No se declara finalizacion ni aptitud productiva.
 
-## Siguiente paso
-Completar D-regresion, E2E actual y congelar codigo para E. Luego estres conversacional1/2/3, carga ysoak acotado, recuperacionfinal, escaneo/publicacion/CI. Naturalidad humana, sandboxexterno ymodernizacion siguen sin aprobacion. No declarar producto terminado.
+Hito publicado0813431a12108e3f619a6890a7fa5f1f8707961c; GitHub Actions46193702295:5jobs aprobados (no acredita Ollama/MySQL/Chrome de la HP). Respaldo privado finish-local-20261128-164704 verificado,13hashes. Smoke maestro11etapas y seguridad9etapas aprobadas.
+
+F ha mostrado derivacion innecesaria ante consulta informativa abierta. Reproduccion deterministica:6fallos/12controles; qa/regressions/open-inquiry.php conserva el caso. NO cambiar producto hasta terminar F. Utilidades de reanudacion y guardas de estres probadas pero aun no conectadas al runner.

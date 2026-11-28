@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-11-28T21:54:57.068624+00:00",
+  "commit": "0813431a12108e3f619a6890a7fa5f1f8707961c",
+  "run_id": 46193702295,
+  "url": "https://github.com/LuisCastilloCruz/buses/actions/runs/46193702295",
+  "jobs": {
+    "Isolated gateway contracts": "success",
+    "Isolated PDF PHP 8.3": "success",
+    "Standalone PHP 7.4": "success",
+    "Standalone PHP 8.2": "success",
+    "Isolated PDF PHP 7.4": "success"
+  },
+  "scope": "No local MySQL, browser, real Ollama or external sandbox claimed by CI"
+}

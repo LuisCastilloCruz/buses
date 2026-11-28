@@ -1,15 +1,17 @@
-import subprocess,re,json
+import subprocess,re,json,argparse
 from pathlib import Path
 root=Path(__file__).resolve().parents[1]
 def git(*args):return subprocess.check_output(['git','-c','safe.directory='+root.as_posix(),*args],cwd=root)
-files=git('diff','--cached','--name-only','-z').decode().split('\0');secrets=[]
-for file in ['settings.json','admin.json','accounts.json','provision.json','fourth-account.json','webhook-fixture.json']:
+parser=argparse.ArgumentParser();parser.add_argument('--base');args=parser.parse_args()
+if args.base and not re.fullmatch('[a-f0-9]{40}',args.base):raise ValueError('Full base commit required')
+files=(git('diff','--name-only','--diff-filter=ACMR','-z',args.base,'HEAD') if args.base else git('diff','--cached','--name-only','--diff-filter=ACMR','-z')).decode().split('\0');secrets=[]
+for file in ['settings.json','admin.json','accounts.json','provision.json','fourth-account.json','webhook-fixture.json','ollama-gateway.json','gateway.json']:
  p=root/'.native-runtime'/file
  if p.exists():
   def visit(v):
    if isinstance(v,dict):
     for k,x in v.items():
-     if k in ['password','key','token','app_secret','verify_token','access_token','api_key'] and isinstance(x,str) and len(x)>=16:secrets.append(x.encode())
+     if k.lower() in ['password','key','token','app_secret','verify_token','access_token','api_key','secret','encryptionkey'] and isinstance(x,str) and len(x)>=16:secrets.append(x.encode())
      else:visit(x)
    elif isinstance(v,list):
     for x in v:visit(x)
@@ -19,7 +21,7 @@ findings=[];count=0
 for name in files:
  if not name:continue
  if any(x in name for x in ['.native-runtime','.agenda-runtime','.env','node_modules/','vendor/','PRIVATE.md','INFORME.md','__pycache__']) or name.endswith(('.sql','.bundle','.pfx','.pem','.key','.pyc')):findings.append((name,'private-path'));continue
- blob=git('show',':'+name);count+=1
+ blob=git('show',('HEAD:' if args.base else ':')+name);count+=1
  for secret in secrets:
   if secret in blob:findings.append((name,'runtime-secret'))
  if name.endswith('.png'):continue
@@ -29,5 +31,5 @@ for name in files:
    if value.startswith(b'sk-test-') or value.startswith(b'sk-fake-'):continue
    findings.append((name,label,'offset',match.start()))
 for f in findings:print('REVIEW',*f)
-print('SCANNED',count,'staged files; findings',len(findings))
+print('SCANNED',count,'committed delta' if args.base else 'staged files','against',len(set(secrets)),'known private values; findings',len(findings))
 raise SystemExit(1 if findings else 0)

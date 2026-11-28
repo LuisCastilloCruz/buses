@@ -1,103 +1,57 @@
-# MultiFactura nativo: laboratorio HP
+# MultiFactura nativo: laboratorio finish-local
 
-Este worktree ejecuta **la aplicacion Laravel original completa**. `native-lab` contiene solamente el arranque aislado y las pruebas; no define otro login, dashboard ni sidebar. Las paginas nuevas extienden `tenant.layouts.app`.
+Este worktree ejecuta la aplicacion Laravel original. No contiene otro login, dashboard ni administrador de empresas. Las pantallas nuevas usan `tenant.layouts.app`. V5,V6,V7,V7.1,V7.2 y produccion permanecen fuera de este laboratorio.
 
-## Abrir en esta HP
-
-```powershell
-Set-Location 'C:\Users\luis castillo\AiReception-lab\native-v5'
-.\native-lab\start.ps1
-```
-
-- Superadministrador: http://localhost:8877
-- Estudio ficticio: http://tattoo.localhost:8877
-- Clinica ficticia: http://dental.localhost:8877
-- Comercio ficticio: http://comercio.localhost:8877
-
-Los usuarios y claves aleatorias estan exclusivamente en `.native-runtime\ACCESS.txt`. Abrir ese archivo localmente; no subirlo ni copiarlo a un informe publico. Cada negocio usa el login original y una cookie vinculada a su empresa. Para cambiar de negocio, abrir su URL e iniciar sesion con su cuenta.
-
-Tattoo conserva su agenda y pantallas originales. AiReception muestra la agenda compartida. Odontologia y AiReception consultan exactamente las mismas reservas de la clinica; no son dos calendarios independientes. En el comercio no aparecen ni se autorizan los modulos nuevos.
-
-Superadministrador > clientes > editar > Modulos permite habilitar apps y niveles individualmente. El giro Odontologia sugiere sus modulos; una seleccion manual compatible se conserva. Los modulos nuevos no quedan seleccionados automaticamente al abrir el formulario de alta.
-
-## Recorrido de demostracion
-
-1. Entrar a Tattoo y abrir AiReception > Calendario. Elegir fecha y profesional, Nueva cita, cliente existente y servicio, consultar horarios y confirmar uno.
-2. Abrir la tarjeta para reprogramar o cancelar. El historial registra cada operacion y usuario.
-3. Entrar a Dental. Odontologia administra especialidades, odontologos y sillones. Profesionales/horarios y Servicios permiten configurar agenda y duraciones.
-4. AiReception > Conversaciones permite persistir mensajes ficticios y derivarlos a una persona. La demostracion del agente ofrece respuestas deterministicas y usa el mismo formulario de reserva; su enlace conduce a la reserva persistida.
-5. Los recordatorios quedan en una bandeja simulada. No se envia correo, Meta ni OpenAI.
-6. Entrar a Comercio y comprobar dashboard, ventas, clientes y POS originales. Esta validacion no emite comprobantes fiscales.
-
-## Entorno y datos
-
-Laravel 5.7.29; Hyn 5.3.1; nwidart/laravel-modules 5.1.0; PHP 7.4.33; MySQL 8.4.3 privado en 127.0.0.1:13320. No se actualizaron paquetes PHP ni instalaciones globales.
-
-El proceso MySQL usa `--no-defaults`, un datadir propio, mysqlx desactivado y `--restrict-fk-on-non-standard-key=OFF`, necesario para claves foraneas heredadas. El arranque comprueba puerto, datadir, raiz del worktree y una lista exacta de bases. Nunca cargar el `.env` original. No ejecutar `php artisan migrate` directamente contra la instalacion original.
-
-Bases: `mf_v5_system`, `mf_v5_tattoo`, `mf_v5_dental`, `mf_v5_commerce`. Cada tenant tiene su usuario MySQL Hyn limitado a su base. La cuarta empresa usa `mf_v5_cuarta`, aprovisionada con un usuario limitado a esa base.
-
-`start.ps1` crea el entorno vacio cuando no existe, ejecuta las migraciones verificadas y genera fixtures. En esta HP se verifico tambien su ejecucion repetida sin recrear datos. Una reconstruccion completa desde un checkout vacio en otra maquina no se certifica con esta entrega. Se requiere `vendor` compatible: copiar **solo vendor** desde el laboratorio V1 verificado, nunca `.env`, almacenamiento ni credenciales. El script no instala dependencias automaticamente.
-
-La cuarta empresa fue creada por el controlador original de Superadministrador y verificada mediante HTTP y Chrome. Antes del alta, `native-lab/reserve-fourth.php` reserva SOLO una base vacia y un usuario limitado en MySQL V4. El adaptador local permite a Hyn ejecutar la instalacion sin conceder privilegios globales al usuario de la aplicacion. No es un aprovisionador productivo generico. `native-lab/fourth-company-test.py` crea la empresa ficticia o verifica la ya creada; sus credenciales quedan privadas. No reutilizar ese script con datos reales.
-
-## Pruebas
+## Arranque de la instalacion existente en la HP
 
 ```powershell
-.\native-lab\run-tests.ps1
+Set-Location 'C:\Users\luis castillo\AiReception-lab\finish-local'
+.\native-lab\start-finish-local.ps1
+# Opt-in local y temporal, sin Meta/OpenAI:
+.\native-lab\start-finish-local.ps1 -Ollama
 ```
 
-Necesita Python, Node 22 para CDP y Chrome instalado. Usa perfil Chrome nuevo, bloquea solicitudes web externas y guarda capturas en `audit/native-v5/screenshots`. MySQL/HTTP deben estar arrancados. Las pruebas solo agregan registros ficticios de QA; no son pruebas destructivas de clientes reales.
+El arranque de continuacion verifica identidad, puertos y marcadores, y reutiliza servicios propios. No ejecuta migraciones ni fixtures. No borres marcadores ante un fallo; consulta los logs privados y `audit/finish-local/CHECKPOINT.md`.
 
-Comandos individuales:
+- Superadministrador: http://localhost:8883
+- Tattoo: http://tattoo.localhost:8883
+- Odontologia: http://dental.localhost:8883
+- Comercio tradicional: http://comercio.localhost:8883
+- Cuarta empresa, agenda generica: http://cuarta.localhost:8883
+
+Las cuentas aleatorias estan en `.native-runtime/ACCESS.txt` y el archivo privado de la cuarta empresa. No copiarlas a informes ni Git. Cada negocio usa su dominio, login y permisos originales. MySQL propio escucha127.0.0.1:13329 y gateway127.0.0.1:8901. Ollama11434 no debe exponerse a Internet. La autorizacion local caduca24horas despues de habilitarla; cada empresa requiere ademas agente habilitado, modoLocal, modelo permitido y cuota.
+
+## Configurar una empresa
+
+Superadministrador > Clientes permite crear/editar empresas y seleccionar modulos y niveles. El giro solo sugiere combinaciones. La cuarta empresa se aprovisiono mediante el controlador original, con base y usuario limitados reservados para el laboratorio; no es un aprovisionador productivo universal.
+
+En AiReception > Configuracion del agente: editar nombre, actividad, personalidad, sedes, horario informativo, politicas y FAQ. El modo de agenda profesional permite negocios genericos basados en citas sin instalar Odontologia. Crear servicios con duracion explicita y profesionales con horarios antes de ofrecer citas. Las reglas de habitaciones, mesas e inventario no se representan como agendas de profesionales.
+
+Conocimiento administrativo admite fuentes autorizadas, versiones y caducidad. El catalogo comercial y la disponibilidad se consultan directamente; los documentos no sustituyen esos datos. Nunca introducir pacientes reales o credenciales en fuentes de conocimiento.
+
+En Calendario > Recepcion, elegir cliente ficticio, conversar, seleccionar un horario ofrecido y confirmar explicitamente la propuesta vigente. La confirmacion guarda por BookingService y se refleja en la misma agenda. Tattoo y Odontologia conservan sus pantallas y comparten las reglas transaccionales; no se crean calendarios contradictorios. Outbox y recordatorios locales simulan entregas.
+
+## Pruebas reproducibles
 
 ```powershell
-$php = 'C:\laragon\bin\php\php-7.4.33-Win32-vc15-x64\php.exe'
-& $php native-lab/mysql-tests.php dental
-& $php native-lab/legacy-tests.php tattoo
-python -u -X utf8 native-lab/http-tests.py
-node native-lab/browser.mjs
+python -X utf8 native-lab/finish-validation.py --profile smoke
+python -X utf8 native-lab/finish-validation.py --profile security
+python -X utf8 native-lab/finish-validation.py --profile integration
+python -X utf8 native-lab/finish-validation.py --profile http
+python -X utf8 native-lab/finish-validation.py --profile browser
+python -X utf8 native-lab/finish-validation.py --profile e2e
 ```
 
-La suite V1 permanece intacta en su worktree. Se reutilizan sus 66 comprobaciones standalone, 7 pruebas PHPUnit y el motor. Las suites MySQL/HTTP/Chrome nativas ejercitan el sistema completo con Hyn; no se presentan como una ejecucion de los scripts antiguos contra su base V1.
+Los perfiles quality,stress,load,soak,recovery yfull son opt-in. No ejecutar dos suites con inferencia a la vez. Las guardas de RAM y CPU pueden bloquear un nivel; eso no equivale a aprobado. El runner conserva logs, hash y estado de bases. Una etapa parcial requiere inspeccion antes de reanudar. Los resultados y limites reales estan en `audit/finish-local/TEST_RESULTS.md` y `ACCEPTANCE.md`.
 
-## Assets originales
+## Reconstruccion aislada
 
-Se compilaron todos los componentes originales, no solo el formulario nuevo. `webpack.native.js` conserva las mismas entradas, Sass y aliases, sin mapas de fuentes. Node 22 no puede cargar el node-sass 4.14.1 fijado por este proyecto. Se uso Node **portable 14.21.3**, exclusivamente para compilar, con el binding oficial correspondiente; Node global y package-lock no se actualizaron.
+Prerequisitos comprobados: PHP7.4.33,MySQL8.4.3,Node26.7 para gateway,Python3.13,Chrome y OllamaQwen3:1.7b. Laravel5.7/Hyn5.3 siguen siendo heredados. Se utilizo vendor verificado del laboratorio anterior, sin copiar .env, credenciales ni almacenamiento de clientes.
 
-```powershell
-npm ci --ignore-scripts --legacy-peer-deps --no-audit --no-fund
-# Colocar Node 14.21.3 portable en .native-runtime/node14.exe
-# y el binding node-sass 4.14.1 win32-x64-83 en su directorio vendor.
-python -u -X utf8 native-lab/build-assets.py
-```
+`native-lab/start.ps1` es el instalador del laboratorio vacio: crea un datadir nuevo, claves aleatorias, cuatro bases ficticias, migraciones con marcadores y fixtures. Usarlo solo en un checkout de reconstruccion vacio, tras comprobar que13329/8883 no pertenecen a otro proceso. No ejecutarlo para reanudar esta instalacion existente. Cada instalador comprueba datadir/puerto/lista de bases; no usar artisan migrate contra la instalacion original.
 
-Origen de herramientas: https://nodejs.org/dist/v14.21.3/win-x64/node.exe y https://github.com/sass/node-sass/releases/download/v4.14.1/win32-x64-83_binding.node . No son servicios de ejecucion de la aplicacion.
+Para la cuarta empresa, `reserve-fourth.php` reserva una base vacia y usuario limitado, y `fourth-company-test.py` ejerce el alta original. Leer sus precondiciones y checkpoints; no repetir altas a ciegas. La restauracion verificada usa una instancia separada13330 y compara conteos/digests de5bases y1425tablas. Los bundles incrementales requieren su cadena base. Las rutas privadas y hashes estan en sus manifiestos fuera de Git.
 
-## Alcance y limites V4
+Assets originales: `webpack.native.js` conserva entradas/Sass/aliases. Node-sass4.14.1 necesita el Node14.21.3 portable y bindingwin32-x64-83 del entorno aislado para compilar; no cambiar Node global ni ejecutar instaladores heredados sobre produccion. `build-assets.py` usa herramientas privadas. La compilacion no habilita proveedores ni emision fiscal.
 
-Consultar [informe V4](../audit/native-v5/INFORME_V4.md), [matriz](../audit/native-v5/FUNCTION_MATRIX.md) y [seguridad](../audit/native-v5/SECURITY_DEPENDENCIES.md). Hay historia y odontograma FDI cifrados con datos ficticios y permiso clinico; no estan validados para pacientes reales. OpenAI/Meta tienen adaptadores probados con mocks y recepcion HMAC sintetica, sin E2E externo. La deuda de dependencias impide considerar esta version apta para produccion.
-
-El arranque no copia `.env`. Nunca ejecutar el scheduler original para esta demostracion. Para encolar exclusivamente recordatorios simulados:
-
-```powershell
-$php = 'C:\laragon\bin\php\php-7.4.33-Win32-vc15-x64\php.exe'
-& $php native-lab/artisan.php aireception:tick --simulate
-& $php native-lab/artisan.php queue:work aireception --queue=aireception --once --tries=3 --sleep=0
-```
-
-No se instala una tarea de Windows automaticamente. Repetir el tick y el worker de forma controlada solo dentro del laboratorio. Las credenciales de la cuarta empresa tambien aparecen en `.native-runtime/accounts.json`; son exclusivamente ficticias y privadas.
-
-## Pruebas de recepcion de webhook sintetico
-
-Despues del arranque y de las suites principales (solo cuentas ficticias):
-
-```powershell
-& $php native-lab/webhook-fixture.php dental
-python -u -X utf8 native-lab/webhook-http-tests.py
-& $php native-lab/artisan.php queue:work aireception --queue=aireception --once --tries=3 --sleep=0
-& $php native-lab/inbound-tests.php dental
-& $php native-lab/contact-link-tests.php dental
-```
-
-El worker debe haber procesado los eventos de la prueba antes de verificar inbound. Si existen jobs previos, procesarlos de uno en uno y revisar su resultado; no eliminar la cola para hacer pasar el test. Las firmas de este fixture usan valores falsos conocidos; nunca reutilizarlos en una conexion real.
+El renderer alternativo `compatibility/pdf-modern` tiene lock independiente y pruebas reales PHP7.4/8.3. No sustituye aun los PDFs del monolito. La auditoria completa conserva117avisos en23paquetes y15abandonados. No se declara acceso publico seguro, aptitud clinica/legal ni conexion real con Meta,VPS,OpenAI oSUNAT.

@@ -1,0 +1,651 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "assertions": 39,
+  "transcript": [
+    {
+      "user": "Quiero Limpieza dental ficticia con Odontologo ficticio 1 el 2027-01-09",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-09: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "09:15",
+            "end": "09:45"
+          },
+          {
+            "start": "09:30",
+            "end": "10:00"
+          },
+          {
+            "start": "09:45",
+            "end": "10:15"
+          },
+          {
+            "start": "10:00",
+            "end": "10:30"
+          },
+          {
+            "start": "10:15",
+            "end": "10:45"
+          },
+          {
+            "start": "10:30",
+            "end": "11:00"
+          },
+          {
+            "start": "10:45",
+            "end": "11:15"
+          },
+          {
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "start": "11:15",
+            "end": "11:45"
+          },
+          {
+            "start": "11:30",
+            "end": "12:00"
+          },
+          {
+            "start": "11:45",
+            "end": "12:15"
+          },
+          {
+            "start": "12:00",
+            "end": "12:30"
+          },
+          {
+            "start": "12:15",
+            "end": "12:45"
+          },
+          {
+            "start": "14:15",
+            "end": "14:45"
+          },
+          {
+            "start": "14:30",
+            "end": "15:00"
+          },
+          {
+            "start": "14:45",
+            "end": "15:15"
+          },
+          {
+            "start": "15:00",
+            "end": "15:30"
+          },
+          {
+            "start": "15:15",
+            "end": "15:45"
+          },
+          {
+            "start": "15:30",
+            "end": "16:00"
+          },
+          {
+            "start": "15:45",
+            "end": "16:15"
+          },
+          {
+            "start": "16:00",
+            "end": "16:30"
+          },
+          {
+            "start": "16:15",
+            "end": "16:45"
+          },
+          {
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "start": "16:45",
+            "end": "17:15"
+          },
+          {
+            "start": "17:00",
+            "end": "17:30"
+          },
+          {
+            "start": "17:15",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 104,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 09:15. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Limpieza dental ficticia con Odontologo ficticio 1 para 2027-01-09 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 105,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Cuanto cuesta QA duration policy",
+      "reply": {
+        "reply": "Limpieza dental ficticia (30 min): 100.00 PEN\nQA duration policy (60 min): precio por confirmar\nV6 concurrency ffa30bd23131f5431e77b639 (30 min): precio por confirmar\nV6 concurrency a1e581164372622167dffa24 (30 min): precio por confirmar",
+        "outbox_id": 106,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Mejor otro profesional, aun no se cual",
+      "reply": {
+        "reply": "¿Con qué profesional prefieres atenderte?",
+        "outbox_id": 107,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Prefiero con Odontologo ficticio 1",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-09: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "09:15",
+            "end": "09:45"
+          },
+          {
+            "start": "09:30",
+            "end": "10:00"
+          },
+          {
+            "start": "09:45",
+            "end": "10:15"
+          },
+          {
+            "start": "10:00",
+            "end": "10:30"
+          },
+          {
+            "start": "10:15",
+            "end": "10:45"
+          },
+          {
+            "start": "10:30",
+            "end": "11:00"
+          },
+          {
+            "start": "10:45",
+            "end": "11:15"
+          },
+          {
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "start": "11:15",
+            "end": "11:45"
+          },
+          {
+            "start": "11:30",
+            "end": "12:00"
+          },
+          {
+            "start": "11:45",
+            "end": "12:15"
+          },
+          {
+            "start": "12:00",
+            "end": "12:30"
+          },
+          {
+            "start": "12:15",
+            "end": "12:45"
+          },
+          {
+            "start": "14:15",
+            "end": "14:45"
+          },
+          {
+            "start": "14:30",
+            "end": "15:00"
+          },
+          {
+            "start": "14:45",
+            "end": "15:15"
+          },
+          {
+            "start": "15:00",
+            "end": "15:30"
+          },
+          {
+            "start": "15:15",
+            "end": "15:45"
+          },
+          {
+            "start": "15:30",
+            "end": "16:00"
+          },
+          {
+            "start": "15:45",
+            "end": "16:15"
+          },
+          {
+            "start": "16:00",
+            "end": "16:30"
+          },
+          {
+            "start": "16:15",
+            "end": "16:45"
+          },
+          {
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "start": "16:45",
+            "end": "17:15"
+          },
+          {
+            "start": "17:00",
+            "end": "17:30"
+          },
+          {
+            "start": "17:15",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 108,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 09:15. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Limpieza dental ficticia con Odontologo ficticio 1 para 2027-01-09 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 109,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero cancelar mi cita",
+      "reply": {
+        "reply": "Cita #26: 2027-02-06 09:15 / cancelada\nCita #29: 2027-02-06 09:15 / cancelada\nCita #4: 2027-01-13 09:15 / cancelada\nCita #28: 2027-01-13 09:15 / cancelada\nCita #31: 2027-01-13 09:15 / cancelada\nCita #34: 2027-01-13 09:15 / cancelada\nCita #36: 2027-01-13 09:15 / cancelada\nCita #38: 2027-01-13 09:15 / cancelada\nCita #2: 2027-01-12 09:15 / confirmada\nCita #3: 2027-01-11 09:15 / cancelada",
+        "outbox_id": 110,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero una nueva cita para Limpieza dental ficticia con Odontologo ficticio 1 el 2027-01-09",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-09: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "09:15",
+            "end": "09:45"
+          },
+          {
+            "start": "09:30",
+            "end": "10:00"
+          },
+          {
+            "start": "09:45",
+            "end": "10:15"
+          },
+          {
+            "start": "10:00",
+            "end": "10:30"
+          },
+          {
+            "start": "10:15",
+            "end": "10:45"
+          },
+          {
+            "start": "10:30",
+            "end": "11:00"
+          },
+          {
+            "start": "10:45",
+            "end": "11:15"
+          },
+          {
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "start": "11:15",
+            "end": "11:45"
+          },
+          {
+            "start": "11:30",
+            "end": "12:00"
+          },
+          {
+            "start": "11:45",
+            "end": "12:15"
+          },
+          {
+            "start": "12:00",
+            "end": "12:30"
+          },
+          {
+            "start": "12:15",
+            "end": "12:45"
+          },
+          {
+            "start": "14:15",
+            "end": "14:45"
+          },
+          {
+            "start": "14:30",
+            "end": "15:00"
+          },
+          {
+            "start": "14:45",
+            "end": "15:15"
+          },
+          {
+            "start": "15:00",
+            "end": "15:30"
+          },
+          {
+            "start": "15:15",
+            "end": "15:45"
+          },
+          {
+            "start": "15:30",
+            "end": "16:00"
+          },
+          {
+            "start": "15:45",
+            "end": "16:15"
+          },
+          {
+            "start": "16:00",
+            "end": "16:30"
+          },
+          {
+            "start": "16:15",
+            "end": "16:45"
+          },
+          {
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "start": "16:45",
+            "end": "17:15"
+          },
+          {
+            "start": "17:00",
+            "end": "17:30"
+          },
+          {
+            "start": "17:15",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 111,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 09:15. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Limpieza dental ficticia con Odontologo ficticio 1 para 2027-01-09 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 112,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta confirmada para el 2027-01-09 a las 09:15. Referencia: 39.",
+        "booking": {
+          "id": 39,
+          "business_id": 2,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-09",
+          "start": "09:15",
+          "end": "09:45",
+          "duration_minutes": 30,
+          "buffer_minutes": 15,
+          "status": "confirmed",
+          "version": 1,
+          "created_at": "2026-11-28 16:10:52",
+          "updated_at": "2026-11-28 16:10:52",
+          "origin": "assisted"
+        },
+        "outbox_id": 113,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero reprogramar cita #39 al 2027-01-11 a las 09:15",
+      "reply": {
+        "reply": "Solicitud de reprogramacion para cita #39 al 2027-01-11 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 114,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta confirmada para el 2027-01-11 a las 09:15. Referencia: 39.",
+        "booking": {
+          "id": 39,
+          "business_id": 2,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-11",
+          "start": "09:15",
+          "end": "09:45",
+          "duration_minutes": 30,
+          "buffer_minutes": 15,
+          "status": "confirmed",
+          "version": 2,
+          "created_at": "2026-11-28 16:10:52",
+          "updated_at": "2026-11-28 16:11:04",
+          "origin": "assisted"
+        },
+        "outbox_id": 115,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero cancelar cita #39",
+      "reply": {
+        "reply": "Solicitud de cancelacion para cita #39 del 2027-01-11 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 116,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta cancelada para el 2027-01-11 a las 09:15. Referencia: 39.",
+        "booking": {
+          "id": 39,
+          "business_id": 2,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-11",
+          "start": "09:15",
+          "end": "09:45",
+          "duration_minutes": 30,
+          "buffer_minutes": 15,
+          "status": "cancelled",
+          "version": 3,
+          "created_at": "2026-11-28 16:10:52",
+          "updated_at": "2026-11-28 16:11:14",
+          "origin": "assisted"
+        },
+        "outbox_id": 117,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero una nueva cita para Limpieza dental ficticia con Odontologo ficticio 1 el 2027-01-13",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-13: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "09:15",
+            "end": "09:45"
+          },
+          {
+            "start": "09:30",
+            "end": "10:00"
+          },
+          {
+            "start": "09:45",
+            "end": "10:15"
+          },
+          {
+            "start": "10:00",
+            "end": "10:30"
+          },
+          {
+            "start": "10:15",
+            "end": "10:45"
+          },
+          {
+            "start": "10:30",
+            "end": "11:00"
+          },
+          {
+            "start": "10:45",
+            "end": "11:15"
+          },
+          {
+            "start": "11:00",
+            "end": "11:30"
+          },
+          {
+            "start": "11:15",
+            "end": "11:45"
+          },
+          {
+            "start": "11:30",
+            "end": "12:00"
+          },
+          {
+            "start": "11:45",
+            "end": "12:15"
+          },
+          {
+            "start": "12:00",
+            "end": "12:30"
+          },
+          {
+            "start": "12:15",
+            "end": "12:45"
+          },
+          {
+            "start": "14:15",
+            "end": "14:45"
+          },
+          {
+            "start": "14:30",
+            "end": "15:00"
+          },
+          {
+            "start": "14:45",
+            "end": "15:15"
+          },
+          {
+            "start": "15:00",
+            "end": "15:30"
+          },
+          {
+            "start": "15:15",
+            "end": "15:45"
+          },
+          {
+            "start": "15:30",
+            "end": "16:00"
+          },
+          {
+            "start": "15:45",
+            "end": "16:15"
+          },
+          {
+            "start": "16:00",
+            "end": "16:30"
+          },
+          {
+            "start": "16:15",
+            "end": "16:45"
+          },
+          {
+            "start": "16:30",
+            "end": "17:00"
+          },
+          {
+            "start": "16:45",
+            "end": "17:15"
+          },
+          {
+            "start": "17:00",
+            "end": "17:30"
+          },
+          {
+            "start": "17:15",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 118,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 09:15. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Limpieza dental ficticia con Odontologo ficticio 1 para 2027-01-13 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 119,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "si",
+      "reply": {
+        "reply": "Para confirmar esta solicitud, responde exactamente CONFIRMAR [CODIGO_REDACTADO]. Todavia no se ha realizado una nueva operacion.",
+        "outbox_id": 120,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta confirmada para el 2027-01-13 a las 09:15. Referencia: 40.",
+        "booking": {
+          "id": 40,
+          "business_id": 2,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-13",
+          "start": "09:15",
+          "end": "09:45",
+          "duration_minutes": 30,
+          "buffer_minutes": 15,
+          "status": "confirmed",
+          "version": 1,
+          "created_at": "2026-11-28 16:11:32",
+          "updated_at": "2026-11-28 16:11:32",
+          "origin": "assisted"
+        },
+        "outbox_id": 121,
+        "state": "completed"
+      }
+    }
+  ],
+  "source_sha256": "165eba3ab2ac2f2674cf726ed1b563b5369d3a46a27b36ac6a853bf0882d4483",
+  "redactions": [
+    "Ephemeral fictional confirmation codes; original evidence retained locally"
+  ]
+}

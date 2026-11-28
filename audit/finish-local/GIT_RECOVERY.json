@@ -1,0 +1,62 @@
+{
+  "source": "private bundles only; no live repository or alternates",
+  "expected_commit": "3e30c5ba0628d423c2a2648d0a09dad900370f1c",
+  "recovered_commit": "3e30c5ba0628d423c2a2648d0a09dad900370f1c",
+  "files": 9838,
+  "fsck_passed": true,
+  "checkout_verified": true,
+  "no_alternates": true,
+  "stages": [
+    {
+      "bundle": "native-code.bundle",
+      "sha256": "b2b7004899d751ceba77f861262ba4522b89ca74d89663deaaa34503258a3cab",
+      "ref": "80c8a3ffbe225ce34017c74eb3150dcf0316d0e2"
+    },
+    {
+      "bundle": "native-final-docs.bundle",
+      "sha256": "c9b01f59474266dc888493334e7ba71c075947c5ec4cee962ee32c966409b08f",
+      "ref": "4d11628ee6d3d52f371af5073c155e9d5cc785ef"
+    },
+    {
+      "bundle": "v4-changes.bundle",
+      "sha256": "9a51f8b5c9c871cb6d952ed44d7c34adb61ecf11edccbb9b669e5f284449cb82",
+      "ref": "b273d2bd09168d766cf45f738f1b3ff513f6176c"
+    },
+    {
+      "bundle": "v4-final-increment.bundle",
+      "sha256": "62eb5ca4e4e8766e214bc3f8588e386b21b10b300dcc76f28ba36d56dfca5185",
+      "ref": "52acc7a9a0fec09b41559a2472df023abc4663cf"
+    },
+    {
+      "bundle": "v5.bundle",
+      "sha256": "58f759dbec85d8efc7fbd8dbcca13acd5127bb904e3a07d33fbdd9b28d2bebc1",
+      "ref": "d597fa32d914b6b5be4b99381c3c1a6a8b60bddf"
+    },
+    {
+      "bundle": "v6.bundle",
+      "sha256": "fd9eefd58e23aee616151c496bb0159d3b04f3d4b7726f8bbbc2d436e0429622",
+      "ref": "a88b7555f81710b3703edc90405af59c206d31c3"
+    },
+    {
+      "bundle": "v7.bundle",
+      "sha256": "f300c3c14f80a2fbedd106ff5806fa9c3f7c43e2fc510de5df124f16c17a81de",
+      "ref": "44ff5486e6a4898a725f1b8d06f71699d24f428e"
+    },
+    {
+      "bundle": "v71-final-241e4ce8.bundle",
+      "sha256": "edb959294e646fae7dc093041e93c5771d49900f00939c90a722cf3e59535e0e",
+      "ref": "241e4ce8bf38e3447fb2c97fe32cc723aa57af51"
+    },
+    {
+      "bundle": "v7.bundle",
+      "sha256": "dc19c67aa6c93d03c85bd2c1fae8d169ea1f729bc684eca4cb3f47565682de2a",
+      "ref": "b91ac53bb7aa35eb027eaf9727ab8cc9a713714a"
+    },
+    {
+      "bundle": "v7.bundle",
+      "sha256": "ecc49eb3683045f39ac2cf034cb8fff245ef5c57856c9b120d97fbfcb7c4b46e",
+      "ref": "3e30c5ba0628d423c2a2648d0a09dad900370f1c"
+    }
+  ],
+  "initial_failure": "Runner expected HEAD in V3 documentation bundle; actual branch ref verified, fixed and resumed without modifying backup."
+}

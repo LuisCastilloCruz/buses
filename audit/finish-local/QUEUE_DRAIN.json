@@ -1,0 +1,10 @@
+{
+  "at": "2026-11-28T20:32:32.912521+00:00",
+  "command": "php native-lab/artisan.php queue:work aireception --queue=aireception --stop-when-empty --tries=3 --sleep=0 --timeout=30 --memory=128",
+  "before_jobs": 177,
+  "after_jobs": 0,
+  "events_processed_after": 177,
+  "channel_processing_enabled": false,
+  "external_providers": false,
+  "scope": "Real Laravel worker consumes persisted synthetic ingress jobs; duplicate already processed events are acknowledged. This does not certify real Meta delivery or automatic model execution by this drain."
+}

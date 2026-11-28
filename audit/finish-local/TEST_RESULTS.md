@@ -1,0 +1,37 @@
+# Resultados ejecutados en finish-local
+
+No se atribuyen a esta rama pruebas de versiones anteriores sin repetirlas. Esta tabla no certifica despliegue, calidad humana ni conexion externa.
+
+| Suite | Ejecucion y alcance | Resultado |
+|---|---|---|
+| Regresion semantica inicial |196 turnos reales, conjunto conocido|196/196 despues de correcciones|
+| Independiente B|500 turnos reales|480/500; Dental yTattoo88%, no aprobado por giro|
+| B como regresion|Mismos casos tras correccion|500/500; no independiente|
+| Independiente D|500 turnos reales|475/500; minimo94% por giro|
+| D como regresion|Mismos casos tras correccion|500/500; no independiente|
+| Independiente E|510 turnos reales|505/510; minimo98,039%; cinco fallos de resumen conservados|
+| Independiente F|137 turnos del reintento conservados|127/137; interrumpido al reproducir un defecto de memoria. Regresion completa en curso, no independiente|
+| Independiente G|500 turnos congelados|No ejecutado aun|
+| E2E nativo ampliado|Ollama real, gateway, BookingService, MySQL y outbox simulada|39/39 Dental,39/39 Tattoo,39/39 generico; Dental repetido tras activar guarda real de recursos|
+| Confirmacion obsoleta|3unidad+4MySQL; cambio de operacion invalida token|Aprobado; cero citas durante rechazo|
+| Estado y topicos|15estado,54semantica,7preguntas de memoria|Aprobado|
+| Smoke maestro|11etapas, incluidos preflight, contratosTLS y fixtures, PHP y gateway|11aprobadas en finish-validation-20261128-164624|
+| Chrome conversacion nativa|Login original, formulario completo, propuesta, confirmacion y calendario|7aprobadas; persistencia MySQL adicional verificada|
+| MySQL concurrencia|7escenarios; generico2/5/10competidores|Una cita fisica por horario; conflictos controlados|
+| Laravel/persistencia|13controles nativos,20persistencia;12suites profundas|Exit0; alcance detallado en logs privados|
+| Flujos simulados|Tattoo yDental33cada uno; HTTP3etapas,10webhooks firmados|Aprobado; no Meta real|
+| Audio|FFmpeg real OGG/Opus,5comprobaciones|Aprobado decoder; transcripcionproveedor simulada|
+| Worker privado|EjecutableCLI real, HTTPSlocal yOllama; corte yreanudacion deacuse|Aprobado sin repetir inferencia;4regresiones protocolo adicionales|
+| Resistencia HTTP|601,66s,340requests,1lector,PHPmonoproceso; carga mixta local|0errores,p50757,81ms,p95933,05ms,p991025,51ms|
+| Drenaje cola|177jobs sinteticos persistidos,workerLaravel real|177procesados,0pendientes,0fallidos; automatizacionIA desactivada en este drenaje|
+| Seguridad dirigida|XML8+12, firma efimera nofiscal3, serializacion10,TokenGuard19+13,fronteraHTTP18+6,PDF local|Aprobado alcance probado;117avisos de dependencias siguen abiertos|
+| Restauracion bases|5DB,1425tablas,instancia aislada13330|Conteos ydigests coinciden|
+| Restauracion Git|10bundles privados,9838archivos,commit3e30c5ba|fsck ycheckout aprobados sinobjetos delrepositorioactivo|
+
+Los tiempos de evaluacion miden propuesta estructurada, no tiempo al primer token. Las conversaciones de evaluacion usan hechos sinteticos y politica PHP real; no equivalen a500reservas MySQL. Los E2E nativos acreditan por separado la persistencia. Las plantillas compartidas correlacionan muestras: no representan garantia poblacional.
+
+Revision linguistica independiente: PENDIENTE. No existe puntuacion humana90%. Meta, OpenAIcomercial, VPS ySUNAT no conectados. Ningun resultado declara aptitud productiva.
+
+Carga HTTP adicional:4workers CGI,1/5/10lectores: p95=799,67/1081,38/2921,86ms. Umbral2000ms:5lectores aprobados;10fallan. Con8workers el nivel10 se detuvo por CPU mayor90% durante5muestras; no se declara aprobado. Pools propios detenidos. Evidencia HTTP_LOAD_COMPARISON.json.
+
+PDFaislado: cotizacion original ficticia,PHP7.4/8.3,6controles de runtime/contrato; auditoria aislada sinavisos. El monolito conserva117avisos/23paquetes/15abandonados en auditoria completa oficial. No se sustituyo su renderer.

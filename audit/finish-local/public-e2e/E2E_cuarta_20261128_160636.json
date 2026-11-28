@@ -1,0 +1,651 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "assertions": 39,
+  "transcript": [
+    {
+      "user": "Quiero Corte personalizado ficticio con Elena Profesional el 2027-01-09",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-09: 09:10, 09:25, 09:40, 09:55, 10:10, 10:25, 10:40, 10:55, 11:10, 11:25, 11:40, 11:55. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "09:10",
+            "end": "09:45"
+          },
+          {
+            "start": "09:25",
+            "end": "10:00"
+          },
+          {
+            "start": "09:40",
+            "end": "10:15"
+          },
+          {
+            "start": "09:55",
+            "end": "10:30"
+          },
+          {
+            "start": "10:10",
+            "end": "10:45"
+          },
+          {
+            "start": "10:25",
+            "end": "11:00"
+          },
+          {
+            "start": "10:40",
+            "end": "11:15"
+          },
+          {
+            "start": "10:55",
+            "end": "11:30"
+          },
+          {
+            "start": "11:10",
+            "end": "11:45"
+          },
+          {
+            "start": "11:25",
+            "end": "12:00"
+          },
+          {
+            "start": "11:40",
+            "end": "12:15"
+          },
+          {
+            "start": "11:55",
+            "end": "12:30"
+          },
+          {
+            "start": "12:10",
+            "end": "12:45"
+          },
+          {
+            "start": "14:10",
+            "end": "14:45"
+          },
+          {
+            "start": "14:25",
+            "end": "15:00"
+          },
+          {
+            "start": "14:40",
+            "end": "15:15"
+          },
+          {
+            "start": "14:55",
+            "end": "15:30"
+          },
+          {
+            "start": "15:10",
+            "end": "15:45"
+          },
+          {
+            "start": "15:25",
+            "end": "16:00"
+          },
+          {
+            "start": "15:40",
+            "end": "16:15"
+          },
+          {
+            "start": "15:55",
+            "end": "16:30"
+          },
+          {
+            "start": "16:10",
+            "end": "16:45"
+          },
+          {
+            "start": "16:25",
+            "end": "17:00"
+          },
+          {
+            "start": "16:40",
+            "end": "17:15"
+          },
+          {
+            "start": "16:55",
+            "end": "17:30"
+          },
+          {
+            "start": "17:10",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 69,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 09:10. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Corte personalizado ficticio con Elena Profesional para 2027-01-09 a las 09:10. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 70,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Cuanto cuesta V6 concurrency 5e16f974546847c9f0af8f0a",
+      "reply": {
+        "reply": "Corte personalizado ficticio (35 min): 47.00 PEN\nV6 concurrency 5e16f974546847c9f0af8f0a (30 min): precio por confirmar",
+        "outbox_id": 71,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Mejor otro profesional, aun no se cual",
+      "reply": {
+        "reply": "¿Con qué profesional prefieres atenderte?",
+        "outbox_id": 72,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Prefiero con Elena Profesional",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-09: 09:10, 09:25, 09:40, 09:55, 10:10, 10:25, 10:40, 10:55, 11:10, 11:25, 11:40, 11:55. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "09:10",
+            "end": "09:45"
+          },
+          {
+            "start": "09:25",
+            "end": "10:00"
+          },
+          {
+            "start": "09:40",
+            "end": "10:15"
+          },
+          {
+            "start": "09:55",
+            "end": "10:30"
+          },
+          {
+            "start": "10:10",
+            "end": "10:45"
+          },
+          {
+            "start": "10:25",
+            "end": "11:00"
+          },
+          {
+            "start": "10:40",
+            "end": "11:15"
+          },
+          {
+            "start": "10:55",
+            "end": "11:30"
+          },
+          {
+            "start": "11:10",
+            "end": "11:45"
+          },
+          {
+            "start": "11:25",
+            "end": "12:00"
+          },
+          {
+            "start": "11:40",
+            "end": "12:15"
+          },
+          {
+            "start": "11:55",
+            "end": "12:30"
+          },
+          {
+            "start": "12:10",
+            "end": "12:45"
+          },
+          {
+            "start": "14:10",
+            "end": "14:45"
+          },
+          {
+            "start": "14:25",
+            "end": "15:00"
+          },
+          {
+            "start": "14:40",
+            "end": "15:15"
+          },
+          {
+            "start": "14:55",
+            "end": "15:30"
+          },
+          {
+            "start": "15:10",
+            "end": "15:45"
+          },
+          {
+            "start": "15:25",
+            "end": "16:00"
+          },
+          {
+            "start": "15:40",
+            "end": "16:15"
+          },
+          {
+            "start": "15:55",
+            "end": "16:30"
+          },
+          {
+            "start": "16:10",
+            "end": "16:45"
+          },
+          {
+            "start": "16:25",
+            "end": "17:00"
+          },
+          {
+            "start": "16:40",
+            "end": "17:15"
+          },
+          {
+            "start": "16:55",
+            "end": "17:30"
+          },
+          {
+            "start": "17:10",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 73,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 09:10. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Corte personalizado ficticio con Elena Profesional para 2027-01-09 a las 09:10. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 74,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero cancelar mi cita",
+      "reply": {
+        "reply": "Cita #10: 2027-01-27 09:10 / confirmada\nCita #2: 2027-01-13 09:10 / cancelada\nCita #7: 2027-01-13 09:10 / cancelada\nCita #9: 2027-01-13 09:10 / cancelada\nCita #12: 2027-01-13 09:10 / cancelada\nCita #14: 2027-01-13 09:10 / cancelada\nCita #1: 2027-01-11 09:10 / cancelada\nCita #6: 2027-01-11 09:10 / cancelada\nCita #8: 2027-01-11 09:10 / cancelada\nCita #11: 2027-01-11 09:10 / cancelada",
+        "outbox_id": 75,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero una nueva cita para Corte personalizado ficticio con Elena Profesional el 2027-01-09",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-09: 09:10, 09:25, 09:40, 09:55, 10:10, 10:25, 10:40, 10:55, 11:10, 11:25, 11:40, 11:55. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "09:10",
+            "end": "09:45"
+          },
+          {
+            "start": "09:25",
+            "end": "10:00"
+          },
+          {
+            "start": "09:40",
+            "end": "10:15"
+          },
+          {
+            "start": "09:55",
+            "end": "10:30"
+          },
+          {
+            "start": "10:10",
+            "end": "10:45"
+          },
+          {
+            "start": "10:25",
+            "end": "11:00"
+          },
+          {
+            "start": "10:40",
+            "end": "11:15"
+          },
+          {
+            "start": "10:55",
+            "end": "11:30"
+          },
+          {
+            "start": "11:10",
+            "end": "11:45"
+          },
+          {
+            "start": "11:25",
+            "end": "12:00"
+          },
+          {
+            "start": "11:40",
+            "end": "12:15"
+          },
+          {
+            "start": "11:55",
+            "end": "12:30"
+          },
+          {
+            "start": "12:10",
+            "end": "12:45"
+          },
+          {
+            "start": "14:10",
+            "end": "14:45"
+          },
+          {
+            "start": "14:25",
+            "end": "15:00"
+          },
+          {
+            "start": "14:40",
+            "end": "15:15"
+          },
+          {
+            "start": "14:55",
+            "end": "15:30"
+          },
+          {
+            "start": "15:10",
+            "end": "15:45"
+          },
+          {
+            "start": "15:25",
+            "end": "16:00"
+          },
+          {
+            "start": "15:40",
+            "end": "16:15"
+          },
+          {
+            "start": "15:55",
+            "end": "16:30"
+          },
+          {
+            "start": "16:10",
+            "end": "16:45"
+          },
+          {
+            "start": "16:25",
+            "end": "17:00"
+          },
+          {
+            "start": "16:40",
+            "end": "17:15"
+          },
+          {
+            "start": "16:55",
+            "end": "17:30"
+          },
+          {
+            "start": "17:10",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 76,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 09:10. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Corte personalizado ficticio con Elena Profesional para 2027-01-09 a las 09:10. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 77,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta confirmada para el 2027-01-09 a las 09:10. Referencia: 15.",
+        "booking": {
+          "id": 15,
+          "business_id": 5,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-09",
+          "start": "09:10",
+          "end": "09:45",
+          "duration_minutes": 35,
+          "buffer_minutes": 10,
+          "status": "confirmed",
+          "version": 1,
+          "created_at": "2026-11-28 16:06:17",
+          "updated_at": "2026-11-28 16:06:17",
+          "origin": "assisted"
+        },
+        "outbox_id": 78,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero reprogramar cita #15 al 2027-01-11 a las 09:10",
+      "reply": {
+        "reply": "Solicitud de reprogramacion para cita #15 al 2027-01-11 a las 09:10. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 79,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta confirmada para el 2027-01-11 a las 09:10. Referencia: 15.",
+        "booking": {
+          "id": 15,
+          "business_id": 5,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-11",
+          "start": "09:10",
+          "end": "09:45",
+          "duration_minutes": 35,
+          "buffer_minutes": 10,
+          "status": "confirmed",
+          "version": 2,
+          "created_at": "2026-11-28 16:06:17",
+          "updated_at": "2026-11-28 16:06:24",
+          "origin": "assisted"
+        },
+        "outbox_id": 80,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero cancelar cita #15",
+      "reply": {
+        "reply": "Solicitud de cancelacion para cita #15 del 2027-01-11 a las 09:10. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 81,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta cancelada para el 2027-01-11 a las 09:10. Referencia: 15.",
+        "booking": {
+          "id": 15,
+          "business_id": 5,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-11",
+          "start": "09:10",
+          "end": "09:45",
+          "duration_minutes": 35,
+          "buffer_minutes": 10,
+          "status": "cancelled",
+          "version": 3,
+          "created_at": "2026-11-28 16:06:17",
+          "updated_at": "2026-11-28 16:06:29",
+          "origin": "assisted"
+        },
+        "outbox_id": 82,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero una nueva cita para Corte personalizado ficticio con Elena Profesional el 2027-01-13",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-13: 09:10, 09:25, 09:40, 09:55, 10:10, 10:25, 10:40, 10:55, 11:10, 11:25, 11:40, 11:55. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "09:10",
+            "end": "09:45"
+          },
+          {
+            "start": "09:25",
+            "end": "10:00"
+          },
+          {
+            "start": "09:40",
+            "end": "10:15"
+          },
+          {
+            "start": "09:55",
+            "end": "10:30"
+          },
+          {
+            "start": "10:10",
+            "end": "10:45"
+          },
+          {
+            "start": "10:25",
+            "end": "11:00"
+          },
+          {
+            "start": "10:40",
+            "end": "11:15"
+          },
+          {
+            "start": "10:55",
+            "end": "11:30"
+          },
+          {
+            "start": "11:10",
+            "end": "11:45"
+          },
+          {
+            "start": "11:25",
+            "end": "12:00"
+          },
+          {
+            "start": "11:40",
+            "end": "12:15"
+          },
+          {
+            "start": "11:55",
+            "end": "12:30"
+          },
+          {
+            "start": "12:10",
+            "end": "12:45"
+          },
+          {
+            "start": "14:10",
+            "end": "14:45"
+          },
+          {
+            "start": "14:25",
+            "end": "15:00"
+          },
+          {
+            "start": "14:40",
+            "end": "15:15"
+          },
+          {
+            "start": "14:55",
+            "end": "15:30"
+          },
+          {
+            "start": "15:10",
+            "end": "15:45"
+          },
+          {
+            "start": "15:25",
+            "end": "16:00"
+          },
+          {
+            "start": "15:40",
+            "end": "16:15"
+          },
+          {
+            "start": "15:55",
+            "end": "16:30"
+          },
+          {
+            "start": "16:10",
+            "end": "16:45"
+          },
+          {
+            "start": "16:25",
+            "end": "17:00"
+          },
+          {
+            "start": "16:40",
+            "end": "17:15"
+          },
+          {
+            "start": "16:55",
+            "end": "17:30"
+          },
+          {
+            "start": "17:10",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 83,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 09:10. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Corte personalizado ficticio con Elena Profesional para 2027-01-13 a las 09:10. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 84,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "si",
+      "reply": {
+        "reply": "Para confirmar esta solicitud, responde exactamente CONFIRMAR [CODIGO_REDACTADO]. Todavia no se ha realizado una nueva operacion.",
+        "outbox_id": 85,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta confirmada para el 2027-01-13 a las 09:10. Referencia: 16.",
+        "booking": {
+          "id": 16,
+          "business_id": 5,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-13",
+          "start": "09:10",
+          "end": "09:45",
+          "duration_minutes": 35,
+          "buffer_minutes": 10,
+          "status": "confirmed",
+          "version": 1,
+          "created_at": "2026-11-28 16:06:36",
+          "updated_at": "2026-11-28 16:06:36",
+          "origin": "assisted"
+        },
+        "outbox_id": 86,
+        "state": "completed"
+      }
+    }
+  ],
+  "source_sha256": "7ab6851fc719b44e21a102fd5411cd2f57c1dc432195562e39efc1666490a77f",
+  "redactions": [
+    "Ephemeral fictional confirmation codes; original evidence retained locally"
+  ]
+}
