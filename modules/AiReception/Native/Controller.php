@@ -28,7 +28,12 @@ class Controller extends \Illuminate\Routing\Controller
     public function page(Request $r)
     {
         $page = in_array($r->segment(2), ['professionals', 'services', 'settings'], true) ? 'settings' : ($r->segment(2) === 'agent' ? 'agent' : 'calendar');
-        return view('aireception::agenda', compact('page') + ['module' => $this->module($r)]);
+        $agentMode = 'Atencion administrativa';
+        if ($page === 'agent') {
+            $configuration = app(AgentSettings::class)->privateConfiguration();
+            $agentMode = empty($configuration['enabled']) ? 'Agente desactivado' : (($configuration['mode'] ?? 'simulated') === 'local' ? 'Ollama local' : (($configuration['mode'] ?? 'simulated') === 'sandbox' ? 'Proveedor de pruebas' : 'Respuestas simuladas'));
+        }
+        return view('aireception::agenda', compact('page', 'agentMode') + ['module' => $this->module($r)]);
     }
     public function bootstrap(Request $r)
     {

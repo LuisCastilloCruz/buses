@@ -11,6 +11,11 @@ final class ReceptionTools {
  public function availableDefinitions(array $selection,string $text='',array $state=[],bool $booking=true):array {
   $act=ReceptionAct::kind($text);
   if($act==='service_inquiry')$act=in_array('service_id',$state['explicit_fields']??[],true)?'catalogue':'knowledge';
+  if($booking&&!empty($state['clarification_fields'])&&in_array($act,['booking','other','change'],true)){
+   $map=['service_id'=>'service','professional_id'=>'professional','day'=>'day','start'=>'time'];$ask=[];
+   foreach($state['clarification_fields'] as $field)if(isset($map[$field]))$ask[]=$map[$field];
+   if($ask)foreach($this->definitions() as $tool)if($tool['name']==='clarify_selection'){$tool['parameters']['properties']['field']['enum']=$ask;return [$tool];}
+  }
   $tools=[];$fields=['service'=>'service_id','professional'=>'professional_id','day'=>'day','time'=>'start'];$missing=[];
   foreach($fields as $field=>$key)if(!isset($selection[$key]))$missing[]=$field;
   foreach($this->definitions() as $tool){

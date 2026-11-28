@@ -95,6 +95,9 @@ jobs:
           php native-lab/v71-new-request-test.php
           php native-lab/v72-policy-tests.php
           php native-lab/finish-intent-tests.php
+          php native-lab/finish-ambiguous-change-test.php
+          php native-lab/finish-policy-question-tests.php
+          php native-lab/finish-http-boundary-tests.php
 
   gateway:
     name: Isolated gateway contracts

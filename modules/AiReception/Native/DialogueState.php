@@ -2,8 +2,13 @@
 namespace Modules\AiReception\Native;
 /** Deterministic state transitions. Provider output is never confirmation or identity. */
 final class DialogueState {
- public static function advance(array $old,array $selection,string $text):array {
+ public static function advance(array $old,array $selection,string $text,array $explicit=[]):array {
   $state=$old+['intent'=>'information','phase'=>'collecting','selection'=>[],'offered'=>[],'pending'=>null,'booking_id'=>null,'site_id'=>null];
+  $resolved=$explicit;
+  foreach($selection as $field=>$value)if(($old['selection'][$field]??null)!==$value)$resolved[]=$field;
+  $clear=ReceptionAct::clearedFields($text,$resolved);
+  foreach($clear as $field){unset($selection[$field]);if($field!=='start')unset($selection['start']);}
+  $state['clarification_fields']=array_values(array_filter(array_unique(array_merge($old['clarification_fields']??[],$clear)),function($field)use($selection){return !isset($selection[$field]);}));
   $changed=false;foreach(['service_id','professional_id','day','start'] as $key)if(($state['selection'][$key]??null)!==($selection[$key]??null))$changed=true;
   if($changed){$state['pending']=null;$state['phase']='collecting';foreach(['service_id','professional_id','day'] as $key)if(($state['selection'][$key]??null)!==($selection[$key]??null)){$state['offered']=[];break;}}
   $state['selection']=$selection;if(preg_match('/^(no|mejor no|ya no)\b/iu',trim($text))){$state['pending']=null;$state['offered']=[];$state['phase']='clarification';}

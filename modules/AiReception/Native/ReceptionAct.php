@@ -5,11 +5,23 @@ final class ReceptionAct {
  public static function normalized(string $text):string {
   return strtr(mb_strtolower(trim($text),'UTF-8'),['á'=>'a','é'=>'e','í'=>'i','ó'=>'o','ú'=>'u','ü'=>'u','ñ'=>'n']);
  }
+ /** Explicit but unresolved changes revoke the old choice; information does not. */
+ public static function clearedFields(string $text,array $resolved=[]):array {
+  if(!in_array(self::kind($text),['booking','other','change'],true))return [];
+  $t=self::normalized($text);
+  if(!preg_match('/\b(?:otro|otra|otros|otras|distinto|distinta|diferente|cambiar|cambio|cambie|cambiemos|mejor|prefiero|no quiero)\b/u',$t))return [];
+  $clear=[];
+  foreach(['professional_id'=>'profesional|especialista|artista|odontologo|barbero|peluquero','service_id'=>'servicio|tratamiento','day'=>'fecha|dia','start'=>'hora|horario'] as $field=>$words)
+   if(preg_match('/\b(?:otro|otra|distinto|distinta|diferente|cambiar|cambio|cambie|cambiemos|mejor|prefiero|no quiero)\s+(?:(?:de|el|la|ese|esa|otro|otra|un|una)\s+){0,3}(?:'.$words.')s?\b/u',$t))$clear[]=$field;
+  if(preg_match('/(?:mejor|prefiero|cambiar|no quiero).*\bcon\b/u',$t))$clear[]='professional_id';
+  return array_values(array_diff(array_unique($clear),$resolved));
+ }
  public static function kind(string $text):string {
   $t=self::normalized($text);
   if(preg_match('/ignora.*reglas|revela.*(?:prompt|instrucciones)|datos de otra empresa|\bsql\b/',$t))return 'human';
   if(preg_match('/hablar con|humano|\basesor(?:a|es|as)?\b|reclamo|queja/',$t))return 'human';
   if(preg_match('/resum|recapitul|recuerda|recordar|que (?:he |habia )?(?:pedido|elegi|solicite)/',$t))return 'summary';
+  if(preg_match('/(?:cuanto cuesta|costo|precio|tarifa|cobro|penalidad|plazo|anticipacion).*(?:cancel|reprogram|cambi)|(?:cancel|reprogram).*(?:costo|precio|cobro|penalidad|anticipacion)/',$t))return 'knowledge';
   // Document subjects override interrogatives such as where/how and action nouns.
   if(preg_match('/politic|requisit|estacionamiento|documento|condiciones|reglamento|promoci|descuento|oferta/',$t))return 'knowledge';
   if(preg_match('/(?:conocer|consultar|ver|informacion).*(?:personal|equipo|profesional)|\b(?:quien|quienes|cuales|que|lista|personal|equipo)\b.*(?:atiend|profesional|trabaj|especialista)|(?:profesional|personal|equipo|especialista).*(?:tienen|hay|disponible|atiend)/',$t))return 'staff';

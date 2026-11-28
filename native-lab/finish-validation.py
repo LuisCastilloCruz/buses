@@ -16,8 +16,8 @@ def main():
  if a.resume: assert record['database']==native.snapshot(),'Database changed since checkpoint; inspect interrupted state before replay'
  assert record['profile']==a.profile and record['code']==h.hexdigest(),'Code/profile changed; use a new run'
  suites={
- 'smoke':[[PHP,'native-lab/finish-intent-tests.php'],['powershell','-NoProfile','-File','native-lab/run-v72-validation.ps1','-Profile','smoke']],
- 'integration':[[PHP,'native-lab/finish-native-tests.php','dental'],[sys.executable,'-X','utf8','native-lab/run-v7-validation.py','--profile','integration']],
+ 'smoke':[[PHP,'native-lab/finish-intent-tests.php'],[PHP,'native-lab/finish-ambiguous-change-test.php'],[PHP,'native-lab/finish-policy-question-tests.php'],['powershell','-NoProfile','-File','native-lab/run-v72-validation.ps1','-Profile','smoke']],
+ 'integration':[[PHP,'native-lab/finish-native-tests.php','dental'],[PHP,'native-lab/finish-ambiguous-mysql-tests.php','dental'],[sys.executable,'-X','utf8','native-lab/run-v7-validation.py','--profile','integration']],
  'http':[[sys.executable,'-X','utf8','native-lab/run-v7-validation.py','--profile','functional']],
  'browser':[[sys.executable,'-X','utf8','native-lab/run-v7-validation.py','--profile','browser'],[NODE,'native-lab/browser-v72-conversations.mjs'],[NODE,'native-lab/browser-finish-generic.mjs']],
  'e2e':[['powershell','-NoProfile','-File','native-lab/run-v72-validation.ps1','-Profile','e2e'],['powershell','-NoProfile','-File','native-lab/finish-generic-e2e.ps1']],
@@ -26,7 +26,7 @@ def main():
  'audio':[[sys.executable,'native-lab/finish-audio-validation.py']],
  'load':[[sys.executable,'qa/performance/http-load.py','--users','1,5,10','--seconds','30']],
  'soak':[[sys.executable,'qa/performance/http-load.py','--users','1','--seconds','600','--soak']],
- 'security':[[PHP,'native-lab/finish-legacy-storage-tests.php'],[PHP,'native-lab/finish-xml-tests.php'],[PHP,'native-lab/token-guard-tests.php'],[PHP,'native-lab/token-guard-integration.php','dental'],[PHP,'native-lab/finish-pdf-tests.php','dental']],
+ 'security':[[PHP,'native-lab/finish-http-boundary-tests.php'],[PHP,'native-lab/finish-legacy-storage-tests.php'],[PHP,'native-lab/finish-xml-tests.php'],[PHP,'native-lab/token-guard-tests.php'],[PHP,'native-lab/token-guard-integration.php','dental'],[PHP,'native-lab/finish-pdf-tests.php','dental']],
  'recovery':[[sys.executable,'native-lab/backup-restore-v6.py','--offline-source']]}
  suites['full']=[cmd for name in ['smoke','security','audio','integration','http','browser','e2e','quality','load','stress','soak','recovery'] for cmd in suites[name]]
  suites[a.profile].insert(0,[sys.executable,'qa/performance/preflight.py'])

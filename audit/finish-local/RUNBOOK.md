@@ -1,0 +1,54 @@
+# Ejecucion local segura
+
+## Instalacion existente
+
+Trabajar en `C:\Users\luis castillo\AiReception-lab\finish-local`, rama `feature/multifactura-aireception-finish-local`. No copiar configuracion del proyecto original ni de V6/V7. Las claves del laboratorio estan fuera de Git en `.native-runtime`; no incluirlas en capturas ni soporte publico.
+
+Desde PowerShell:
+
+```powershell
+Set-Location 'C:\Users\luis castillo\AiReception-lab\finish-local'
+.\native-lab\start-finish-local.ps1
+```
+
+El arranque verifica y reanuda servicios propios. No ejecuta migraciones, pruebas de carga ni llamadas a proveedores. URL de Superadministrador: `http://localhost:8883`. Empresas ficticias: `http://tattoo.localhost:8883`, `http://dental.localhost:8883`, `http://comercio.localhost:8883`, `http://cuarta.localhost:8883`. Consultar credenciales exclusivamente en `.native-runtime/ACCESS.txt` y el archivo privado de la cuarta empresa.
+
+Ollama se autoriza de forma explicita y temporal:
+
+```powershell
+.\native-lab\start-finish-local.ps1 -Ollama
+```
+
+Si el puerto 8901 ya tiene un proceso, el script se detiene para comprobar su propietario; no lo mata ni lo sustituye. La autorizacion local vence a las 24 horas. La configuracion por empresa debe tener modo Local y modelo `qwen3:1.7b`. OpenAI y Meta siguen desconectados. El indicador de modo no certifica disponibilidad: el gateway conserva las guardas y deriva si falla.
+
+## Configuracion desde MultiFactura
+
+1. Entrar con el login original. Superadministrador administra clientes, planes y permisos originales.
+2. Habilitar AiReception solamente en la empresa elegida. Los menus no sustituyen la autorizacion del servidor.
+3. En AiReception/configuracion del agente editar nombre, tono, actividad, instrucciones administrativas, FAQ y politicas. No introducir datos clinicos.
+4. Para servicios de cita genericos, elegir capacidad de citas por profesional. Por defecto esta desactivada. No usarla para habitaciones, mesas ni inventario.
+5. Crear servicios vinculados al catalogo original, duracion comprobada y profesionales con jornadas, descansos y excepciones. No estimar duraciones de citas heredadas.
+6. El catalogo de productos es opt-in y solo expone productos publicados para tienda; no publica todo el inventario.
+7. El conocimiento administrativo exige aprobacion, mantiene versiones y permite caducidad/eliminacion. Los precios y cupos siguen procediendo del backend.
+8. Probar en Recepcion con un cliente ficticio existente. Elegir servicio, profesional, fecha y horario. Confirmar la propuesta vigente; cambiar una dimension invalida la confirmacion anterior.
+9. Verificar la cita en el calendario compartido y su historial. Cancelar o reprogramar conserva la trazabilidad.
+
+## Pruebas y reanudacion
+
+```powershell
+python -X utf8 native-lab/finish-validation.py --profile smoke
+python -X utf8 native-lab/finish-validation.py --profile integration
+python -X utf8 native-lab/finish-validation.py --profile e2e
+```
+
+Perfiles `quality`, `stress`, `load`, `soak`, `recovery` y `full` son operaciones explicitas. No correr dos suites con Ollama a la vez ni restauraciones pesadas junto a inferencia. El runner persiste etapas, hash de codigo y digest de base. `--resume FECHA-HORA` solo admite exactamente ese estado; una etapa parcial exige inspeccion y no se repite ciegamente. Los transcripts por conversacion permiten conservar intentos fallidos y retomarlos en otro intento identificado.
+
+Tras suspension, comprobar Git, CHECKPOINT.md, puertos, propietarios y logs privados antes de reanudar. Nunca borrar marcadores de migracion para forzar un arranque.
+
+## Recuperacion
+
+Existe restauracion comprobada de cinco bases ficticias y 1425 tablas, con igualdad de conteos y digests. Los respaldos privados estan fuera del repositorio en `C:\Users\luis castillo\MultiFactura-private-backups`. Cada respaldo incluye manifiesto y hashes. Un bundle incremental requiere el commit base indicado en su manifiesto; verificarlo antes de recuperar. No restaurar sobre bases existentes: crear destino nuevo, comprobar puertos y nombres y comparar los digests.
+
+## Limites
+
+Este laboratorio no es un servicio 24/7. La HP puede suspenderse; los jobs privados conservan estado y no deben confirmar operaciones sin resultado persistido. El backend heredado debe permanecer en loopback. El proxy/gateway no elimina las vulnerabilidades de sus dependencias. No hay autorizacion de despliegue, cobros, SUNAT, Meta real ni conexion al VPS.

@@ -4,3 +4,5 @@ test('transient read-only health timeout recovers without lowering cold RAM guar
 test('unavailable health stops after three attempts',async()=>{let n=0;await assert.rejects(localHeadroom('qwen3:1.7b',{fetcher:async()=>{n++;throw new TypeError('fixture offline')},delay:async()=>{}}));assert.equal(n,3);});
 test('RAM safeguards are never retried or bypassed',async()=>{for(const [models,ram] of [[[],3.24],[ [{name:'qwen3:1.7b'}],2.29]]){let n=0;await assert.rejects(localHeadroom('qwen3:1.7b',{fetcher:async()=>{n++;return response(models)},freeMemory:()=>ram*1024**3,delay:async()=>{}}),/resource guard/);assert.equal(n,1);}});
 test('invalid health is rejected rather than treated as a loaded model',async()=>{await assert.rejects(localHeadroom('qwen3:1.7b',{fetcher:async()=>({ok:true,text:async()=>'{"models":{}}'}),freeMemory:()=>10*1024**3}),/Invalid local health/);});
+
+test('local provider source retains valid Spanish UTF-8',async()=>{const {readFile}=await import('node:fs/promises');const text=await readFile(new URL('./ollama.mjs',import.meta.url),'utf8');assert.ok(text.includes('espa\u00f1ol'));assert.equal(/[\u00c3\u00c2][\u0080-\u00bf]/u.test(text),false);});
