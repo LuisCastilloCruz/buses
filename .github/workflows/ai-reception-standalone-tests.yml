@@ -26,6 +26,8 @@ on:
       - 'app/Http/Controllers/Tenant/PurchaseController.php'
       - 'app/Providers/AuthServiceProvider.php'
       - 'qa/performance/**'
+      - 'qa/regressions/**'
+      - 'qa/recovery/**'
       - 'qa/ai-reception-evaluation/**'
       - 'audit/native-v7-1/**'
       - 'audit/native-v7-2/**'
@@ -95,6 +97,8 @@ jobs:
         run: |
           php native-lab/v7-unit-tests.php
           php native-lab/v71-state-tests.php
+          php qa/regressions/pending-intent.php
+          php qa/regressions/memory-question.php
           php native-lab/v71-new-request-test.php
           php native-lab/v72-policy-tests.php
           php native-lab/finish-intent-tests.php
