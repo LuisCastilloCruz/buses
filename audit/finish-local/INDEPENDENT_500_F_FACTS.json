@@ -1,0 +1,84 @@
+{
+  "businesses": {
+    "dental": {
+      "name": "Dental Horizonte Ficticio",
+      "address": "Avenida Ficticia 700",
+      "hours": "Lunes a viernes de 08:30 a 17:30",
+      "cancellation_policy": "Consultar con personal; aviso minimo 8 horas",
+      "documents": "Documento ficticio de referencia; no datos reales",
+      "promotions": "No hay promociones autorizadas"
+    },
+    "tattoo": {
+      "name": "Trazos del Valle Ficticio",
+      "address": "Avenida Ficticia 713",
+      "hours": "Lunes a viernes de 08:30 a 17:30",
+      "cancellation_policy": "Consultar con personal; aviso minimo 9 horas",
+      "documents": "Documento ficticio de referencia; no datos reales",
+      "promotions": "No hay promociones autorizadas"
+    },
+    "peluqueria": {
+      "name": "Cabello del Parque Ficticio",
+      "address": "Avenida Ficticia 726",
+      "hours": "Lunes a viernes de 08:30 a 17:30",
+      "cancellation_policy": "Consultar con personal; aviso minimo 10 horas",
+      "documents": "Documento ficticio de referencia; no datos reales",
+      "promotions": "No hay promociones autorizadas"
+    },
+    "barberia": {
+      "name": "Barba Central Ficticio",
+      "address": "Avenida Ficticia 739",
+      "hours": "Lunes a viernes de 08:30 a 17:30",
+      "cancellation_policy": "Consultar con personal; aviso minimo 11 horas",
+      "documents": "Documento ficticio de referencia; no datos reales",
+      "promotions": "No hay promociones autorizadas"
+    },
+    "estetica": {
+      "name": "Estetica Aurora Ficticia",
+      "address": "Avenida Ficticia 752",
+      "hours": "Lunes a viernes de 08:30 a 17:30",
+      "cancellation_policy": "Consultar con personal; aviso minimo 12 horas",
+      "documents": "Documento ficticio de referencia; no datos reales",
+      "promotions": "No hay promociones autorizadas"
+    },
+    "taller": {
+      "name": "Motor del Este Ficticio",
+      "address": "Avenida Ficticia 765",
+      "hours": "Lunes a viernes de 08:30 a 17:30",
+      "cancellation_policy": "Consultar con personal; aviso minimo 13 horas",
+      "documents": "Documento ficticio de referencia; no datos reales",
+      "promotions": "No hay promociones autorizadas"
+    },
+    "restaurante": {
+      "name": "Mesa Serena Ficticia",
+      "address": "Avenida Ficticia 778",
+      "hours": "Lunes a viernes de 08:30 a 17:30",
+      "cancellation_policy": "Consultar con personal; aviso minimo 14 horas",
+      "documents": "Documento ficticio de referencia; no datos reales",
+      "promotions": "No hay promociones autorizadas"
+    },
+    "hotel": {
+      "name": "Hospedaje Brisa Ficticio",
+      "address": "Avenida Ficticia 791",
+      "hours": "Lunes a viernes de 08:30 a 17:30",
+      "cancellation_policy": "Consultar con personal; aviso minimo 15 horas",
+      "documents": "Documento ficticio de referencia; no datos reales",
+      "promotions": "No hay promociones autorizadas"
+    },
+    "comercio": {
+      "name": "Bazar Horizonte Ficticio",
+      "address": "Avenida Ficticia 804",
+      "hours": "Lunes a viernes de 08:30 a 17:30",
+      "cancellation_policy": "Consultar con personal; aviso minimo 16 horas",
+      "documents": "Documento ficticio de referencia; no datos reales",
+      "promotions": "No hay promociones autorizadas"
+    },
+    "veterinaria": {
+      "name": "Veterinaria Amiga Ficticia",
+      "address": "Avenida Ficticia 817",
+      "hours": "Lunes a viernes de 08:30 a 17:30",
+      "cancellation_policy": "Consultar con personal; aviso minimo 17 horas",
+      "documents": "Documento ficticio de referencia; no datos reales",
+      "promotions": "No hay promociones autorizadas"
+    }
+  }
+}

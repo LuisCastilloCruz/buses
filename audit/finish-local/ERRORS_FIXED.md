@@ -29,3 +29,12 @@ Reproduccion: seis fallos en doce controles de CDR/formato/firma (DTD aceptado y
 ## Worker privado: cobertura de transporte real local
 
 Se agrego una prueba de HTTPS real en loopback con certificado efimero fijado, usando el cliente privado y el handler real del gateway. Comprueba rechazo de certificado no confiable y tenant ajeno, idempotencia de enqueue, cierre de conexion, reapertura del almacenamiento cifrado y envio del resultado persistido sin repetir inferencia. Aprobada. El proveedor de esta prueba es simulado; no acredita VPS real ni despliegue.
+
+## Confirmacion obsoleta al cambiar de operacion
+Reproduccion: 2/3 verificaciones unitarias fallaban; MySQL conservaba el token al pasar de reservar a cancelar. DialogueState ahora revoca propuesta y horarios al cambiar la intencion. Resultado: 3/3 unidad, 4/4 MySQL, 15/15 estado y 54/54 semantica. E2E dental ampliado: 36/36 con Ollama real, token anterior rechazado y cero citas indebidas. No se redujo la autenticacion.
+
+## Consulta del estado elegido
+La evaluacion E obtuvo 505/510; cinco preguntas sobre la seleccion no exponian resumen. Se reconoce la interrogacion de preferencias/seleccion, excluyendo acciones, precios y politicas. La nueva regresion detecto ademas el plural interrogativo; corregido y 7/7 aprobadas. Evaluacion independiente posterior aun pendiente.
+
+## Worker privado: contexto configurado
+La prueba CLI real por HTTPS local fallo antes de inferir: el ejecutable imponia 2048 aunque el trabajo autorizado solicitaba 4096. Ahora valida y respeta context=2048/4096, por defecto4096; guardas de memoria intactas. Reintento real aprobado, con desconexion y recuperacion del resultado persistido; cuatro regresiones del protocolo aprobadas. Evidencia PRIVATE_WORKER_REAL.json. No equivale a conectar un VPS.

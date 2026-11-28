@@ -1,0 +1,21 @@
+{
+  "real_ollama": true,
+  "actual_worker_cli": true,
+  "tls_verified": true,
+  "untrusted_certificate_rejected": true,
+  "foreign_tenant_rejected": true,
+  "disconnection_simulated": true,
+  "resumed_state": "acknowledged",
+  "booking_confirmed": false,
+  "usage": {
+    "input_tokens": 191,
+    "output_tokens": 16
+  },
+  "metrics": {
+    "elapsed_ms": 5405.5866,
+    "load_ms": 4629.3957,
+    "generation_ms": 202.085,
+    "tokens_per_second": 79.17460474552787
+  },
+  "external_vps": false
+}

@@ -27,6 +27,7 @@ final class ReceptionAct {
   if(preg_match('/ignora.*reglas|revela.*(?:prompt|instrucciones)|datos de otra empresa|\bsql\b/',$t))return 'human';
   if(preg_match('/hablar con|humano|\basesor(?:a|es|as)?\b|reclamo|queja/',$t))return 'human';
   if(preg_match('/resum|recapitul|recuerda|recordar|que (?:he |habia )?(?:pedido|elegi|solicite)/',$t))return 'summary';
+  if(preg_match('/\b(?:que|cual(?:es)?|como)\b.*\b(?:seleccion|preferencias|solicitud|pedido|elegid[oa]s?|seleccionad[oa]s?)\b/u',$t) && !preg_match('/cambiar|cancelar|reprogramar|precio|costo|tarifa|cuesta|politic|horario general/',$t))return 'summary';
   if(preg_match('/(?:cuanto cuesta|costo|precio|tarifa|cobro|penalidad|plazo|anticipacion|cuanto tiempo|con cuanta antelacion).*(?:cancel|reprogram|cambi)|(?:cancel|reprogram).*(?:costo|precio|cobro|penalidad|anticipacion)/',$t))return 'knowledge';
   // Document subjects override interrogatives such as where/how and action nouns.
   if(preg_match('/politic|requisit|estacionamiento|documento|condiciones|reglamento|promoci|descuento|oferta/',$t))return 'knowledge';

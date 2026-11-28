@@ -21,6 +21,8 @@ final class DialogueState {
   } elseif ($act==='booking' && $state['intent']==='information') {
    $state['intent']='book';
   }
+  // Confirmation is bound to the requested operation as well as its dimensions.
+  if (($old['intent']??'information')!==$state['intent']) {$state['pending']=null;$state['offered']=[];$state['phase']='collecting';}
   if(preg_match('/(?:cita|reserva)\s*#\s*(\d+)/iu',$text,$m))$state['booking_id']=(int)$m[1];
   $required=$state['intent']==='cancel'?['booking_id']:($state['intent']==='reschedule'?['booking_id','day','start']:['service_id','professional_id','day','start']);$state['missing']=[];foreach($required as $key)if($key==='booking_id'?!$state['booking_id']:!isset($selection[$key]))$state['missing'][]=$key;
   return $state;
