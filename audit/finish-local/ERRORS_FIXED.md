@@ -56,3 +56,11 @@ RAG real MySQL:2fallos/3controles (tilde y palabra comun). La busqueda normaliza
 Los titulos documentales admitian instrucciones y cadenas con formato de clave aunque el cuerpo estuviera protegido:2fallos/8controles. Se aplican ahora a titulo+cuerpo las validaciones existentes. Reintento8/8 y suites20/20+13/13 aprobadas. No se publican valores secretos; los probes son ficticios.
 
 Reanudacion del evaluador: dos procesos reales Ollama,3turnos iniciales y22nuevas inferencias,25/25correctos, prefijo identico. Los guardas unitarios de reanudacion/estres aprobaron6pruebas. No acredita recuperacion de una reserva por si mismo; esa cobertura corresponde al E2E/MySQL separado.
+
+## Correcciones posteriores a G independiente (413/500; no aprobado)
+
+La negacion global descartaba tambien entidades afirmativas; `sin cambiar la fecha` invalidaba la fecha. Reproduccion:15 fallos/21 controles y fallo MySQL con perdida de profesional y fecha. `PreferenceText` limita la negacion a su clausula y separa las instrucciones de conservar dimensiones. Reintento:21/21 y memoria MySQL correcta, con rollback de los fixtures.
+
+Las preguntas administrativas sobre pagos/admisiones y condiciones de cancelacion no autorizan cambios. El tema informativo precede a la solicitud de resumen; una preferencia pendiente no oculta una solicitud de cancelar una cita existente. Una primera reordenacion fallo `memory-question.php`; se corrigio y la suite smoke completa paso14etapas.
+
+Consulta de disponibilidad:6 fallos/7 controles por herramientas demasiado amplias; ahora7/7. No se ofrece preparar una cita al preguntar por horarios, ni elegir hora antes de conocer servicio/profesional/fecha. Los giros sin agenda derivan. Las expectativas se mantuvieron. G500 se repite como regresion conocida; aun falta una nueva evaluacion independiente.

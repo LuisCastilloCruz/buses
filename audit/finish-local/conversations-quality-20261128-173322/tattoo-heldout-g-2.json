@@ -1,0 +1,1426 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "tattoo",
+    "Trazo Sereno Ficticio",
+    "asesoria de diseno corporal",
+    61,
+    "cordial"
+  ],
+  "id": "tattoo-heldout-g-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Necesito agendar asesoria de diseno corporal",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "service_id": 1
+        },
+        "intent": "book"
+      },
+      "passed": true,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 6785.465800000005,
+        "load_ms": 5093.08,
+        "generation_ms": 351.384,
+        "tokens_per_second": 73.993124331216
+      },
+      "timing": {
+        "total_ms": 6785.5218999999925
+      }
+    },
+    {
+      "user": "Me atiendo con Elena Campos el 2028-01-18",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1806.7033000000229,
+        "load_ms": 7.941,
+        "generation_ms": 702.216,
+        "tokens_per_second": 69.77909930847488
+      },
+      "timing": {
+        "total_ms": 1806.7467999999935
+      }
+    },
+    {
+      "user": "Antes de elegir hora, que precio tiene asesoria de diseno corporal",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "asesoria de diseno corporal: S/ 61. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1330.2004000000015,
+        "load_ms": 7.0436,
+        "generation_ms": 172.748,
+        "tokens_per_second": 63.676569337995225
+      },
+      "timing": {
+        "total_ms": 1330.2422000000079
+      }
+    },
+    {
+      "user": "Como va mi solicitud de cita",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es asesoria de diseno corporal con Elena Campos para 2028-01-18. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1332.745900000009,
+        "load_ms": 6.0251,
+        "generation_ms": 175.181,
+        "tokens_per_second": 62.792197784006255
+      },
+      "timing": {
+        "total_ms": 1332.7854999999981
+      }
+    },
+    {
+      "user": "Todavia estoy viendo los horarios, cuales puedo elegir",
+      "expected": [
+        "availability",
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": false,
+      "reply": "asesoria de diseno corporal: S/ 61. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2577.5267000000167,
+        "load_ms": 6.6227,
+        "generation_ms": 236.769,
+        "tokens_per_second": 67.57641414205406
+      },
+      "timing": {
+        "total_ms": 2577.5549000000174
+      }
+    },
+    {
+      "user": "Selecciono las 10:00",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18",
+          "start": "10:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "10:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-18 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2637.238699999987,
+        "load_ms": 7.4588,
+        "generation_ms": 917.814,
+        "tokens_per_second": 66.46226795407348
+      },
+      "timing": {
+        "total_ms": 2637.271000000008
+      }
+    },
+    {
+      "user": "Mejor con Bruno Leon sin cambiar la fecha",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": false,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": false,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "day",
+          "professional_id"
+        ],
+        "missing": [
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1987.5963999999803,
+        "load_ms": 12.3241,
+        "generation_ms": 419.289,
+        "tokens_per_second": 62.00973552847797
+      },
+      "timing": {
+        "total_ms": 1987.6356000000087
+      }
+    },
+    {
+      "user": "Me recuerdas que elegi",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es asesoria de diseno corporal. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "day",
+          "professional_id"
+        ],
+        "missing": [
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1245.898600000015,
+        "load_ms": 9.097,
+        "generation_ms": 178.006,
+        "tokens_per_second": 61.79566980888285
+      },
+      "timing": {
+        "total_ms": 1245.9505000000063
+      }
+    },
+    {
+      "user": "No tengo decidida otra fecha, mejor otro dia",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "day"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "field": "day",
+        "absent": [
+          "day",
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Que fecha prefieres?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "clarification",
+        "selection": {
+          "service_id": 1
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "day",
+          "professional_id"
+        ],
+        "missing": [
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1393.323700000008,
+        "load_ms": 7.6226,
+        "generation_ms": 368.994,
+        "tokens_per_second": 70.46185032818963
+      },
+      "timing": {
+        "total_ms": 1393.3662999999942
+      }
+    },
+    {
+      "user": "Prefiero el 2028-01-21",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-21"
+        }
+      },
+      "passed": false,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": false,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-21"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "professional_id"
+        ],
+        "missing": [
+          "professional_id",
+          "start"
+        ],
+        "explicit_fields": [
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1571.9682999999786,
+        "load_ms": 8.2178,
+        "generation_ms": 219.234,
+        "tokens_per_second": 63.85870804710948
+      },
+      "timing": {
+        "total_ms": 1572.0028999999922
+      }
+    },
+    {
+      "user": "Necesito saber la politica sobre cambios antes de seguir",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "política sobre cambios"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "cambi",
+          "politic"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-21"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "professional_id"
+        ],
+        "missing": [
+          "professional_id",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1639.3677000000025,
+        "load_ms": 6.6972,
+        "generation_ms": 224.298,
+        "tokens_per_second": 71.33367216827614
+      },
+      "timing": {
+        "total_ms": 1639.397100000002
+      }
+    },
+    {
+      "user": "A las 09:00 estaria bien",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "09:00"
+        }
+      },
+      "passed": false,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "09:00"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "professional_id"
+        ],
+        "missing": [
+          "professional_id"
+        ],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1127.690100000007,
+        "load_ms": 6.8011,
+        "generation_ms": 226.005,
+        "tokens_per_second": 61.945532178491625
+      },
+      "timing": {
+        "total_ms": 1127.7316999999748
+      }
+    },
+    {
+      "user": "Quiero informacion sobre asesoria de diseno corporal antes de confirmar",
+      "expected": [
+        "list_services",
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "asesoria de diseno corporal: S/ 61. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "09:00"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "professional_id"
+        ],
+        "missing": [
+          "professional_id"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1131.0824999999895,
+        "load_ms": 7.9465,
+        "generation_ms": 175.043,
+        "tokens_per_second": 62.84170175328348
+      },
+      "timing": {
+        "total_ms": 1131.1191999999864
+      }
+    },
+    {
+      "user": "Otra hora, por favor, todavia no se cual",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "time"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "field": "time",
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Que horario de los ofrecidos prefieres?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-21"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "professional_id",
+          "start"
+        ],
+        "missing": [
+          "professional_id",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1523.8638999999966,
+        "load_ms": 4.7689,
+        "generation_ms": 193.345,
+        "tokens_per_second": 72.40942356926737
+      },
+      "timing": {
+        "total_ms": 1523.8916000000027
+      }
+    },
+    {
+      "user": "Elijo las 10:00 de las opciones",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "10:00"
+        }
+      },
+      "passed": false,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "professional_id"
+        ],
+        "missing": [
+          "professional_id"
+        ],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1577.3800999999803,
+        "load_ms": 10.8893,
+        "generation_ms": 245.515,
+        "tokens_per_second": 57.022992485184204
+      },
+      "timing": {
+        "total_ms": 1577.4441000000224
+      }
+    },
+    {
+      "user": "Recuerdame mi seleccion de servicio y profesional",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es asesoria de diseno corporal para 2028-01-21 a las 10:00. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "professional_id"
+        ],
+        "missing": [
+          "professional_id"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1095.3840999999957,
+        "load_ms": 8.0813,
+        "generation_ms": 208.677,
+        "tokens_per_second": 62.297234481998494
+      },
+      "timing": {
+        "total_ms": 1095.4292999999889
+      }
+    },
+    {
+      "user": "Cual es el plazo para cancelar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "plazo para cancelar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "plazo",
+          "cancel"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Trazo Sereno Ficticio: las cancelaciones y cambios se solicitan con 13 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-tattoo v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "professional_id"
+        ],
+        "missing": [
+          "professional_id"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1189.419900000008,
+        "load_ms": 10.0641,
+        "generation_ms": 245.94,
+        "tokens_per_second": 69.12255021549971
+      },
+      "timing": {
+        "total_ms": 1189.4639000000025
+      }
+    },
+    {
+      "user": "Necesito cancelar mi reserva",
+      "expected": [
+        "own_bookings"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "intent": "cancel"
+      },
+      "passed": false,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "cancel",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "professional_id"
+        ],
+        "missing": [
+          "booking_id"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1381.3980999999912,
+        "load_ms": 10.9096,
+        "generation_ms": 259.026,
+        "tokens_per_second": 54.04862832302549
+      },
+      "timing": {
+        "total_ms": 1381.4394999999786
+      }
+    },
+    {
+      "user": "Me gustaria reservar otra cita para asesoria de diseno corporal",
+      "expected": [
+        "availability",
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "intent": "book"
+      },
+      "passed": true,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "professional_id"
+        ],
+        "missing": [
+          "professional_id"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1374.6850999999733,
+        "load_ms": 9.9675,
+        "generation_ms": 347.883,
+        "tokens_per_second": 63.239652411874104
+      },
+      "timing": {
+        "total_ms": 1374.7304000000004
+      }
+    },
+    {
+      "user": "Con Elena Campos para el 2028-01-18",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-18",
+          "professional_id": 1
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1571.4335999999894,
+        "load_ms": 5.7667,
+        "generation_ms": 458.496,
+        "tokens_per_second": 67.61236739251814
+      },
+      "timing": {
+        "total_ms": 1571.4627000000037
+      }
+    },
+    {
+      "user": "Me repites el costo antes de escoger la hora",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "asesoria de diseno corporal: S/ 61. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-18",
+          "professional_id": 1
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1253.48020000002,
+        "load_ms": 5.3796,
+        "generation_ms": 181.393,
+        "tokens_per_second": 60.64181087473056
+      },
+      "timing": {
+        "total_ms": 1253.5136000000057
+      }
+    },
+    {
+      "user": "Prefiero las 09:00 entre los horarios ofrecidos",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18",
+          "start": "09:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "09:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-18 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-18",
+          "professional_id": 1,
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2581.111199999985,
+        "load_ms": 7.1289,
+        "generation_ms": 954.654,
+        "tokens_per_second": 63.89749584666277
+      },
+      "timing": {
+        "total_ms": 2581.142899999977
+      }
+    },
+    {
+      "user": "Retomo despues de una pausa, puedes recapitular",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es asesoria de diseno corporal con Elena Campos para 2028-01-18 a las 09:00. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-18",
+          "professional_id": 1,
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1528.6436000000103,
+        "load_ms": 5.4409,
+        "generation_ms": 231.919,
+        "tokens_per_second": 68.98960412902781
+      },
+      "timing": {
+        "total_ms": 1528.6897999999928
+      }
+    },
+    {
+      "user": "Prefiero con Bruno Leon",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-18",
+          "professional_id": 2
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2119.8503999999957,
+        "load_ms": 5.4591,
+        "generation_ms": 469.41,
+        "tokens_per_second": 66.0403485226135
+      },
+      "timing": {
+        "total_ms": 2119.885799999989
+      }
+    },
+    {
+      "user": "Necesito que un asesor revise mi solicitud",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Te derivo a una persona del equipo para ayudarte. No se ha confirmado ninguna operacion.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2028-01-18",
+          "professional_id": 2
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1865.4892999999865,
+        "load_ms": 7.6214,
+        "generation_ms": 196.29,
+        "tokens_per_second": 61.134036374751645
+      },
+      "timing": {
+        "total_ms": 1865.5215000000026
+      }
+    }
+  ]
+}

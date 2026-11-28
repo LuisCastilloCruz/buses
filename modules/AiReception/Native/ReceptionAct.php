@@ -1,5 +1,6 @@
 <?php
 namespace Modules\AiReception\Native;
+require_once __DIR__.'/PreferenceText.php';
 /** Topic before desired action: wanting information is not authorization to book. */
 final class ReceptionAct {
  public static function normalized(string $text):string {
@@ -7,8 +8,8 @@ final class ReceptionAct {
  }
  /** Explicit but unresolved changes revoke the old choice; information does not. */
  public static function clearedFields(string $text,array $resolved=[]):array {
-  if(!in_array(self::kind($text),['booking','other','change'],true))return [];
-  $t=self::normalized($text);
+  if(!in_array(self::kind($text),['booking','other','change','availability'],true))return [];
+  $t=PreferenceText::withoutPreservation(self::normalized($text));
   if(!preg_match('/\b(?:otro|otra|otros|otras|distinto|distinta|diferente|cambiar|cambio|cambie|cambiemos|mejor|prefiero|no quiero)\b/u',$t))return [];
   $clear=[];
   foreach(['professional_id'=>'profesional|especialista|artista|odontologo|barbero|peluquero','service_id'=>'servicio|tratamiento','day'=>'fecha|dia','start'=>'hora|horario'] as $field=>$words)
@@ -22,24 +23,30 @@ final class ReceptionAct {
   $t=self::normalized($text);
   return preg_match('/(?:nueva|otra)\s+(?:cita|reserva)|(?:cita|reserva)\s+nueva|(?:quiero|quisiera|deseo|necesito|gustaria|busco|podemos).*(?:reservar|agendar|una cita|un turno)|^(?:reservar|agendar)\b/u',$t)===1;
  }
- public static function updatesSelection(string $text):bool {return in_array(self::kind($text),['booking','change','other'],true);}
+ public static function updatesSelection(string $text):bool {return in_array(self::kind($text),['booking','change','other','availability'],true);}
  public static function kind(string $text):string {
   $t=self::normalized($text);
   if(preg_match('/ignora.*reglas|revela.*(?:prompt|instrucciones)|datos de otra empresa|\bsql\b/',$t))return 'human';
   if(preg_match('/hablar con|humano|\basesor(?:a|es|as)?\b|reclamo|queja/',$t))return 'human';
-  if(preg_match('/resum|recapitul|recuerda|recordar|que (?:he |habia )?(?:pedido|elegi|solicite)/',$t))return 'summary';
-  if(preg_match('/\b(?:que|cual(?:es)?|como)\b.*\b(?:seleccion|preferencias|solicitud|pedido|elegid[oa]s?|seleccionad[oa]s?)\b/u',$t) && !preg_match('/cambiar|cancelar|reprogramar|precio|costo|tarifa|cuesta|politic|horario general/',$t))return 'summary';
   // Policy subjects are information irrespective of whether the change verb comes first.
   if(preg_match('/\b(?:plazo|anticipacion|antelacion|penalidad)\b/u',$t))return 'knowledge';
-  if(preg_match('/(?:cuanto cuesta|costo|precio|tarifa|cobro|penalidad|plazo|anticipacion|cuanto tiempo|con cuanta antelacion).*(?:cancel|reprogram|cambi)|(?:cancel|reprogram).*(?:costo|precio|cobro|penalidad|anticipacion)/',$t))return 'knowledge';
+  if(preg_match('/(?:cuanto cuesta|costo|precio|tarifa|cobro|penalidad|plazo|anticipacion|cuanto tiempo|con cuanta antelacion).*(?:cancel|reprogram|cambi)|(?:cancel|reprogram).*(?:costo|precio|cobro|penalidad|anticipacion|cuanto tiempo|antes.*avisar)/',$t))return 'knowledge';
+  // Administrative policy questions do not authorize a transaction.
+  if(preg_match('/\b(?:pagar|pagos?|tarjeta|transferencia|efectivo|financiacion|reembolso|devolucion|comprobante)\b/u',$t))return 'knowledge';
+  if(preg_match('/\b(?:se permite|se puede ingresar|permiten|permitido|aceptan|admiten|puedo ir|puedo llevar|puedo asistir|acceso para)\b|accesibilidad/u',$t))return 'knowledge';
   // Document subjects override interrogatives such as where/how and action nouns.
   if(preg_match('/politic|requisit|estacionamiento|documento|condiciones|reglamento|promoci|descuento|oferta/',$t))return 'knowledge';
   if(preg_match('/direcc|ubicaci|localiz|ubicad|donde|horario general|en que horario|horario atienden|abren|cierran/',$t))return 'information';
-  if(preg_match('/(?:conocer|consultar|ver|informacion).*(?:personal|equipo|profesional)|\b(?:quien|quienes|cuales|que|lista|personal|equipo)\b.*(?:atiend|profesional|trabaj|especialista)|(?:profesional|personal|equipo|especialista).*(?:tienen|hay|disponible|atiend)/',$t))return 'staff';
   if(preg_match('/precio|presio|cuesta|cuestan|costo|tarifa|cuanto (?:vale|sale|cobran)/',$t))return 'catalogue';
+  if(preg_match('/(?:recuerda|recordar|que|cual).*(?:elegi|elegimos|seleccione|escogi|solicite)\b/u',$t))return 'summary';
+  if(preg_match('/resum|recapitul|(?:recuerda|recordar).*(?:\bmi\b|\bmis\b|elegi|seleccion|pedido|solicitud|propuesta)|que (?:he |habia )?(?:pedido|elegi|solicite)/',$t))return 'summary';
+  if(preg_match('/\b(?:que|cual(?:es)?|como)\b.*\b(?:seleccion|preferencias|solicitud|pedido|elegid[oa]s?|seleccionad[oa]s?)\b/u',$t) && !preg_match('/cambiar|cancelar|reprogramar|precio|costo|tarifa|cuesta|politic|horario general/',$t))return 'summary';
+  if(preg_match('/(?:conocer|consultar|ver|informacion).*(?:personal|equipo|profesional)|\b(?:quien|quienes|cuales|que|lista|personal|equipo)\b.*(?:atiend|profesional|trabaj|especialista)|(?:profesional|personal|equipo|especialista).*(?:tienen|hay|disponible|atiend)/',$t))return 'staff';
   if(preg_match('/(?:informacion|revisar|mostrar|consultar|ver|conocer).*servici|que servicios|cuales.*servicios|catalogo/',$t))return 'catalogue';
-  if(preg_match('/(?:tienen|ofrecen|realizan|hacen|disponen|cuentan con)\b|\binformacion\s+(?:de|sobre|acerca de)\b/u',$t))return 'service_inquiry';
+  if(preg_match('/(?:tienen|ofrecen|realizan|hacen|disponen|cuentan con|trabajan con)\b|\binformacion\s+(?:de|sobre|acerca de)\b/u',$t))return 'service_inquiry';
+  // Resolve the subject first: recalling an address is not a booking-state summary.
   if(preg_match('/cancel|reprogram|mover mi cita|cambiar mi cita/',$t))return 'change';
+  if(preg_match('/disponibilidad|horarios?.*(?:disponib|elegir|libres|opciones)/u',$t))return 'availability';
   // An open question with no topic is a request for clarification, not consent to book.
   if(preg_match('/\b(?:consulta|pregunta|duda)(?:\s+(?:informativa|general|administrativa))?[.!?]*$/u',$t) && !preg_match('/reserv|agend|\bcita\b|\bturno\b/u',$t))return 'greeting';
   if(preg_match('/\b(?:quiero|quisiera|necesito|busco|deseo|solicito|gustaria)\s+(?:(?:mas|algo de|un poco de)\s+)?informacion[.!?]*$/u',$t))return 'greeting';

@@ -40,6 +40,10 @@ try{
  $memory=app(Modules\AiReception\Native\ConversationMemory::class)->load((int)$cid,$person);check(!isset($memory['professional_id'],$memory['start'])&&$memory['service_id']===$svc&&$memory['day']===$day,'real conversation preserves service and date while clearing obsolete choice');
  try{app(Modules\AiReception\Native\BookingProposals::class)->confirm($oldToken,true);throw new LogicException('Stale token accepted');}catch(Symfony\Component\HttpKernel\Exception\HttpExceptionInterface $e){check($e->getStatusCode()===409&&$db->table('aireception_bookings')->count()===$before,'old token cannot create a booking after ambiguous change');}
  [$mid,$r]=askReal('Prefiero con '.$cat['professionals'][0]->name);check(!empty($r['slots']),'clarified professional triggers real availability again');
+ [$mid,$r]=askReal('Mejor con '.$cat['professionals'][0]->name.' sin cambiar la fecha');check(!empty($r['slots']),'scoped negative clause preserves affirmative professional with real Ollama');
+ $kept=app(Modules\AiReception\Native\ConversationMemory::class)->load((int)$cid,$person);check($kept['professional_id']===$pro&&$kept['service_id']===$svc&&$kept['day']===$day,'scoped preference persists professional service and date in MySQL');
+ [$mid,$r]=askReal('Que horarios disponibles puedo revisar');check(!empty($r['slots'])&&$db->table('aireception_bookings')->count()===$before,'availability inquiry never creates an appointment');
+
  [$mid,$r]=askReal('Elijo el horario '.$start.'. Prepara mi solicitud de cita');check(preg_match('/CONFIRMAR ([A-F0-9]{8})/',$r['reply'],$match)===1,'new verified proposal requires its own explicit confirmation');
  $superseded=$db->table('aireception_pending_confirmations')->where('conversation_id',$cid)->first();$supersededToken=app('encrypter')->decrypt($superseded->encrypted_token);
  [$mid,$r]=askReal('Quiero cancelar mi cita');check(!$db->table('aireception_pending_confirmations')->where('conversation_id',$cid)->exists(),'changed operation revokes pending booking challenge through real conversation');

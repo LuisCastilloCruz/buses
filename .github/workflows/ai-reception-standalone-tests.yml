@@ -99,6 +99,8 @@ jobs:
           php native-lab/v7-unit-tests.php
           php native-lab/v71-state-tests.php
           php qa/regressions/pending-intent.php
+          php qa/regressions/intent-generalization.php
+          php qa/regressions/availability-inquiry.php
           php qa/regressions/open-inquiry.php
           php qa/regressions/memory-question.php
           php qa/regressions/verified-tool-values.php

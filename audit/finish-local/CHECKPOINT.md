@@ -1,15 +1,7 @@
 # Checkpoint finish-local
 
-Commit de producto: 89a08baa. Rama unica de finalizacion. F se interrumpio tras reproducir una consulta informativa que cambiaba la seleccion; se conserva su evidencia. La correccion de memoria y las restricciones de argumentos estan verificadas. F completo se repite como REGRESION, sesion 54695; no cuenta como evaluacion independiente. G500 esta congelado y aun no se ejecuto.
+Base remoto7da144899e38f1325ae2ed638630bcbc6d1e743c; cambios posteriores locales. G independiente completo413/500(82,6%),NO aprobado. Evidencia intacta conversations-quality-20261128-173322 y QUALITY_quality-20261128-173322.json.143 hashes sin modificaciones durante aquella ejecucion.
 
-E2E real: 39 comprobaciones por Dental, Tattoo y agenda generica. Dental repetido con guarda real de recursos y descarga del modelo tras cada respuesta. Concurrencia MySQL: 2/5/10/25 solicitudes, una reserva fisica. 50 no ejecutadas por recursos. Carga HTTP: cinco lectores comprobados; diez no aprobados. Ambos pools de carga estan detenidos.
+Sesion activa58419: perfilE2E ampliado42controles por negocio -> G500 regresion g-regression-after-scoped-preferences -> resumen. No otra inferencia ni cambios al producto/evaluador hasta terminar. Codigo nuevo:PreferenceText,ReceptionAct,RequestSelection,DialogueState,ReceptionTools.21/21regresiones,7/7disponibilidad,MySQLmemoria y14etapassmoke aprobados. Integracion:5etapasdirigidas ypersistencia/Tattoo/Dental pasaron; concurrencia2/5/10/25 paso;50bloqueado por techo64conexiones(no ejecucion). Master ahora distingue blocked para ese runner.
 
-MySQL13329, HTTP8883, gateway8901, Ollama11434 locales. No iniciar otra inferencia mientras F este activo. Meta/OpenAI apagados. El renderer PDF moderno es aislado, no reemplaza el PDF del monolito. Auditoria Composer completa: 117 avisos,23 paquetes,15 abandonados.
-
-Cambios sin commit: fixture de persistencia, componente PDF aislado/CI, informes y evidencias. Ultimo respaldo Git restaurado: 3e30c5ba,9838 archivos; falta exportar los commits siguientes. Revision humana pendiente.
-
-Siguiente paso: resumir F, ejecutar G500 con codigo congelado, estres de conversaciones y recuperacion del worker, respaldar/restaurar estado final, escanear secretos y publicar solo la rama autorizada. No se declara finalizacion ni aptitud productiva.
-
-Hito publicado0813431a12108e3f619a6890a7fa5f1f8707961c; GitHub Actions46193702295:5jobs aprobados (no acredita Ollama/MySQL/Chrome de la HP). Respaldo privado finish-local-20261128-164704 verificado,13hashes. Smoke maestro11etapas y seguridad9etapas aprobadas.
-
-F ha mostrado derivacion innecesaria ante consulta informativa abierta. Reproduccion deterministica:6fallos/12controles; qa/regressions/open-inquiry.php conserva el caso. NO cambiar producto hasta terminar F. Utilidades de reanudacion y guardas de estres probadas pero aun no conectadas al runner.
+Pendiente:si E2E/Gfallan, corregir y repetir; luego nuevo conjuntoindependiente500,estres1/2/3,seguridad/UI finales,restauracion/backups,publicacion yCI. No afirmar calidad ni producto terminado. Revision humana pendiente,117avisosmonolito. Meta/OpenAI/VPS desconectados. Servicioslocales13329/8883/8901/11434. Ultimo respaldo privado7daenfinish-local-20261128-172729;dump5DBrestaurado14:16, faltafinal.

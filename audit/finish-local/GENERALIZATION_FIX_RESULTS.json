@@ -1,0 +1,40 @@
+{
+  "stage": "G independent completed; fixes awaiting full real regression",
+  "before": {
+    "commit": "7da144899e38f1325ae2ed638630bcbc6d1e743c",
+    "turns": 500,
+    "passed": 413,
+    "percentage": 82.6,
+    "approved": false
+  },
+  "diagnosis": [
+    "Global negation discarded affirmative entity and preservation clause invalidated unrelated date",
+    "Recall verb overrode information subject",
+    "Administrative policy questions exposed unrelated tools",
+    "Pending preference clarification masked cancellation intent",
+    "Availability inquiry exposed booking preparation"
+  ],
+  "executed": {
+    "initial_unit_checks": 21,
+    "initial_failed": 15,
+    "after_unit_checks": 21,
+    "after_failed": 0,
+    "mysql_before": "Scoped preference lost professional and date; transaction rolled back",
+    "mysql_after": "Professional, service and date preserved; transaction rolled back",
+    "availability_before_checks": 7,
+    "availability_before_failed": 6,
+    "availability_after_failed": 0,
+    "smoke_final_stages": 14,
+    "smoke_final_failed": 0,
+    "intermediate_regression": "First topic reordering failed memory-question.php; corrected precedence and reran full smoke",
+    "integration": "Five targeted stages passed; nested persistence/Tattoo/Dental and races2/5/10/25 passed;50 not executed because connection ceiling64"
+  },
+  "next": "Native42assertions per business then same G500 regression. A new independent500 sample is still required.",
+  "external_services": "disabled; outbox simulated",
+  "human_linguistic_score": null,
+  "test_sha256": {
+    "intent-generalization.php": "8cd8a7970d9d76252e3b9cb74251a223a59d79a4d1bb69e9b7b2f0c4b2a6d83c",
+    "availability-inquiry.php": "0596edb5825e9f7c0ef6614492bfe440e0abe6971be37e2f8125e3732445ee8a",
+    "scoped-negation-mysql.php": "de8a7f6d460197eb28230d29903a69809ec34ce4c5f55c725195404b5b21f117"
+  }
+}

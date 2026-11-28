@@ -1,0 +1,31 @@
+{
+  "created": "2026-11-28T22:33:31.783Z",
+  "identity": {
+    "code": "85d2b32cdafaf61dc283b48bd1e2ddab1c53114b9d299a7971b8e16d041dd279",
+    "dataset": "fd58d752297f20f7b759e46cca9ea1b923549ba8f4f7db3a2c1af31eca7c905c",
+    "cases": {
+      "dental-heldout-g-1": 25,
+      "dental-heldout-g-2": 25,
+      "tattoo-heldout-g-1": 25,
+      "tattoo-heldout-g-2": 25,
+      "peluqueria-heldout-g-1": 25,
+      "peluqueria-heldout-g-2": 25,
+      "barberia-heldout-g-1": 25,
+      "barberia-heldout-g-2": 25,
+      "estetica-heldout-g-1": 25,
+      "estetica-heldout-g-2": 25,
+      "taller-heldout-g-1": 25,
+      "taller-heldout-g-2": 25,
+      "restaurante-heldout-g-1": 25,
+      "restaurante-heldout-g-2": 25,
+      "hotel-heldout-g-1": 25,
+      "hotel-heldout-g-2": 25,
+      "comercio-heldout-g-1": 25,
+      "comercio-heldout-g-2": 25,
+      "veterinaria-heldout-g-1": 25,
+      "veterinaria-heldout-g-2": 25
+    },
+    "lowMemory": false,
+    "stress": false
+  }
+}

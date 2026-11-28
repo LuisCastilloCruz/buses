@@ -1,0 +1,24 @@
+{
+  "executed_at": "2026-11-28T17:38:44.653431",
+  "commit": "7da144899e38f1325ae2ed638630bcbc6d1e743c",
+  "command": "php native-lab/mysql-tests.php dental 1",
+  "checks": 24,
+  "failed": 0,
+  "evidence_sha256": "527909b0337a3d4836662dee6a8d8f723ce25635f2ae9acaaad8e5ced9a25b19",
+  "stdout": "PASS 1 availability respects configured duration\nPASS 2 break excluded\nPASS 3 closed Sunday\nPASS 4 pending persisted with duration snapshot\nPASS 5 idempotent retry returns original\nPASS 6 idempotency payload mismatch\nPASS 7 occupied slot rejected\nPASS 8 confirmation persists\nPASS 9 reschedule uses duration snapshot\nPASS 10 stale version rejected\nPASS 11 cancellation persists\nPASS 12 complete write audit\nPASS 13 viewer cannot write\nPASS 14 viewer can read\nPASS 15 cross-company context rejected\nPASS 16 foreign or missing professional rejected\nPASS 17 two real MySQL workers: one professional, exactly one booking\nPASS 18 simultaneous same idempotency key creates once\nPASS 19 two real MySQL workers: different professionals, one chair\nPASS 20 disabled company denied despite assigned user permissions\nPASS 21 external AI and Meta remain disabled\nPASS 22 Hyn database credentials cannot read another tenant\nPASS 23 different service duration changes offered slots\nPASS 24 dated exception closes availability\nRESULT 24 real native Laravel/MySQL checks\n",
+  "scope": "Native Laravel MySQL13329 fictitious dental tenant; two workers shared chair, idempotency, permissions, cross-database credential denial. No external provider.",
+  "physical_verification": {
+    "resource_id": 3,
+    "professional_ids": [
+      16,
+      17
+    ],
+    "active_booking_count": 1,
+    "booking_id": 54,
+    "professional_id": 17,
+    "day": "2026-12-14",
+    "start": "16:15",
+    "end": "16:45",
+    "status": "pending"
+  }
+}

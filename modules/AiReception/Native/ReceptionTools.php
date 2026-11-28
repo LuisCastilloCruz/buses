@@ -11,14 +11,19 @@ final class ReceptionTools {
  public function availableDefinitions(array $selection,string $text='',array $state=[],bool $booking=true):array {
   $act=ReceptionAct::kind($text);
   if($act==='service_inquiry')$act=in_array('service_id',$state['explicit_fields']??[],true)?'catalogue':'knowledge';
-  if($booking&&!empty($state['clarification_fields'])&&in_array($act,['booking','other','change'],true)){
+  if($booking&&!empty($state['clarification_fields'])&&in_array($act,['booking','other'],true)){
    $map=['service_id'=>'service','professional_id'=>'professional','day'=>'day','start'=>'time'];$ask=[];
    foreach($state['clarification_fields'] as $field)if(isset($map[$field]))$ask[]=$map[$field];
    if($ask)foreach($this->definitions() as $tool)if($tool['name']==='clarify_selection'){$tool['parameters']['properties']['field']['enum']=$ask;return [$tool];}
   }
   $tools=[];$fields=['service'=>'service_id','professional'=>'professional_id','day'=>'day','time'=>'start'];$missing=[];
   foreach($fields as $field=>$key)if(!isset($selection[$key]))$missing[]=$field;
+  if($act==='availability')$missing=array_values(array_diff($missing,['time']));
   foreach($this->definitions() as $tool){
+   if($act==='availability'){
+    $next=!$booking?'human_handoff':(isset($selection['service_id'],$selection['professional_id'],$selection['day'])?'availability':'clarify_selection');
+    if($tool['name']!==$next)continue;
+   }
    if($tool['name']==='greeting'&&$act!=='greeting'&&trim($text)!=='')continue;
    if($booking&&$act==='change'&&empty($state['booking_id'])&&$tool['name']!=='own_bookings')continue;
    if($act==='greeting'&&$tool['name']!=='greeting')continue;

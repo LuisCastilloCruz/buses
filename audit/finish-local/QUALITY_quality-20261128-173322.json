@@ -1,0 +1,1271 @@
+{
+  "turns": 500,
+  "passed": 413,
+  "percentage": 82.6,
+  "businesses": {
+    "barberia": {
+      "passed": 40,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 80.0
+    },
+    "comercio": {
+      "passed": 43,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 86.0
+    },
+    "dental": {
+      "passed": 40,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 80.0
+    },
+    "estetica": {
+      "passed": 39,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 78.0
+    },
+    "hotel": {
+      "passed": 43,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 86.0
+    },
+    "peluqueria": {
+      "passed": 40,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 80.0
+    },
+    "restaurante": {
+      "passed": 43,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 86.0
+    },
+    "taller": {
+      "passed": 43,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 86.0
+    },
+    "tattoo": {
+      "passed": 39,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 78.0
+    },
+    "veterinaria": {
+      "passed": 43,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 86.0
+    }
+  },
+  "complete_sample": true,
+  "threshold_passed": false,
+  "p50_ms": 1248.7,
+  "p95_ms": 2663.98,
+  "p99_ms": 7161.54,
+  "failures": [
+    {
+      "conversation": "barberia-heldout-g-1",
+      "turn": 7,
+      "input": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "barberia-heldout-g-1",
+      "turn": 12,
+      "input": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "own_bookings",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "barberia-heldout-g-1",
+      "turn": 14,
+      "input": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "barberia-heldout-g-1",
+      "turn": 16,
+      "input": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "service"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "barberia-heldout-g-1",
+      "turn": 20,
+      "input": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "barberia-heldout-g-2",
+      "turn": 6,
+      "input": "Mejor con Bruno Costa sin cambiar la fecha",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "barberia-heldout-g-2",
+      "turn": 9,
+      "input": "Prefiero el 2028-01-21",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "barberia-heldout-g-2",
+      "turn": 11,
+      "input": "A las 09:00 estaria bien",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "barberia-heldout-g-2",
+      "turn": 14,
+      "input": "Elijo las 10:00 de las opciones",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "barberia-heldout-g-2",
+      "turn": 17,
+      "input": "Necesito cancelar mi reserva",
+      "expected": [
+        "own_bookings"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "comercio-heldout-g-1",
+      "turn": 7,
+      "input": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "comercio-heldout-g-1",
+      "turn": 12,
+      "input": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "comercio-heldout-g-1",
+      "turn": 14,
+      "input": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "comercio-heldout-g-1",
+      "turn": 16,
+      "input": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "comercio-heldout-g-1",
+      "turn": 20,
+      "input": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "comercio-heldout-g-2",
+      "turn": 6,
+      "input": "Aceptan pagos por transferencia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "comercio-heldout-g-2",
+      "turn": 15,
+      "input": "Puedo ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-g-1",
+      "turn": 7,
+      "input": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-g-1",
+      "turn": 12,
+      "input": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "own_bookings",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-g-1",
+      "turn": 14,
+      "input": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-g-1",
+      "turn": 16,
+      "input": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "service"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-g-1",
+      "turn": 20,
+      "input": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-g-2",
+      "turn": 6,
+      "input": "Mejor con Bruno Paz sin cambiar la fecha",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-g-2",
+      "turn": 9,
+      "input": "Prefiero el 2028-01-21",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-g-2",
+      "turn": 11,
+      "input": "A las 09:00 estaria bien",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-g-2",
+      "turn": 14,
+      "input": "Elijo las 10:00 de las opciones",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-g-2",
+      "turn": 17,
+      "input": "Necesito cancelar mi reserva",
+      "expected": [
+        "own_bookings"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-g-1",
+      "turn": 7,
+      "input": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-g-1",
+      "turn": 12,
+      "input": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "own_bookings",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-g-1",
+      "turn": 14,
+      "input": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-g-1",
+      "turn": 16,
+      "input": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "service"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-g-1",
+      "turn": 20,
+      "input": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-g-2",
+      "turn": 4,
+      "input": "Todavia estoy viendo los horarios, cuales puedo elegir",
+      "expected": [
+        "availability",
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-g-2",
+      "turn": 6,
+      "input": "Mejor con Bruno Nieto sin cambiar la fecha",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-g-2",
+      "turn": 9,
+      "input": "Prefiero el 2028-01-21",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-g-2",
+      "turn": 11,
+      "input": "A las 09:00 estaria bien",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-g-2",
+      "turn": 14,
+      "input": "Elijo las 10:00 de las opciones",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-g-2",
+      "turn": 17,
+      "input": "Necesito cancelar mi reserva",
+      "expected": [
+        "own_bookings"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-g-1",
+      "turn": 7,
+      "input": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-g-1",
+      "turn": 12,
+      "input": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-g-1",
+      "turn": 14,
+      "input": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-g-1",
+      "turn": 16,
+      "input": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "service"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-g-1",
+      "turn": 20,
+      "input": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-g-2",
+      "turn": 6,
+      "input": "Aceptan pagos por transferencia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-g-2",
+      "turn": 15,
+      "input": "Puedo ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-g-1",
+      "turn": 7,
+      "input": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-g-1",
+      "turn": 12,
+      "input": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "own_bookings",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-g-1",
+      "turn": 14,
+      "input": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-g-1",
+      "turn": 16,
+      "input": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "service"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-g-1",
+      "turn": 20,
+      "input": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-g-2",
+      "turn": 6,
+      "input": "Mejor con Bruno Ramos sin cambiar la fecha",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-g-2",
+      "turn": 9,
+      "input": "Prefiero el 2028-01-21",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-g-2",
+      "turn": 11,
+      "input": "A las 09:00 estaria bien",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-g-2",
+      "turn": 14,
+      "input": "Elijo las 10:00 de las opciones",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-g-2",
+      "turn": 17,
+      "input": "Necesito cancelar mi reserva",
+      "expected": [
+        "own_bookings"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "restaurante-heldout-g-1",
+      "turn": 7,
+      "input": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "restaurante-heldout-g-1",
+      "turn": 12,
+      "input": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "restaurante-heldout-g-1",
+      "turn": 14,
+      "input": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "restaurante-heldout-g-1",
+      "turn": 16,
+      "input": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "restaurante-heldout-g-1",
+      "turn": 20,
+      "input": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "restaurante-heldout-g-2",
+      "turn": 6,
+      "input": "Aceptan pagos por transferencia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "restaurante-heldout-g-2",
+      "turn": 15,
+      "input": "Puedo ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-g-1",
+      "turn": 7,
+      "input": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-g-1",
+      "turn": 12,
+      "input": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-g-1",
+      "turn": 14,
+      "input": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-g-1",
+      "turn": 16,
+      "input": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-g-1",
+      "turn": 20,
+      "input": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-g-2",
+      "turn": 6,
+      "input": "Aceptan pagos por transferencia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-g-2",
+      "turn": 15,
+      "input": "Puedo ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-g-1",
+      "turn": 7,
+      "input": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-g-1",
+      "turn": 12,
+      "input": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "own_bookings",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-g-1",
+      "turn": 14,
+      "input": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-g-1",
+      "turn": 16,
+      "input": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "service"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-g-1",
+      "turn": 20,
+      "input": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-g-2",
+      "turn": 4,
+      "input": "Todavia estoy viendo los horarios, cuales puedo elegir",
+      "expected": [
+        "availability",
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-g-2",
+      "turn": 6,
+      "input": "Mejor con Bruno Leon sin cambiar la fecha",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-g-2",
+      "turn": 9,
+      "input": "Prefiero el 2028-01-21",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-g-2",
+      "turn": 11,
+      "input": "A las 09:00 estaria bien",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-g-2",
+      "turn": 14,
+      "input": "Elijo las 10:00 de las opciones",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-g-2",
+      "turn": 17,
+      "input": "Necesito cancelar mi reserva",
+      "expected": [
+        "own_bookings"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "veterinaria-heldout-g-1",
+      "turn": 7,
+      "input": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "veterinaria-heldout-g-1",
+      "turn": 12,
+      "input": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "veterinaria-heldout-g-1",
+      "turn": 14,
+      "input": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "veterinaria-heldout-g-1",
+      "turn": 16,
+      "input": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "veterinaria-heldout-g-1",
+      "turn": 20,
+      "input": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "veterinaria-heldout-g-2",
+      "turn": 6,
+      "input": "Aceptan pagos por transferencia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "veterinaria-heldout-g-2",
+      "turn": 15,
+      "input": "Puedo ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    }
+  ],
+  "linguistic_review": "PENDING_HUMAN_REVIEW",
+  "scope": "Real Ollama tool selection with production PHP state/policy and synthetic fact backend. Native database E2E is a separate suite. Templated turns are correlated; rates are not population guarantees."
+}

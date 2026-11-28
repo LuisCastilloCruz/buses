@@ -18,7 +18,7 @@ final class DialogueState {
   // Information about a change is not a request to change an existing booking.
   if (!$newBooking && $act==='change') {
    $state['intent']=preg_match('/cancel/iu',$text)?'cancel':'reschedule';
-  } elseif ($act==='booking' && $state['intent']==='information') {
+  } elseif (in_array($act,['booking','availability'],true) && $state['intent']==='information') {
    $state['intent']='book';
   }
   // Confirmation is bound to the requested operation as well as its dimensions.
