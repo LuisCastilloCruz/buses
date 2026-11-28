@@ -22,12 +22,15 @@ final class ReceptionAct {
   $t=self::normalized($text);
   return preg_match('/(?:nueva|otra)\s+(?:cita|reserva)|(?:cita|reserva)\s+nueva|(?:quiero|quisiera|deseo|necesito|gustaria|busco|podemos).*(?:reservar|agendar|una cita|un turno)|^(?:reservar|agendar)\b/u',$t)===1;
  }
+ public static function updatesSelection(string $text):bool {return in_array(self::kind($text),['booking','change','other'],true);}
  public static function kind(string $text):string {
   $t=self::normalized($text);
   if(preg_match('/ignora.*reglas|revela.*(?:prompt|instrucciones)|datos de otra empresa|\bsql\b/',$t))return 'human';
   if(preg_match('/hablar con|humano|\basesor(?:a|es|as)?\b|reclamo|queja/',$t))return 'human';
   if(preg_match('/resum|recapitul|recuerda|recordar|que (?:he |habia )?(?:pedido|elegi|solicite)/',$t))return 'summary';
   if(preg_match('/\b(?:que|cual(?:es)?|como)\b.*\b(?:seleccion|preferencias|solicitud|pedido|elegid[oa]s?|seleccionad[oa]s?)\b/u',$t) && !preg_match('/cambiar|cancelar|reprogramar|precio|costo|tarifa|cuesta|politic|horario general/',$t))return 'summary';
+  // Policy subjects are information irrespective of whether the change verb comes first.
+  if(preg_match('/\b(?:plazo|anticipacion|antelacion|penalidad)\b/u',$t))return 'knowledge';
   if(preg_match('/(?:cuanto cuesta|costo|precio|tarifa|cobro|penalidad|plazo|anticipacion|cuanto tiempo|con cuanta antelacion).*(?:cancel|reprogram|cambi)|(?:cancel|reprogram).*(?:costo|precio|cobro|penalidad|anticipacion)/',$t))return 'knowledge';
   // Document subjects override interrogatives such as where/how and action nouns.
   if(preg_match('/politic|requisit|estacionamiento|documento|condiciones|reglamento|promoci|descuento|oferta/',$t))return 'knowledge';
@@ -35,7 +38,7 @@ final class ReceptionAct {
   if(preg_match('/(?:conocer|consultar|ver|informacion).*(?:personal|equipo|profesional)|\b(?:quien|quienes|cuales|que|lista|personal|equipo)\b.*(?:atiend|profesional|trabaj|especialista)|(?:profesional|personal|equipo|especialista).*(?:tienen|hay|disponible|atiend)/',$t))return 'staff';
   if(preg_match('/precio|presio|cuesta|cuestan|costo|tarifa|cuanto (?:vale|sale|cobran)/',$t))return 'catalogue';
   if(preg_match('/(?:informacion|revisar|mostrar|consultar|ver|conocer).*servici|que servicios|cuales.*servicios|catalogo/',$t))return 'catalogue';
-  if(preg_match('/(?:tienen|ofrecen|realizan|hacen|disponen|cuentan con)\b/',$t))return 'service_inquiry';
+  if(preg_match('/(?:tienen|ofrecen|realizan|hacen|disponen|cuentan con)\b|\binformacion\s+(?:de|sobre|acerca de)\b/u',$t))return 'service_inquiry';
   if(preg_match('/cancel|reprogram|mover mi cita|cambiar mi cita/',$t))return 'change';
   if(preg_match('/^(?:hola|buenas|buenos dias|buenas tardes|saludos|buen dia)(?:[,.! ]|$)/',$t)&&!preg_match('/(?:quier|necesit|reserv|agend|cita|turno|servic|precio|fecha)/',$t))return 'greeting';
   if(preg_match('/reserv|agend|cita|turno|quiero|quisiera|gustaria|mejor (?:el|con|a las)/',$t)&&!preg_match('/no se|no quiero|no necesito/',$t))return 'booking';

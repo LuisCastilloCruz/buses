@@ -22,6 +22,7 @@ final class ReceptionTools {
    if($tool['name']==='greeting'&&$act!=='greeting'&&trim($text)!=='')continue;
    if($booking&&$act==='change'&&empty($state['booking_id'])&&$tool['name']!=='own_bookings')continue;
    if($act==='greeting'&&$tool['name']!=='greeting')continue;
+   if($act==='summary'&&$tool['name']!=='request_summary')continue;
    if($act==='staff'&&$tool['name']!=='list_professionals')continue;
    if($act==='human'&&$tool['name']!=='human_handoff')continue;
    if($act==='information'&&$tool['name']!=='business_info')continue;
@@ -50,6 +51,13 @@ final class ReceptionTools {
    if($tool['name']==='prepare_booking'&&!isset($selection['service_id'],$selection['professional_id'],$selection['day'],$selection['start']))continue;
    if($tool['name']==='availability'&&!isset($selection['service_id'],$selection['professional_id'],$selection['day']))continue;
    if($tool['name']==='clarify_selection'){if(!$missing||($missing===['time']&&empty($state['offered'])))continue;$tool['parameters']['properties']['field']['enum']=$missing;}
+   // Expose only the current backend-verified values, never stale identifiers from history.
+   if(in_array($tool['name'],['availability','prepare_booking','prepare_cancellation','prepare_rescheduling'],true)){
+    foreach(['service_id','professional_id','day','start','booking_id'] as $key){
+     $value=$key==='booking_id'?($state['booking_id']??null):($selection[$key]??null);
+     if($value!==null && isset($tool['parameters']['properties'][$key]))$tool['parameters']['properties'][$key]['enum']=[$value];
+    }
+   }
    $tools[]=$tool;
   }
   if(!$tools){foreach($this->definitions() as $tool)if($tool['name']==='human_handoff')$tools[]=$tool;}

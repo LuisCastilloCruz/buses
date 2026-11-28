@@ -16,7 +16,7 @@ test('actual private worker CLI executes Ollama through localhost TLS and resume
   await assert.rejects(new PrivateGatewayClient({...args,tenant:2,fetcher:fetcher(cert)}).call('job_pull'));
   const payload={model:'qwen3:1.7b',messages:[{role:'user',content:'Hola, quiero saludar al negocio ficticio'}],tools:[{type:'function',name:'greeting',description:'Saludar sin operaciones',strict:true,parameters:{type:'object',properties:{},required:[],additionalProperties:false}}],context:4096,temperature:0,max_output_tokens:128};
   const submitted=await remote.call('job_enqueue',payload,'private-real-job-001');
-  const file=path.join(dir,'worker.json');fs.writeFileSync(file,JSON.stringify({...args,purpose:'multifactura-v7-private-worker',authorized:true,database:path.join(dir,'worker.sqlite'),encryptionKey:key.toString('base64'),model:'qwen3:1.7b',context:4096}));
+  const file=path.join(dir,'worker.json');fs.writeFileSync(file,JSON.stringify({...args,purpose:'multifactura-v7-private-worker',authorized:true,database:path.join(dir,'worker.sqlite'),encryptionKey:key.toString('base64'),model:'qwen3:1.7b',context:4096,keepAlive:0}));
   const run=()=>promisify(execFile)(process.execPath,['gateway/run-private-worker.mjs'],{cwd:root,env:{...process.env,AR_PRIVATE_WORKER_CONFIG:file,NODE_EXTRA_CA_CERTS:path.join(dir,'cert.pem')},windowsHide:true,timeout:90000,maxBuffer:65536});
   const first=await run();assert.equal(JSON.parse(first.stdout).state,'completed');
   await new Promise(r=>server.close(r));await assert.rejects(run());await listen(port);

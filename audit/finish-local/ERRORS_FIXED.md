@@ -38,3 +38,9 @@ La evaluacion E obtuvo 505/510; cinco preguntas sobre la seleccion no exponian r
 
 ## Worker privado: contexto configurado
 La prueba CLI real por HTTPS local fallo antes de inferir: el ejecutable imponia 2048 aunque el trabajo autorizado solicitaba 4096. Ahora valida y respeta context=2048/4096, por defecto4096; guardas de memoria intactas. Reintento real aprobado, con desconexion y recuperacion del resultado persistido; cuatro regresiones del protocolo aprobadas. Evidencia PRIVATE_WORKER_REAL.json. No equivale a conectar un VPS.
+
+## Informacion frente a eleccion, y argumentos obsoletos
+La muestra F se interrumpio conservando turnos y expectativas tras reproducir en MySQL que una pregunta de precio de otro servicio reemplazaba el servicio elegido. La transaccion de reproduccion se revirtio. ConversationMemory ahora conserva elecciones ante actos informativos; la extraccion de menciones sigue disponible para consultar catalogos, sin convertir una pregunta en una eleccion. ReceptionTools restringe cada argumento transaccional al valor vigente verificado mediante enum; el backend sigue comprobando igualdad, autorizacion y disponibilidad. Se corrigio tambien la precedencia de plazos/anticipacion y de informacion sobre un servicio. Regresion MySQL aprobada, ocho restricciones nuevas,15estado,54semantica y4politicas aprobadas. Falta evaluacion independiente posterior.
+
+## Guarda de recursos omitida por el proveedor
+La opcion resourceGuard se almacenaba pero nunca se invocaba. La prueba nueva fallo (0invocaciones) antes del cambio. Ahora se ejecuta dentro de la seccion protegida antes de la llamada HTTP; fallo libera busy y no envia inferencia. El worker deja de exigir RAM de inferencia para enviar un acuse ya persistido; toda inferencia conserva la guarda cold3,25GiB/warm2,3GiB.14regresiones pasaron. No se bajaron los umbrales. El gateway residente debe reiniciarse de forma controlada antes de validar esta correccion realmente.

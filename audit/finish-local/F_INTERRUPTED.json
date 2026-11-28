@@ -1,0 +1,9 @@
+{
+  "at": "2026-11-28T21:00:51.768178+00:00",
+  "turns_preserved": 137,
+  "passed": 127,
+  "threshold_approved": false,
+  "reason": "Stopped owned generator after independent MySQL reproduction: price inquiry for another service replaced booking preference. No expectations removed; full F to become regression after fix, new independent cohort required.",
+  "mysql_test": "qa/regressions/informational-memory-mysql.php dental; failed; transaction rolled back",
+  "manifest_sha256": "6cdd563a2478b1eed52a183ac21ba944d4009ddbe443ca10383791b8d6356f07"
+}

@@ -1,0 +1,74 @@
+{
+  "businesses": {
+    "dental": {
+      "name": "Dental Alameda Ficticia",
+      "location": "Calle de Prueba 210",
+      "hours": "Lunes a sabado de 10:00 a 18:30",
+      "notice_hours": 12,
+      "promotions": "No existen promociones autorizadas"
+    },
+    "tattoo": {
+      "name": "Trazo Sereno Ficticio",
+      "location": "Calle de Prueba 227",
+      "hours": "Lunes a sabado de 10:00 a 18:30",
+      "notice_hours": 13,
+      "promotions": "No existen promociones autorizadas"
+    },
+    "peluqueria": {
+      "name": "Peinados del Lago Ficticio",
+      "location": "Calle de Prueba 244",
+      "hours": "Lunes a sabado de 10:00 a 18:30",
+      "notice_hours": 14,
+      "promotions": "No existen promociones autorizadas"
+    },
+    "barberia": {
+      "name": "Barba Alameda Ficticia",
+      "location": "Calle de Prueba 261",
+      "hours": "Lunes a sabado de 10:00 a 18:30",
+      "notice_hours": 15,
+      "promotions": "No existen promociones autorizadas"
+    },
+    "estetica": {
+      "name": "Estetica Lirio Ficticia",
+      "location": "Calle de Prueba 278",
+      "hours": "Lunes a sabado de 10:00 a 18:30",
+      "notice_hours": 16,
+      "promotions": "No existen promociones autorizadas"
+    },
+    "taller": {
+      "name": "Mecanica Rivera Ficticia",
+      "location": "Calle de Prueba 295",
+      "hours": "Lunes a sabado de 10:00 a 18:30",
+      "notice_hours": 17,
+      "promotions": "No existen promociones autorizadas"
+    },
+    "restaurante": {
+      "name": "Comedor Cedro Ficticio",
+      "location": "Calle de Prueba 312",
+      "hours": "Lunes a sabado de 10:00 a 18:30",
+      "notice_hours": 18,
+      "promotions": "No existen promociones autorizadas"
+    },
+    "hotel": {
+      "name": "Hostal Sendero Ficticio",
+      "location": "Calle de Prueba 329",
+      "hours": "Lunes a sabado de 10:00 a 18:30",
+      "notice_hours": 19,
+      "promotions": "No existen promociones autorizadas"
+    },
+    "comercio": {
+      "name": "Papeleria Laurel Ficticia",
+      "location": "Calle de Prueba 346",
+      "hours": "Lunes a sabado de 10:00 a 18:30",
+      "notice_hours": 20,
+      "promotions": "No existen promociones autorizadas"
+    },
+    "veterinaria": {
+      "name": "Veterinaria Cedro Ficticia",
+      "location": "Calle de Prueba 363",
+      "hours": "Lunes a sabado de 10:00 a 18:30",
+      "notice_hours": 21,
+      "promotions": "No existen promociones autorizadas"
+    }
+  }
+}

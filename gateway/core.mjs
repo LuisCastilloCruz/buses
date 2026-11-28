@@ -49,7 +49,7 @@ export class Gateway {
   try{
    if(operation==='ollama'){
     if(payload.model!==cfg.ollamaModel)throw Error('Local model mismatch');
-    let provider=this.localProviders.get(cfg.ollamaModel);if(!provider){provider=new OllamaProvider({model:cfg.ollamaModel,fetcher:this.fetcher,resourceGuard:this.localResourceProbe});this.localProviders.set(cfg.ollamaModel,provider);}
+    let provider=this.localProviders.get(cfg.ollamaModel);if(!provider){provider=new OllamaProvider({model:cfg.ollamaModel,fetcher:this.fetcher,keepAlive:cfg.ollamaKeepAlive??'2m',resourceGuard:this.localResourceProbe});this.localProviders.set(cfg.ollamaModel,provider);}
     const result=await provider.propose(payload);this.db.prepare('UPDATE requests SET state=?,response=? WHERE scope=? AND id=?').run('completed',this.encrypt(result),scope,id);return result;
    }
    if(!this.live||!cfg.sandboxAuthorized)throw Error('External sandbox disabled');

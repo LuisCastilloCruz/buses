@@ -19,7 +19,7 @@ Ollama se autoriza de forma explicita y temporal:
 .\native-lab\start-finish-local.ps1 -Ollama
 ```
 
-Si el puerto 8901 ya tiene un proceso, el script se detiene para comprobar su propietario; no lo mata ni lo sustituye. La autorizacion local vence a las 24 horas. La configuracion por empresa debe tener modo Local y modelo `qwen3:1.7b`. OpenAI y Meta siguen desconectados. El indicador de modo no certifica disponibilidad: el gateway conserva las guardas y deriva si falla.
+Si el puerto8901 pertenece al gateway propio registrado por PID, ejecutable y fecha de creacion, el script lo reutiliza. Ante un propietario diferente se detiene; nunca lo sustituye. La autorizacion local vence a las 24 horas. La configuracion por empresa debe tener modo Local y modelo `qwen3:1.7b`. OpenAI y Meta siguen desconectados. El indicador de modo no certifica disponibilidad: el gateway conserva las guardas y deriva si falla.
 
 ## Configuracion desde MultiFactura
 
@@ -52,3 +52,11 @@ Existe restauracion comprobada de cinco bases ficticias y 1425 tablas, con igual
 ## Limites
 
 Este laboratorio no es un servicio 24/7. La HP puede suspenderse; los jobs privados conservan estado y no deben confirmar operaciones sin resultado persistido. El backend heredado debe permanecer en loopback. El proxy/gateway no elimina las vulnerabilidades de sus dependencias. No hay autorizacion de despliegue, cobros, SUNAT, Meta real ni conexion al VPS.
+
+## Worker privado probado localmente
+
+El ejecutable `gateway/run-private-worker.mjs` admite `context`2048 o4096 (predeterminado4096), con modelo permitido y guardas de RAM. La configuracion privada se referencia mediante `AR_PRIVATE_WORKER_CONFIG`, nunca se publica. La prueba opt-in `AR_LIVE_OLLAMA_TEST=1 node --test qa/recovery/private-worker-live.test.mjs` usa HTTPS localhost con certificado efimero confiado solamente por el proceso hijo, Ollama real y SQLite privado. Verifica resultado persistido, caida del enlace y acuse posterior sin nueva inferencia. No deshabilita TLS ni conecta un VPS.
+
+## Memoria de la HP
+
+La configuracion privada local usa `ollamaKeepAlive:0`: descarga el modelo despues de cada respuesta, segun [la API oficial de Ollama](https://docs.ollama.com/api/chat). Mantiene contexto4096 y guardas3,25GiB en frio/2,3GiB cargado. No cambia configuraciones globales ni cierra otras aplicaciones. En la ventana muestreada de120s del E2E dental real se observaron54muestras, RAMlibre minima4801,8MiB yCPU maxima24,36%. El E2E aprobo39comprobaciones. Es una muestra local, no una garantia de recursos ni capacidad. La recarga aumenta latencia; el runner de calidad/estres utiliza `--low-memory` para medir esta configuracion.
