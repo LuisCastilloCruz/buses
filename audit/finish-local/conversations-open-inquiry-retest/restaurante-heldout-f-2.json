@@ -1,0 +1,65 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "restaurante",
+    "Mesa Serena Ficticia",
+    "almuerzo ejecutivo",
+    29,
+    "cercano"
+  ],
+  "id": "restaurante-heldout-f-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenos dias, quiero hacer una consulta informativa",
+      "expected": [
+        "greeting",
+        "list_services",
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Mesa Serena Ficticia. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 5536.819900000002,
+        "load_ms": 4094.7589,
+        "generation_ms": 210.908,
+        "tokens_per_second": 75.86246135755874
+      },
+      "timing": {
+        "total_ms": 5536.848200000008
+      }
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "retention": "unload after each response",
+  "kind": "real Ollama + actual PHP selection/policy + fictional fact backend",
+  "started": "2026-11-28T21:13:34.367Z",
+  "manifest_sha256": "6cdd563a2478b1eed52a183ac21ba944d4009ddbe443ca10383791b8d6356f07",
+  "levels": [
+    {
+      "clients": 1,
+      "conversations": 20,
+      "turns": 500,
+      "elapsed_ms": 3744629.8914,
+      "model_calls": 500,
+      "acknowledgements": 0
+    }
+  ],
+  "samples": [],
+  "limits": "No external API. Clinical or financial facts never generated. Human language ratings pending."
+}

@@ -1,0 +1,75 @@
+{
+  "turns": 20,
+  "passed": 20,
+  "percentage": 100.0,
+  "businesses": {
+    "barberia": {
+      "passed": 2,
+      "total": 2,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "comercio": {
+      "passed": 2,
+      "total": 2,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "dental": {
+      "passed": 2,
+      "total": 2,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "estetica": {
+      "passed": 2,
+      "total": 2,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "hotel": {
+      "passed": 2,
+      "total": 2,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "peluqueria": {
+      "passed": 2,
+      "total": 2,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "restaurante": {
+      "passed": 2,
+      "total": 2,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "taller": {
+      "passed": 2,
+      "total": 2,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "tattoo": {
+      "passed": 2,
+      "total": 2,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "veterinaria": {
+      "passed": 2,
+      "total": 2,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    }
+  },
+  "complete_sample": true,
+  "threshold_passed": false,
+  "p50_ms": 5546.06,
+  "p95_ms": 6761.96,
+  "p99_ms": 7381.94,
+  "failures": [],
+  "linguistic_review": "PENDING_HUMAN_REVIEW",
+  "scope": "Real Ollama tool selection with production PHP state/policy and synthetic fact backend. Native database E2E is a separate suite. Templated turns are correlated; rates are not population guarantees."
+}

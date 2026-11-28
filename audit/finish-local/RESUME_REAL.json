@@ -1,0 +1,10 @@
+{
+  "real_ollama": true,
+  "first_process_turns": 3,
+  "second_process_calls": 22,
+  "final_turns": 25,
+  "passed": 25,
+  "prefix_unchanged": true,
+  "no_replayed_completed_turns": true,
+  "scope": "Evaluation runner memory/history recovery; native booking restart tested separately"
+}

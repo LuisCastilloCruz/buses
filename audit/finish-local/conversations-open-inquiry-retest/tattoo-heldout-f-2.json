@@ -1,0 +1,73 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "tattoo",
+    "Trazos del Valle Ficticio",
+    "orientacion de tatuaje",
+    52,
+    "formal"
+  ],
+  "id": "tattoo-heldout-f-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Hola, quisiera reservar orientacion de tatuaje",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "service_id": 1
+        },
+        "intent": "book"
+      },
+      "passed": true,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 5712.9954,
+        "load_ms": 4106.7032,
+        "generation_ms": 352.407,
+        "tokens_per_second": 73.77833016937801
+      },
+      "timing": {
+        "total_ms": 5713.036500000002
+      }
+    }
+  ]
+}

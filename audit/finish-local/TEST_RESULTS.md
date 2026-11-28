@@ -35,3 +35,5 @@ Revision linguistica independiente: PENDIENTE. No existe puntuacion humana90%. M
 Carga HTTP adicional:4workers CGI,1/5/10lectores: p95=799,67/1081,38/2921,86ms. Umbral2000ms:5lectores aprobados;10fallan. Con8workers el nivel10 se detuvo por CPU mayor90% durante5muestras; no se declara aprobado. Pools propios detenidos. Evidencia HTTP_LOAD_COMPARISON.json.
 
 PDFaislado: cotizacion original ficticia,PHP7.4/8.3,6controles de runtime/contrato; auditoria aislada sinavisos. El monolito conserva117avisos/23paquetes/15abandonados en auditoria completa oficial. No se sustituyo su renderer.
+
+Actualizacion posterior: F completo como regresion495/500 (99%,minimo98%); cinco fallos de consulta abierta. Corregidos y repetidos exactamente dentro de20aperturas de los diez negocios:20/20. RAG8/8, persistencia20/20, nativo13/13, smoke12etapas. Reanudacion real25/25 en dos procesos sin repetir los3primeros turnos. G500 permanece sin ejecutar al congelar este cambio.

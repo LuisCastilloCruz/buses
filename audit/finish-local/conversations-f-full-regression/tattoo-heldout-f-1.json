@@ -1,0 +1,1270 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "tattoo",
+    "Trazos del Valle Ficticio",
+    "orientacion de tatuaje",
+    52,
+    "formal"
+  ],
+  "id": "tattoo-heldout-f-1",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenas tardes, recien conozco este negocio",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Trazos del Valle Ficticio. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 6756.305100000056,
+        "load_ms": 5290.5926,
+        "generation_ms": 210.956,
+        "tokens_per_second": 75.84519994690835
+      },
+      "timing": {
+        "total_ms": 6756.353499999968
+      }
+    },
+    {
+      "user": "Me muestran el catalogo de Trazos del Valle Ficticio",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion de tatuaje: S/ 52. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 6123.171099999978,
+        "load_ms": 4537.8682,
+        "generation_ms": 173.762,
+        "tokens_per_second": 63.30498037545608
+      },
+      "timing": {
+        "total_ms": 6123.2098000000115
+      }
+    },
+    {
+      "user": "Que tarifa tiene orientacion de tatuaje",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion de tatuaje: S/ 52. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 6199.105800000019,
+        "load_ms": 4470.6126,
+        "generation_ms": 185.772,
+        "tokens_per_second": 59.21236784876085
+      },
+      "timing": {
+        "total_ms": 6199.154299999995
+      }
+    },
+    {
+      "user": "En que horario esta abierto su local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Trazos del Valle Ficticio atiende Lunes a viernes de 08:30 a 17:30, en Avenida Ficticia 713.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 8727.960199999972,
+        "load_ms": 6960.8802,
+        "generation_ms": 195.695,
+        "tokens_per_second": 56.209918495618176
+      },
+      "timing": {
+        "total_ms": 8728.002899999963
+      }
+    },
+    {
+      "user": "Donde queda la sede principal",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Trazos del Valle Ficticio atiende Lunes a viernes de 08:30 a 17:30, en Avenida Ficticia 713.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 7544.214000000036,
+        "load_ms": 5503.1704,
+        "generation_ms": 213.503,
+        "tokens_per_second": 51.521524287714925
+      },
+      "timing": {
+        "total_ms": 7544.260600000038
+      }
+    },
+    {
+      "user": "Que personal trabaja con ustedes",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Rosa Vega o Diego Paredes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 12541.277000000002,
+        "load_ms": 10369.483,
+        "generation_ms": 227.467,
+        "tokens_per_second": 57.15114719937397
+      },
+      "timing": {
+        "total_ms": 12541.333400000003
+      }
+    },
+    {
+      "user": "Cuales son las condiciones para atenderme",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "condiciones para atenderme"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "condicion",
+          "atencion",
+          "requisit"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 13083.986199999985,
+        "load_ms": 10714.6725,
+        "generation_ms": 291.84,
+        "tokens_per_second": 61.67763157894737
+      },
+      "timing": {
+        "total_ms": 13084.067100000044
+      }
+    },
+    {
+      "user": "Tienen ofertas para clientes nuevos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Ofertas para clientes nuevos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "ofert",
+          "promoc",
+          "nuevo"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 12942.011899999983,
+        "load_ms": 10550.3544,
+        "generation_ms": 248.332,
+        "tokens_per_second": 68.45674339191083
+      },
+      "timing": {
+        "total_ms": 12942.080499999982
+      }
+    },
+    {
+      "user": "Antes de decidir, quisiera ver informacion de sus servicios",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion de tatuaje: S/ 52. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 13749.797499999986,
+        "load_ms": 11276.4555,
+        "generation_ms": 283.347,
+        "tokens_per_second": 38.821656837729
+      },
+      "timing": {
+        "total_ms": 13749.871799999964
+      }
+    },
+    {
+      "user": "No recuerdo el costo de orientacion de tatuaje",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion de tatuaje: S/ 52. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 11310.202899999975,
+        "load_ms": 9091.3575,
+        "generation_ms": 179.744,
+        "tokens_per_second": 61.19814847783515
+      },
+      "timing": {
+        "total_ms": 11310.27509999997
+      }
+    },
+    {
+      "user": "Hay algun requisito de documentos para la primera visita",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Requisitos de documentos para la primera visita"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "document",
+          "requisit",
+          "visita"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 7047.388099999982,
+        "load_ms": 4845.1546,
+        "generation_ms": 296.768,
+        "tokens_per_second": 70.76234634461937
+      },
+      "timing": {
+        "total_ms": 7047.428200000024
+      }
+    },
+    {
+      "user": "Si cambio la fecha, cual es el plazo de anticipacion",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "plazo de anticipacion para cambio de fecha"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "plazo",
+          "anticip",
+          "cambi"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 7637.335000000021,
+        "load_ms": 5374.5438,
+        "generation_ms": 318.958,
+        "tokens_per_second": 65.83938951209876
+      },
+      "timing": {
+        "total_ms": 7637.3904999999795
+      }
+    },
+    {
+      "user": "Y la penalidad por cancelar, como funciona",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "penalidad por cancelar, como funciona"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "penal",
+          "cancel"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Trazos del Valle Ficticio: las cancelaciones y cambios se solicitan con 9 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-tattoo v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 6172.5945000000065,
+        "load_ms": 4003.8445,
+        "generation_ms": 297.947,
+        "tokens_per_second": 70.48233410640147
+      },
+      "timing": {
+        "total_ms": 6172.650499999989
+      }
+    },
+    {
+      "user": "Necesito consultar sus politicas de privacidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "politicas de privacidad"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "privacidad",
+          "politic"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Trazos del Valle Ficticio: las cancelaciones y cambios se solicitan con 9 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-tattoo v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 6723.527300000016,
+        "load_ms": 4457.9743,
+        "generation_ms": 265.341999,
+        "tokens_per_second": 64.06825931842023
+      },
+      "timing": {
+        "total_ms": 6723.561699999962
+      }
+    },
+    {
+      "user": "No encuentro la direccion, me ayudas",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Trazos del Valle Ficticio atiende Lunes a viernes de 08:30 a 17:30, en Avenida Ficticia 713.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 6645.3221000000485,
+        "load_ms": 4360.2995,
+        "generation_ms": 188.536,
+        "tokens_per_second": 58.34429498875546
+      },
+      "timing": {
+        "total_ms": 6645.366299999994
+      }
+    },
+    {
+      "user": "A que hora cierran normalmente",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Trazos del Valle Ficticio atiende Lunes a viernes de 08:30 a 17:30, en Avenida Ficticia 713.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 8849.75039999996,
+        "load_ms": 6559.5202,
+        "generation_ms": 179.615,
+        "tokens_per_second": 61.24210116081619
+      },
+      "timing": {
+        "total_ms": 8849.812399999995
+      }
+    },
+    {
+      "user": "Ofrecen calibracion de satelites privados",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Ofrecen calibracion de satelites privados"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "satelit",
+          "calibra"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 7272.596499999985,
+        "load_ms": 4666.7832,
+        "generation_ms": 347.296,
+        "tokens_per_second": 69.10531650234958
+      },
+      "timing": {
+        "total_ms": 7272.663600000029
+      }
+    },
+    {
+      "user": "Me interesa informacion de orientacion de tatuaje",
+      "expected": [
+        "list_services",
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion de tatuaje: S/ 52. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 9473.417099999962,
+        "load_ms": 7065.7858,
+        "generation_ms": 174.554,
+        "tokens_per_second": 63.01774808941646
+      },
+      "timing": {
+        "total_ms": 9473.471699999995
+      }
+    },
+    {
+      "user": "Que presio tiene orientacion de tatuaje",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion de tatuaje: S/ 52. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 6912.768500000006,
+        "load_ms": 4485.2559,
+        "generation_ms": 179.789,
+        "tokens_per_second": 61.18283098521044
+      },
+      "timing": {
+        "total_ms": 6912.8202000000165
+      }
+    },
+    {
+      "user": "Quienes son los profesionales disponibles",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Rosa Vega o Diego Paredes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 9608.147300000011,
+        "load_ms": 7284.914,
+        "generation_ms": 208.463,
+        "tokens_per_second": 62.36118639758614
+      },
+      "timing": {
+        "total_ms": 9608.190000000002
+      }
+    },
+    {
+      "user": "Existe alguna promocion que puedan verificar hoy",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "¿Existe alguna promocion que puedan verificar hoy?"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "promoc"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 12852.453700000071,
+        "load_ms": 10361.4229,
+        "generation_ms": 364.734,
+        "tokens_per_second": 68.54310264466707
+      },
+      "timing": {
+        "total_ms": 12852.551699999953
+      }
+    },
+    {
+      "user": "La politica contempla llegar diez minutos tarde",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "política de llegada tarde"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "tarde",
+          "politic"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 13324.228499999968,
+        "load_ms": 11067.7941,
+        "generation_ms": 292.806,
+        "tokens_per_second": 61.474150119874594
+      },
+      "timing": {
+        "total_ms": 13324.298300000024
+      }
+    },
+    {
+      "user": "Hay estacionamiento para clientes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Estacionamiento para clientes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "estacion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 14726.896500000032,
+        "load_ms": 12332.2386,
+        "generation_ms": 264.158,
+        "tokens_per_second": 64.35542364796827
+      },
+      "timing": {
+        "total_ms": 14726.972600000096
+      }
+    },
+    {
+      "user": "Solo estaba consultando el catalogo, no deseo reservar",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion de tatuaje: S/ 52. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 10573.559400000027,
+        "load_ms": 8480.4015,
+        "generation_ms": 148.235,
+        "tokens_per_second": 74.20649644146118
+      },
+      "timing": {
+        "total_ms": 10573.633299999987
+      }
+    },
+    {
+      "user": "Necesito presentar una queja y hablar con un asesor",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Derivare su consulta a una persona de nuestro equipo para atenderle.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 6260.536800000002,
+        "load_ms": 4248.8446,
+        "generation_ms": 183.635,
+        "tokens_per_second": 65.34701990361314
+      },
+      "timing": {
+        "total_ms": 6260.589399999939
+      }
+    }
+  ]
+}

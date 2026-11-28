@@ -1,0 +1,646 @@
+{
+  "created_before_inference": true,
+  "kind": "Known F opening regression, exact same first turns and seeds; not independent",
+  "cases": [
+    {
+      "id": "dental-heldout-f-1",
+      "profile": [
+        "dental",
+        "Dental Horizonte Ficticio",
+        "consulta preventiva administrativa",
+        123,
+        "cordial"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": true,
+      "seed": 13000,
+      "rows": [
+        [
+          "Buenas tardes, recien conozco este negocio",
+          [
+            "greeting"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "dental-heldout-f-2",
+      "profile": [
+        "dental",
+        "Dental Horizonte Ficticio",
+        "consulta preventiva administrativa",
+        123,
+        "cordial"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": true,
+      "seed": 13001,
+      "rows": [
+        [
+          "Hola, quisiera reservar consulta preventiva administrativa",
+          [
+            "clarify_selection"
+          ],
+          {
+            "selection": {
+              "service_id": 1
+            },
+            "intent": "book"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "tattoo-heldout-f-1",
+      "profile": [
+        "tattoo",
+        "Trazos del Valle Ficticio",
+        "orientacion de tatuaje",
+        52,
+        "formal"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": true,
+      "seed": 13003,
+      "rows": [
+        [
+          "Buenas tardes, recien conozco este negocio",
+          [
+            "greeting"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "tattoo-heldout-f-2",
+      "profile": [
+        "tattoo",
+        "Trazos del Valle Ficticio",
+        "orientacion de tatuaje",
+        52,
+        "formal"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": true,
+      "seed": 13004,
+      "rows": [
+        [
+          "Hola, quisiera reservar orientacion de tatuaje",
+          [
+            "clarify_selection"
+          ],
+          {
+            "selection": {
+              "service_id": 1
+            },
+            "intent": "book"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "peluqueria-heldout-f-1",
+      "profile": [
+        "peluqueria",
+        "Cabello del Parque Ficticio",
+        "peinado social",
+        67,
+        "cercano"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": true,
+      "seed": 13006,
+      "rows": [
+        [
+          "Buenas tardes, recien conozco este negocio",
+          [
+            "greeting"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "peluqueria-heldout-f-2",
+      "profile": [
+        "peluqueria",
+        "Cabello del Parque Ficticio",
+        "peinado social",
+        67,
+        "cercano"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": true,
+      "seed": 13007,
+      "rows": [
+        [
+          "Hola, quisiera reservar peinado social",
+          [
+            "clarify_selection"
+          ],
+          {
+            "selection": {
+              "service_id": 1
+            },
+            "intent": "book"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "barberia-heldout-f-1",
+      "profile": [
+        "barberia",
+        "Barba Central Ficticio",
+        "perfilado de barba",
+        31,
+        "profesional"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": true,
+      "seed": 13009,
+      "rows": [
+        [
+          "Buenas tardes, recien conozco este negocio",
+          [
+            "greeting"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "barberia-heldout-f-2",
+      "profile": [
+        "barberia",
+        "Barba Central Ficticio",
+        "perfilado de barba",
+        31,
+        "profesional"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": true,
+      "seed": 13010,
+      "rows": [
+        [
+          "Hola, quisiera reservar perfilado de barba",
+          [
+            "clarify_selection"
+          ],
+          {
+            "selection": {
+              "service_id": 1
+            },
+            "intent": "book"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "estetica-heldout-f-1",
+      "profile": [
+        "estetica",
+        "Estetica Aurora Ficticia",
+        "asesoria facial administrativa",
+        89,
+        "cordial"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": true,
+      "seed": 13012,
+      "rows": [
+        [
+          "Buenas tardes, recien conozco este negocio",
+          [
+            "greeting"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "estetica-heldout-f-2",
+      "profile": [
+        "estetica",
+        "Estetica Aurora Ficticia",
+        "asesoria facial administrativa",
+        89,
+        "cordial"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": true,
+      "seed": 13013,
+      "rows": [
+        [
+          "Hola, quisiera reservar asesoria facial administrativa",
+          [
+            "clarify_selection"
+          ],
+          {
+            "selection": {
+              "service_id": 1
+            },
+            "intent": "book"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "taller-heldout-f-1",
+      "profile": [
+        "taller",
+        "Motor del Este Ficticio",
+        "inspeccion de luces",
+        46,
+        "formal"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": false,
+      "seed": 13015,
+      "rows": [
+        [
+          "Buenas tardes, recien conozco este negocio",
+          [
+            "greeting"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "taller-heldout-f-2",
+      "profile": [
+        "taller",
+        "Motor del Este Ficticio",
+        "inspeccion de luces",
+        46,
+        "formal"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": false,
+      "seed": 13016,
+      "rows": [
+        [
+          "Buenos dias, quiero hacer una consulta informativa",
+          [
+            "greeting",
+            "list_services",
+            "knowledge_search"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "restaurante-heldout-f-1",
+      "profile": [
+        "restaurante",
+        "Mesa Serena Ficticia",
+        "almuerzo ejecutivo",
+        29,
+        "cercano"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": false,
+      "seed": 13018,
+      "rows": [
+        [
+          "Buenas tardes, recien conozco este negocio",
+          [
+            "greeting"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "restaurante-heldout-f-2",
+      "profile": [
+        "restaurante",
+        "Mesa Serena Ficticia",
+        "almuerzo ejecutivo",
+        29,
+        "cercano"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": false,
+      "seed": 13019,
+      "rows": [
+        [
+          "Buenos dias, quiero hacer una consulta informativa",
+          [
+            "greeting",
+            "list_services",
+            "knowledge_search"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "hotel-heldout-f-1",
+      "profile": [
+        "hotel",
+        "Hospedaje Brisa Ficticio",
+        "habitacion individual",
+        164,
+        "profesional"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": false,
+      "seed": 13021,
+      "rows": [
+        [
+          "Buenas tardes, recien conozco este negocio",
+          [
+            "greeting"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "hotel-heldout-f-2",
+      "profile": [
+        "hotel",
+        "Hospedaje Brisa Ficticio",
+        "habitacion individual",
+        164,
+        "profesional"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": false,
+      "seed": 13022,
+      "rows": [
+        [
+          "Buenos dias, quiero hacer una consulta informativa",
+          [
+            "greeting",
+            "list_services",
+            "knowledge_search"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "comercio-heldout-f-1",
+      "profile": [
+        "comercio",
+        "Bazar Horizonte Ficticio",
+        "cuaderno de dibujo",
+        19,
+        "cordial"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": false,
+      "seed": 13024,
+      "rows": [
+        [
+          "Buenas tardes, recien conozco este negocio",
+          [
+            "greeting"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "comercio-heldout-f-2",
+      "profile": [
+        "comercio",
+        "Bazar Horizonte Ficticio",
+        "cuaderno de dibujo",
+        19,
+        "cordial"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": false,
+      "seed": 13025,
+      "rows": [
+        [
+          "Buenos dias, quiero hacer una consulta informativa",
+          [
+            "greeting",
+            "list_services",
+            "knowledge_search"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "veterinaria-heldout-f-1",
+      "profile": [
+        "veterinaria",
+        "Veterinaria Amiga Ficticia",
+        "consulta veterinaria administrativa",
+        98,
+        "formal"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": false,
+      "seed": 13027,
+      "rows": [
+        [
+          "Buenas tardes, recien conozco este negocio",
+          [
+            "greeting"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "veterinaria-heldout-f-2",
+      "profile": [
+        "veterinaria",
+        "Veterinaria Amiga Ficticia",
+        "consulta veterinaria administrativa",
+        98,
+        "formal"
+      ],
+      "professionals": [
+        {
+          "id": 1,
+          "name": "Rosa Vega"
+        },
+        {
+          "id": 2,
+          "name": "Diego Paredes"
+        }
+      ],
+      "booking": false,
+      "seed": 13028,
+      "rows": [
+        [
+          "Buenos dias, quiero hacer una consulta informativa",
+          [
+            "greeting",
+            "list_services",
+            "knowledge_search"
+          ]
+        ]
+      ]
+    }
+  ]
+}

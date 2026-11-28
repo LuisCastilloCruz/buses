@@ -47,3 +47,12 @@ La opcion resourceGuard se almacenaba pero nunca se invocaba. La prueba nueva fa
 
 ## Fixture de desactivacion local
 La suite de persistencia fallo al asumir que Ollama global estaba desactivado, mientras la autorizacion local temporal estaba activa. El test ahora establece explicitamente false para probar el rechazo, comprueba cero llamadas al transporte y restaura el valor anterior en finally. Se mantuvo la proteccion de producto. Reintento:20controles de persistencia y33por cada flujo Tattoo/Dental aprobados. La concurrencia posterior aprobo2/5/10/25;50 se bloqueo por recursos. Commit0813431a.
+
+## Consulta abierta e indice documental
+F completo como regresion:495/500, cinco derivaciones innecesarias ante consulta informativa abierta. Reproduccion:6fallos/12controles, porque un verbo de deseo se interpretaba como reserva sin objeto transaccional. Ahora las preguntas generales sin tema piden aclaracion mediante la capacidad existente de saludo; las consultas especificas mantienen su ruta. Reintento deterministico12/12; repeticion Ollama de20aperturas20/20, incluyendo los cinco fallos exactos.
+
+RAG real MySQL:2fallos/3controles (tilde y palabra comun). La busqueda normaliza tildes y excluye palabras funcionales; conserva texto original y contratos de terms(). Los indices previos se recalculan en memoria sin escritura; guardar contenido igual permite reindexar sin crear una version documental ficticia. Reintento8/8 (incluida validacion de titulos), persistencia20/20 y suite nativa13/13. Se conservaron las reproducciones en REGRESSIONS_BEFORE.json.
+
+Los titulos documentales admitian instrucciones y cadenas con formato de clave aunque el cuerpo estuviera protegido:2fallos/8controles. Se aplican ahora a titulo+cuerpo las validaciones existentes. Reintento8/8 y suites20/20+13/13 aprobadas. No se publican valores secretos; los probes son ficticios.
+
+Reanudacion del evaluador: dos procesos reales Ollama,3turnos iniciales y22nuevas inferencias,25/25correctos, prefijo identico. Los guardas unitarios de reanudacion/estres aprobaron6pruebas. No acredita recuperacion de una reserva por si mismo; esa cobertura corresponde al E2E/MySQL separado.

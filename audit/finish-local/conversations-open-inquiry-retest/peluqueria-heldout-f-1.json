@@ -1,0 +1,63 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "peluqueria",
+    "Cabello del Parque Ficticio",
+    "peinado social",
+    67,
+    "cercano"
+  ],
+  "id": "peluqueria-heldout-f-1",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenas tardes, recien conozco este negocio",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Cabello del Parque Ficticio. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 6296.702600000004,
+        "load_ms": 4783.5968,
+        "generation_ms": 209.756,
+        "tokens_per_second": 76.27910524609547
+      },
+      "timing": {
+        "total_ms": 6296.804600000003
+      }
+    }
+  ]
+}

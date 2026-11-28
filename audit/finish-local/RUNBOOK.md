@@ -60,3 +60,9 @@ El ejecutable `gateway/run-private-worker.mjs` admite `context`2048 o4096 (prede
 ## Memoria de la HP
 
 La configuracion privada local usa `ollamaKeepAlive:0`: descarga el modelo despues de cada respuesta, segun [la API oficial de Ollama](https://docs.ollama.com/api/chat). Mantiene contexto4096 y guardas3,25GiB en frio/2,3GiB cargado. No cambia configuraciones globales ni cierra otras aplicaciones. En la ventana muestreada de120s del E2E dental real se observaron54muestras, RAMlibre minima4801,8MiB yCPU maxima24,36%. El E2E aprobo39comprobaciones. Es una muestra local, no una garantia de recursos ni capacidad. La recarga aumenta latencia; el runner de calidad/estres utiliza `--low-memory` para medir esta configuracion.
+
+## Evaluacion reanudable y retencion medida
+
+Tras liberar carga ajena al ensayo, la sonda acotada con historial conocido midio4918,66MiB libres como minimo (4,80GiB), contexto4096 y tres llamadas reales:6339/452/752ms. El perfil quality y el estres conversacional usan retencion2minutos con las mismas guardas; la opcion `--low-memory` del runner conserva descarga por respuesta. La configuracion privada del gateway nativo sigue en0 hasta validar su cambio por separado. No se modifica Ollama global.
+
+El evaluador guarda RUN.json con huellas de producto, datos y opciones. Un intento existente nunca se sobrescribe: usar `--resume` con el mismo intento y datos para continuar desde el ultimo turno guardado. Rechaza cambios de codigo/expectativas. Los fallos de salud/RAM/timeouts de infraestructura detienen el intento y conservan evidencia, sin contarlos como fallos linguisticos del modelo. El estres parcial exige inspeccionar su cola persistida; no se reanuda ciegamente. El runner maestro permite hasta7200s para una evaluacion larga, manteniendo limites acotados.

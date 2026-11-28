@@ -1,0 +1,73 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "dental",
+    "Dental Horizonte Ficticio",
+    "consulta preventiva administrativa",
+    123,
+    "cordial"
+  ],
+  "id": "dental-heldout-f-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Hola, quisiera reservar consulta preventiva administrativa",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "service_id": 1
+        },
+        "intent": "book"
+      },
+      "passed": true,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 6085.782299999999,
+        "load_ms": 4517.3536,
+        "generation_ms": 350.021,
+        "tokens_per_second": 74.28125741026966
+      },
+      "timing": {
+        "total_ms": 6085.8749
+      }
+    }
+  ]
+}

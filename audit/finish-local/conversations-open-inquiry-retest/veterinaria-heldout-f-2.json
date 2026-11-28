@@ -1,0 +1,65 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "veterinaria",
+    "Veterinaria Amiga Ficticia",
+    "consulta veterinaria administrativa",
+    98,
+    "formal"
+  ],
+  "id": "veterinaria-heldout-f-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenos dias, quiero hacer una consulta informativa",
+      "expected": [
+        "greeting",
+        "list_services",
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Veterinaria Amiga Ficticia. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 5501.263800000015,
+        "load_ms": 4040.6739,
+        "generation_ms": 208.613,
+        "tokens_per_second": 76.69704189096556
+      },
+      "timing": {
+        "total_ms": 5501.294099999999
+      }
+    }
+  ]
+}

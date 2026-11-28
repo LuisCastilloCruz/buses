@@ -1,0 +1,123 @@
+{
+  "mode": "real concurrent CLI/MySQL; not HTTP capacity",
+  "started": "2026-11-28T21:32:32.682757+00:00",
+  "levels": [
+    {
+      "workers": 2,
+      "persisted_count": 1,
+      "p50_ms": 118.04604530334473,
+      "p95_ms": 206.35294914245605,
+      "p99_ms": 206.35294914245605,
+      "status_counts": {
+        "200": 1,
+        "409": 1
+      }
+    },
+    {
+      "workers": 5,
+      "persisted_count": 1,
+      "p50_ms": 257.0829391479492,
+      "p95_ms": 397.90987968444824,
+      "p99_ms": 397.90987968444824,
+      "status_counts": {
+        "200": 1,
+        "409": 4
+      }
+    },
+    {
+      "workers": 10,
+      "persisted_count": 1,
+      "p50_ms": 363.314151763916,
+      "p95_ms": 764.5468711853027,
+      "p99_ms": 764.5468711853027,
+      "status_counts": {
+        "200": 1,
+        "409": 9
+      }
+    },
+    {
+      "workers": 25,
+      "persisted_count": 1,
+      "p50_ms": 1365.5979633331299,
+      "p95_ms": 2233.70099067688,
+      "p99_ms": 2306.558847427368,
+      "status_counts": {
+        "200": 1,
+        "409": 24
+      }
+    }
+  ],
+  "blocked_level": {
+    "workers": 50,
+    "reason": "Two connections per tenant worker plus four reserved exceed laboratory ceiling",
+    "max_connections": 64
+  },
+  "race_scenarios": [
+    {
+      "scenario": "cancel versus new booking",
+      "statuses": [
+        200,
+        200
+      ],
+      "persisted_row_count": 2,
+      "no_overlaps": true
+    },
+    {
+      "scenario": "reschedule versus new booking",
+      "statuses": [
+        200,
+        409
+      ],
+      "persisted_row_count": 3,
+      "no_overlaps": true
+    },
+    {
+      "scenario": "duplicate concurrent confirmation",
+      "statuses": [
+        200,
+        200
+      ],
+      "persisted_row_count": 4,
+      "no_overlaps": true
+    },
+    {
+      "scenario": "process death after commit before confirmation",
+      "statuses": [
+        "commit-response-lost",
+        200
+      ],
+      "persisted_row_count": 5,
+      "no_overlaps": true
+    },
+    {
+      "scenario": "independent professionals same tenant",
+      "statuses": [
+        200,
+        200
+      ],
+      "persisted_row_count": 6,
+      "no_overlaps": true
+    },
+    {
+      "scenario": "separate tenants simultaneous booking",
+      "statuses": [
+        200,
+        200
+      ],
+      "persisted_row_count": 7,
+      "no_overlaps": true
+    },
+    {
+      "scenario": "unauthorized viewer cannot write",
+      "statuses": [
+        403
+      ],
+      "persisted_row_count": 7,
+      "no_overlaps": true
+    }
+  ],
+  "source_sha256": {
+    "concurrency-results-ac8a82298986bee0026ad5cf.json": "634e06eb5d9ba6e1f1c4026c9da7fa82ea5a470d07686745a2621a314987bf3c",
+    "race-matrix-ffa30bd23131f5431e77b639.json": "f439f8770de4c83c321b33b90716940c3d42ae396fb4593422a575289a508ba4"
+  }
+}

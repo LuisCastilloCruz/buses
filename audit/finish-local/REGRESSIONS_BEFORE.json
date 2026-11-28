@@ -1,0 +1,26 @@
+{
+  "recorded_at": "2026-11-28T22:14:47.908115+00:00",
+  "product_commit": "89a08baa",
+  "cases": [
+    {
+      "test": "qa/regressions/open-inquiry.php",
+      "executed": true,
+      "exit_code": 1,
+      "checks": 12,
+      "failed": 6,
+      "cause": "Generic request verb was classified as booking, exposing unsupported-capability handoff for an open information inquiry.",
+      "test_sha256": "0232cdbb61298f43b3742e20c99bdd0cd371f76bcc3ba09b7083d700297752c9",
+      "source_before": "<?php\nrequire __DIR__.'/../../modules/AiReception/Native/ReceptionAct.php';\nrequire __DIR__.'/../../modules/AiReception/Native/ReceptionTools.php';\nuse Modules\\AiReception\\Native\\ReceptionAct;\nuse Modules\\AiReception\\Native\\ReceptionTools;\n$tools=new ReceptionTools;$failed=0;$total=0;\nforeach(['Buenos dias, quiero hacer una consulta informativa','Quisiera hacer una pregunta general','Tengo una duda administrativa','Antes de decidir, quiero informacion','Necesito hacer una pregunta','Quiero hacer una consulta'] as $text){\n $total++;$names=array_column($tools->availableDefinitions([],$text,[],false),'name');$ok=$names===['greeting']&&!ReceptionAct::updatesSelection($text);if(!$ok)$failed++;echo ($ok?'PASS':'FAIL').' open inquiry '.$total.PHP_EOL;\n}\nforeach(['Quiero reservar una cita'=>'booking','Necesito cancelar mi cita'=>'change','Quisiera hablar con una persona'=>'human','Quiero informacion de precios'=>'catalogue','Tengo una duda sobre su politica'=>'knowledge','Quiero informacion de limpieza dental'=>'service_inquiry'] as $text=>$expected){$total++;$ok=ReceptionAct::kind($text)===$expected;if(!$ok)$failed++;echo ($ok?'PASS':'FAIL').' specific subject '.$total.PHP_EOL;}\necho json_encode(['total'=>$total,'failed'=>$failed]).PHP_EOL;exit($failed?1:0);\n"
+    },
+    {
+      "test": "qa/regressions/knowledge-relevance-mysql.php",
+      "executed": true,
+      "exit_code": 1,
+      "checks": 3,
+      "failed": 2,
+      "cause": "Accent-sensitive lexical hash and common-word overlap caused missed relevant source and unrelated source retrieval. All fixture writes rolled back.",
+      "test_sha256": "92366b7a71bd360e96185ea00fcb4d3c2583b3bb61b803f5af586d2b88910929",
+      "source_before": "<?php\nrequire __DIR__.'/../../native-lab/test-bootstrap.php';\nuse Modules\\AiReception\\Native\\KnowledgeBase;\n$db->beginTransaction();$failed=0;$total=0;\ntry {\n $db->table('aireception_knowledge_documents')->where('business_id',$business)->update(['active'=>false]);\n $knowledge=app(KnowledgeBase::class);\n foreach([['qa-relevance-cancel','Cancelación ficticia','Para cancelar una cita, avisa con veinticuatro horas de anticipación.'],['qa-relevance-parking','Estacionamiento ficticio','El estacionamiento está en el patio norte.']] as $d)$knowledge->save(['source'=>$d[0],'title'=>$d[1],'body'=>$d[2],'approved'=>1,'classification'=>'administrative']);\n foreach([['cancelacion',['qa-relevance-cancel']],['estacionamiento',['qa-relevance-parking']],['que promociones tienen para hoy',[]]] as $case){$total++;$found=array_column($knowledge->search($case[0]),'source');$ok=$found===$case[1];if(!$ok)$failed++;echo ($ok?'PASS':'FAIL').' source relevance '.$total.PHP_EOL;}\n}finally{$db->rollBack();}\necho json_encode(['total'=>$total,'failed'=>$failed]).PHP_EOL;exit($failed?1:0);\n"
+    }
+  ]
+}

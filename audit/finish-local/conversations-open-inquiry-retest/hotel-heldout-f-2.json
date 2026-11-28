@@ -1,0 +1,65 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "hotel",
+    "Hospedaje Brisa Ficticio",
+    "habitacion individual",
+    164,
+    "profesional"
+  ],
+  "id": "hotel-heldout-f-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenos dias, quiero hacer una consulta informativa",
+      "expected": [
+        "greeting",
+        "list_services",
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Hospedaje Brisa Ficticio. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 4778.799999999988,
+        "load_ms": 3327.9326,
+        "generation_ms": 210.325,
+        "tokens_per_second": 76.07274456198739
+      },
+      "timing": {
+        "total_ms": 4778.828899999993
+      }
+    }
+  ]
+}
