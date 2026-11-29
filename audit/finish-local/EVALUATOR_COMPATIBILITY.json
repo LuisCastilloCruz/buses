@@ -1,0 +1,5 @@
+{
+  "previous_rows": 1000,
+  "changed_previous_argument_verdicts": 0,
+  "new_field_any": "checks alternatives explicitly; no change to old query_any/field semantics"
+}

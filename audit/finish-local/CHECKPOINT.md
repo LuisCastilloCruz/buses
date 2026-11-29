@@ -59,3 +59,13 @@ ATENCION:sesion43868 activa,run-low-overhead.py I500 conocido intento i-after-cu
 Estado posterior:43868 termino tras interrupcion verificada, MySQL reanudado correctamente. Correccion clinica/nombre comercial9/9; fixture saludo4/4, equivalencia nativa6/6; smoke19etapas. Sesion44919 activa, wrapper run-low-overhead.py, intento i-after-topic-safety; ultimo50/50. MySQL13329 propio temporalmente PAUSADO; wrapper lo reanuda en finally. No ejecutar DB/navegador/E2E/backup hasta finalizar. Modelo100%GPU,29capasCUDA,contexto4096 comprobados; no drivers/modelos nuevos.
 
 Test clinical-native-mysql.php escrito y solo sintaxis comprobada; ejecutar al reanudarse DB, luego registrar en runner. J500 preparado con casos nuevos; antes de inferir sellar fuente final. No adaptar codigo a J. Fuente actual de correccion de I pendiente de evaluacion completa; no declarar calidad aprobada.
+
+
+Checkpoint de continuidad:fuente8745163b publicada, CI46213152542 success. Sesion44919 sigue I conocido i-after-topic-safety, ultimo321/321; MySQL13329 pausado porwrapperhasta finally. Sampler42735 known-i-topic-safety600s activo. No otra inferencia ni pruebas DB mientras corre.
+
+Preparado para despues:argument-expectations.mjs ytest6/6, AUN NO importado en finish-conversations.mjs. Integrar helper y agregarlo a fingerprint despues de44919; admite field_any y conserva query_any/field. J reviso cinco etiquetas antes de inferencia:con servicio solo, preguntar profesional Ofecha es valido; no exigir orden fijo. J aun no ejecutado ni usado para cambiar producto. VerJ_PREFLIGHT.md. Agregar pruebas aCI/master. clinical-native-mysql.php solo sintaxis, ejecutar tras reanudacionDB. Luego repetir E2E/cola1/2/3afectados, sellar/publicarJ ymedir independiente, backup/restauracionfinal, informesCI. No terminado.
+
+
+44919 terminado exit0:I conocido500/500,50/50por giro;MySQL13329 reanudado. Sampler42735 termino290muestras,min3304MiB,CPU32,15%. clinical-native-mysql12/12 ypresentacion6/6 ejecutados;14tests evaluador/fixture/resume y1000veredictosanteriorescompatibles. Helperargument-expectations integrado enfinish-conversations yfingerprint; masterquality ahora usaJ ywrapperoffline,timeoutpadre7500s para permitirfinally. CIregistrada.
+
+Sesion79159 activa:master e2e real enDental/Tattoo/cuarta,despues native-conversations1/2/3 enmismascondiciones. NO cambiar producto ni hacerbackup/inferencia paralela. Trasaprobar,sellarJ ypublicarsu selloANTES deejecutarlo. Restan nuevaindependienteJ,regresionesHTTP/Chrome pertinentes,respaldofinal5DB/Git,reportesCI. Jnoha sidoejecutada.

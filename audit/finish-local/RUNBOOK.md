@@ -75,3 +75,18 @@ El evaluador guarda RUN.json con huellas de producto, datos y opciones. Un inten
 Los checkpoints privados conservan eventos, propuestas y estados. Ante interrupcion, inspeccionar `.native-runtime/native-queue-evidence-*` y `nq-*/runner-checkpoint.private.json`; no relanzar ciegamente los eventos ni borrar jobs. El runner restaura solo los settings cuya huella coincide con la configuracion temporal aplicada; conserva cualquier cambio independiente. Las citas y conversaciones ficticias quedan como evidencia.
 
 SLO definidos antes del ensayo:p95<=20/40/60segundos para1/2/3clientes, cero operaciones duplicadas, cero respuestas sin persistencia. Guardas:RAMfria3,25GiB/caliente2,3GiB,disco8GiB,GPU82C,CPU90%cinco muestras. No ejecutar al mismo tiempo otra inferencia, carga o restauracion. No existe medicion de primer token porque las respuestas estructuradas no son streaming.
+
+
+## Evaluacion del modelo con menor consumo de RAM
+
+La evaluacion de seleccion de herramientas utiliza fixtures y el estado PHP; no consulta MySQL. Si compite por memoria con los servicios del laboratorio, el comando siguiente verifica el puerto, datadir y esquema de finish-local, apaga ordenadamente solo MySQL13329 y lo reanuda al terminar o fallar:
+
+```powershell
+python -X utf8 qa/ai-reception-evaluation/run-low-overhead.py --manifest INDEPENDENT_500_I --facts INDEPENDENT_500_I_FACTS --attempt nombre-nuevo-de-regresion
+```
+
+Mientras corre, las paginas nativas de este laboratorio no tienen su base disponible. No iniciar E2E, Chrome, cargas, backups ni otro evaluador. Los servidores originales y otras versiones no se apagan. Las guardas de memoria del proveedor no cambian. Existe un limite de dos horas por ejecucion del evaluador; el wrapper no inicializa bases ni ejecuta migraciones.
+
+Si Windows o la sesion interrumpen el wrapper, leer primero `.native-runtime/quality-offline-*/checkpoint.json`. Si el estado indica base pausada, ejecutar `native-lab/start-finish-local.ps1` desde este worktree para reanudar los servicios existentes. No fiarse de un PID antiguo: los controles usan puerto, datadir y esquema. El codigo fuente conserva el nombre historico resume-v6.ps1, pero su identidad obligatoria es multifactura-finish-local.
+
+Una repeticion usa un nombre nuevo o `--resume` solo si coincide la huella de codigo, datos y opciones. Las etapas parciales no se convierten en aprobadas. El ensayo no es E2E nativo: las reservas MySQL se prueban aparte con la base en linea.

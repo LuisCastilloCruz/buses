@@ -13,7 +13,8 @@ No se atribuyen a esta rama pruebas de versiones anteriores sin repetirlas. Esta
 | Independiente F|137 turnos del reintento conservados|127/137; interrumpido al reproducir un defecto de memoria. Regresion completa posterior495/500; no independiente|
 | Independiente G|500 turnos congelados|413/500; no aprobado. Regresion posterior500/500|
 | Independiente H|500 turnos nuevos, codigo098e46ff sellado|496/500(99,2%), minimo98% por giro. Regresion posterior500/500|
-| Independiente I|500 turnos nuevos, codigo ba2900ab sellado|En ejecucion; no aprobado todavia|
+| Independiente I|500 turnos nuevos, codigo ba2900ab sellado|466/500(93,2%), no aprobado; 181 hashes verificados intactos|
+| Regresion I posterior|Mismos 500 casos tras correccion|En ejecucion; no es muestra independiente|
 | E2E nativo ampliado|Ollama real, gateway, BookingService, MySQL y outbox simulada|39/39 Dental,39/39 Tattoo,39/39 generico; Dental repetido tras activar guarda real de recursos|
 | Confirmacion obsoleta|3unidad+4MySQL; cambio de operacion invalida token|Aprobado; cero citas durante rechazo|
 | Estado y topicos|15estado,54semantica,7preguntas de memoria|Aprobado|
@@ -42,3 +43,6 @@ Actualizacion posterior: F completo como regresion495/500 (99%,minimo98%); cinco
 
 
 Actualizacion posterior a H:regresion temporal27/27, invalidacion de fecha y token obsoleto MySQL7/7, programa administrativo18/18, configuracion privada6/6 ygateway14/14. CI de ba2900ab:46209642646 success. Cola nativa real1/2/3clientes:102turnos,6conversaciones,701,20segundos totales; p95=11951/23288/35683ms, SLO20/40/60s aprobados. No es un soak a carga constante ni una medida de capacidad productiva. Ver NATIVE_QUEUE_RESULTS.md.
+
+
+Regresion I final i-after-topic-safety:500/500,50/50 por giro,p50=1846,46ms,p95=2727,22ms,p99=7234,97ms. Es conjunto conocido, no acredita nueva generalizacion. Wrapper reanudoMySQLcorrectamente. Limite clinico nativo:12/12 conproveedor espia yMySQLreal,fixtures revertidos;presentacionUTF8/repeticion de saludo6/6. Helper de expectativas:14tests relacionados,1000veredictosH/I anteriores sin cambios. J aun noejecutada.

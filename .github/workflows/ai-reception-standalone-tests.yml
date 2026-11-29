@@ -134,7 +134,7 @@ jobs:
           node-version: '26'
           package-manager-cache: false
       - name: Test gateway without external providers
-        run: node --test qa/ai-reception-evaluation/resume-state.test.mjs qa/ai-reception-evaluation/stress-limits.test.mjs gateway/resource-guard.test.mjs gateway/private-worker-tls.test.mjs qa/ai-reception-evaluation/fixture-response.test.mjs gateway/local-health.test.mjs gateway/core.test.mjs gateway/http.test.mjs gateway/concurrency.test.mjs gateway/stress.test.mjs gateway/recovery.test.mjs gateway/provider-failures.test.mjs gateway/ollama.test.mjs gateway/ollama-gateway.test.mjs gateway/inference-jobs.test.mjs gateway/private-worker.test.mjs gateway/v71-recovery.test.mjs
+        run: node --test qa/ai-reception-evaluation/resume-state.test.mjs qa/ai-reception-evaluation/stress-limits.test.mjs gateway/resource-guard.test.mjs gateway/private-worker-tls.test.mjs qa/ai-reception-evaluation/fixture-response.test.mjs qa/ai-reception-evaluation/argument-expectations.test.mjs gateway/local-health.test.mjs gateway/core.test.mjs gateway/http.test.mjs gateway/concurrency.test.mjs gateway/stress.test.mjs gateway/recovery.test.mjs gateway/provider-failures.test.mjs gateway/ollama.test.mjs gateway/ollama-gateway.test.mjs gateway/inference-jobs.test.mjs gateway/private-worker.test.mjs gateway/v71-recovery.test.mjs
 
   isolated-pdf:
     name: Isolated PDF PHP ${{ matrix.php }}

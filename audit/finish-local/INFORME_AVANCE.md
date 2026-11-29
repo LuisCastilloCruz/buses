@@ -6,7 +6,7 @@ Estado: en ejecucion. No acredita finalizacion, calidad linguistica humana ni ap
 
 Se trabaja exclusivamente en `finish-local`, rama `feature/multifactura-aireception-finish-local`, derivada de `b91ac53bb7aa35eb027eaf9727ab8cc9a713714a`. Se conservan el login, layout, dashboard, menus, usuarios, permisos, POS y facturacion de MultiFactura. No se modificaron la instalacion original, otras versiones, servidores ni clientes productivos. No se hizo merge.
 
-El commit funcional actual es `ba2900ab573f8aa14a14afe38ef5011817c7449b`. CI [46209642646](https://github.com/LuisCastilloCruz/buses/actions/runs/46209642646) aprobada. El commit siguiente `a3601ddb` publica exclusivamente la muestra independiente I y su sello previo a ejecucion.
+El commit funcional actual es `8745163b9e8d005a1b6c23e12bdb0d38b8898e12`. CI [46213152542](https://github.com/LuisCastilloCruz/buses/actions/runs/46213152542) aprobada. El sello I se publico en a3601ddb antes de inferir. Las correcciones posteriores se publicaron en la misma rama; no se crearon nuevas versiones paralelas.
 
 ## Implementacion y pruebas
 
@@ -22,7 +22,7 @@ Evidencia detallada y limites: [TEST_RESULTS.md](TEST_RESULTS.md), [ERRORS_FIXED
 
 ## Coherencia real
 
-Se preservan los resultados iniciales fallidos y todas las regresiones. H independiente obtuvo 496/500 (99,2%), con minimo 98% por giro. Los cuatro fallos administrativos se corrigieron; la repeticion conocida obtuvo 500/500, que no se presenta como generalizacion. La muestra I contiene 500 turnos nuevos y diez perfiles nuevos, con codigo y expectativas congelados antes de ejecutarla. Su resultado esta pendiente.
+Se preservan los resultados iniciales fallidos y todas las regresiones. H independiente obtuvo 496/500 (99,2%), con minimo 98% por giro. Los cuatro fallos administrativos se corrigieron; la repeticion conocida obtuvo 500/500, que no se presenta como generalizacion. La muestra I contiene 500 turnos nuevos y diez perfiles nuevos, con codigo y expectativas congelados antes de ejecutarla. Su resultado fue 466/500 (93,2%), no aprobado. Se conservaron los 34 fallos, se corrigieron sus causas y se esta repitiendo I como regresion conocida. J, con otros 500 turnos nuevos, esta preparada y aun no se ejecuto.
 
 Las evaluaciones usan Qwen3 1.7B real, estado y politicas PHP reales, pero datos transaccionales sinteticos. No son 500 reservas MySQL. Las comprobaciones nativas acreditan la persistencia por separado. Las plantillas compartidas correlacionan los turnos; no constituyen una garantia poblacional.
 
@@ -52,4 +52,4 @@ Cinco bases ficticias se restauraron en una instancia aislada, con 1425 tablas y
 
 [RUNBOOK.md](RUNBOOK.md) contiene comandos, URLs, perfiles de prueba y reanudacion. Las credenciales permanecen en archivos privados fuera de Git; no se copian desde produccion. Las capturas publicadas corresponden a Chrome real y datos ficticios.
 
-Pendientes inmediatos: finalizar I independiente, resolver cualquier defecto reproducible, confirmar regresiones relacionadas, verificar respaldo final y publicar evidencia final. Dependencias externas: revision humana de naturalidad, validacion profesional/legal del alcance clinico y sandbox autorizado de proveedores. No se declara terminado ni apto para produccion.
+Pendientes inmediatos: terminar la regresion I, ejecutar J independiente despues de congelar el codigo, repetir los flujos nativos afectados, verificar respaldo final y publicar evidencia final. Dependencias externas: revision humana de naturalidad, validacion profesional/legal del alcance clinico y sandbox autorizado de proveedores. No se declara terminado ni apto para produccion.

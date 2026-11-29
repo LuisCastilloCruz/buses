@@ -1,0 +1,12 @@
+{
+  "source": "NATIVE_QUEUE_20261128-195221.json",
+  "actual_inference_samples": 60,
+  "tps_p50": 65.80890626269877,
+  "tps_min": 54.71020687296974,
+  "tps_max": 79.12701324298467,
+  "load_ms_p50": 4301.046,
+  "generation_ms_p50": 462.5965,
+  "ttft": null,
+  "ttft_reason": "nonstreaming structured response",
+  "note": "Short structured tool outputs within full native conversations; not long-form generation throughput; other turns are backend confirmations or duplicate replay."
+}

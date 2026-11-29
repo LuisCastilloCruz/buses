@@ -1,0 +1,14 @@
+{
+  "assertions": 12,
+  "passed": 12,
+  "database": "real guarded disposable MySQL",
+  "provider": "spy, not real Ollama for this test",
+  "administrative_control_calls": 1,
+  "clinical_provider_calls": 0,
+  "clinical_bookings": 0,
+  "clinical_usage_rows_added": 0,
+  "human_pause_persisted_within_transaction": true,
+  "fixtures_rolled_back": true,
+  "native_presentation_assertions": 6,
+  "native_presentation_passed": 6
+}

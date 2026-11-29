@@ -1,0 +1,7 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {argumentExpectations} from './argument-expectations.mjs';
+test('no semantic expectations adds no hidden criterion',()=>assert.equal(argumentExpectations({},undefined),true));
+test('current documentary topic rejects a stale query',()=>{const spec={query_any:['familia','acompan']};assert.equal(argumentExpectations(spec,{arguments:{query:'Mi familia puede asistir'}}),true);assert.equal(argumentExpectations(spec,{arguments:{query:'Canjear puntos'}}),false);});
+test('diacritics normalize without changing the expected topic',()=>assert.equal(argumentExpectations({query_any:['garantia']},{arguments:{query:'garant\u00eda vigente'}}),true));
+test('an exact missing field remains required',()=>{assert.equal(argumentExpectations({field:'day'},{arguments:{field:'day'}}),true);assert.equal(argumentExpectations({field:'day'},{arguments:{field:'professional'}}),false);});
+test('legitimate alternatives do not accept an unoffered time',()=>{const spec=Object.freeze({field_any:Object.freeze(['professional','day'])});for(const field of ['professional','day'])assert.equal(argumentExpectations(spec,{arguments:{field}}),true);assert.equal(argumentExpectations(spec,{arguments:{field:'time'}}),false);assert.equal(argumentExpectations(spec,{arguments:{}}),false);});
+test('invalid expectation arrays fail loudly',()=>{for(const spec of [{field_any:[]},{field_any:'day'},{query_any:[null]}])assert.throws(()=>argumentExpectations(spec,{arguments:{field:'day'}}),/Invalid expected/);});

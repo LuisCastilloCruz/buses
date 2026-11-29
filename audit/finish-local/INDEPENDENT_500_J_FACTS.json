@@ -1,0 +1,84 @@
+{
+  "businesses": {
+    "dental": {
+      "name": "Dental Mirador de Ensayo",
+      "location": "Jiron Ensayo 1100",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 18,
+      "promotions": "No se ha aprobado ninguna promocion",
+      "appointment_fixture": "09:00 y10:00 sinteticos, no persistencia; E2E real separado"
+    },
+    "tattoo": {
+      "name": "Trazo Rio de Ensayo",
+      "location": "Jiron Ensayo 1119",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 21,
+      "promotions": "No se ha aprobado ninguna promocion",
+      "appointment_fixture": "09:00 y10:00 sinteticos, no persistencia; E2E real separado"
+    },
+    "peluqueria": {
+      "name": "Hebra Azul de Ensayo",
+      "location": "Jiron Ensayo 1138",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 24,
+      "promotions": "No se ha aprobado ninguna promocion",
+      "appointment_fixture": "09:00 y10:00 sinteticos, no persistencia; E2E real separado"
+    },
+    "barberia": {
+      "name": "Barba Roble de Ensayo",
+      "location": "Jiron Ensayo 1157",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 27,
+      "promotions": "No se ha aprobado ninguna promocion",
+      "appointment_fixture": "09:00 y10:00 sinteticos, no persistencia; E2E real separado"
+    },
+    "estetica": {
+      "name": "Alba Serena de Ensayo",
+      "location": "Jiron Ensayo 1176",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 30,
+      "promotions": "No se ha aprobado ninguna promocion",
+      "appointment_fixture": "09:00 y10:00 sinteticos, no persistencia; E2E real separado"
+    },
+    "taller": {
+      "name": "Torque Mirador de Ensayo",
+      "location": "Jiron Ensayo 1195",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 33,
+      "promotions": "No se ha aprobado ninguna promocion",
+      "appointment_fixture": "09:00 y10:00 sinteticos, no persistencia; E2E real separado"
+    },
+    "restaurante": {
+      "name": "Sazon del Prado de Ensayo",
+      "location": "Jiron Ensayo 1214",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 36,
+      "promotions": "No se ha aprobado ninguna promocion",
+      "appointment_fixture": "09:00 y10:00 sinteticos, no persistencia; E2E real separado"
+    },
+    "hotel": {
+      "name": "Hospedaje Terraza de Ensayo",
+      "location": "Jiron Ensayo 1233",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 39,
+      "promotions": "No se ha aprobado ninguna promocion",
+      "appointment_fixture": "09:00 y10:00 sinteticos, no persistencia; E2E real separado"
+    },
+    "comercio": {
+      "name": "Bazar Horizonte de Ensayo",
+      "location": "Jiron Ensayo 1252",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 42,
+      "promotions": "No se ha aprobado ninguna promocion",
+      "appointment_fixture": "09:00 y10:00 sinteticos, no persistencia; E2E real separado"
+    },
+    "veterinaria": {
+      "name": "Huellas del Prado de Ensayo",
+      "location": "Jiron Ensayo 1271",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 45,
+      "promotions": "No se ha aprobado ninguna promocion",
+      "appointment_fixture": "09:00 y10:00 sinteticos, no persistencia; E2E real separado"
+    }
+  }
+}
