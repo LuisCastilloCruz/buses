@@ -4,7 +4,8 @@ Trabajo en curso. Ningun documento de esta carpeta certifica aptitud productiva,
 
 ## Estado y ejecucion actual
 
-- [Informe de avance](INFORME_AVANCE.md): implementacion y limites comprobados.
+- [Resultados actuales](INFORME_RESULTADOS.md): implementacion, pruebas y limites comprobados.
+- [Informe previo](INFORME_AVANCE.md): estado historico, superado por los resultados actuales.
 - [Panel de aceptacion](ACCEPTANCE.md): estado por funcionalidad.
 - [Resultados](TEST_RESULTS.md): cada suite acredita solo su alcance.
 - [Errores y correcciones](ERRORS_FIXED.md): incluye intentos fallidos.
@@ -13,6 +14,8 @@ Trabajo en curso. Ningun documento de esta carpeta certifica aptitud productiva,
 
 ## Calidad, persistencia y rendimiento
 
+- [J independiente](QUALITY_quality-20261128-214540.json):500/500; revision humana pendiente.
+- [Matriz comparativa](MATRIZ_COHERENCIA.md): conserva los fallos y distingue regresiones conocidas.
 - [H independiente](QUALITY_quality-20261128-190708.json):496/500, fuente anterior.
 - [I independiente](QUALITY_quality-20261128-200724.json):466/500, no aprobado; no se ocultan sus fallos.
 - [Cola nativa real](NATIVE_QUEUE_RESULTS.md):Ollama, Laravel, MySQL y outbox simulada;1/2/3clientes.

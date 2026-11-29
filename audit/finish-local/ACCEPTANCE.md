@@ -1,27 +1,28 @@
-# Panel de aceptacion en ejecucion
+# Panel de aceptacion local
 
-No constituye aprobacion final ni productiva. Cada suite acredita solo su alcance. Ultimo hito publicado: `4516c0f7d472468889419b7fcdeb7a080e64d1a7`; CI46214579846 aprobada. H independiente496/500 (99,2%) en fuente anterior; I independiente466/500 (93,2%) no aprobado. I conocido tras correcciones500/500 no acredita generalizacion. J500 preparado, aun sin ejecutar. La repeticion nativa detecto una seleccion incorrecta al reprogramar; correccion y regresion7/7 en verificacion E2E.
+Evidencia efectiva de producto12b8d269; sello previoec03188d; muestraJ publicada67e516c5. No constituye aptitud productiva ni aprobacion linguistica/clinica. No se atribuyen resultados de versiones anteriores a esta ejecucion.
 
-| Funcionalidad | Estado | Criterio y evidencia ejecutada | Pendiente |
+| Funcion | Estado | Prueba / evidencia real | Limite o accion pendiente |
 |---|---|---|---|
-| Panel original, login, menus y POS | IMPLEMENTADO Y PROBADO | HTTP y Chrome reales de Tattoo, Dental, Comercio y Superadministrador; capturas originales | Regresion final tras ultimos cambios de presentacion |
-| Alta de cuarta empresa | IMPLEMENTADO Y PROBADO | Alta por Superadministrador original, tenant y base independientes, acceso nativo | Ningun despliegue externo |
-| Perfil universal y agenda generica | IMPLEMENTADO Y PROBADO | Configuracion nativa, 13 controles MySQL y Chrome; sin instalar Odontologia para la cuarta empresa | Mantener opt-in por negocio |
-| Memoria y propuestas | IMPLEMENTADO Y PROBADO | 7 controles MySQL de cambios ambiguos; revocacion de token viejo y conservacion de dimensiones validas | Regresion final de coherencia independiente |
-| Reservas con Ollama | IMPLEMENTADO Y PROBADO | 42 comprobaciones por Tattoo, Dental y generico en e5; dos repeticiones intermedias detenidas por RAM en Tattoo, sin citas falsas; repeticion185554 final42/42 en los tres negocios | Repeticion final con keep_alive=0 aprobada y guardas intactas. Chrome real anterior:7 comprobaciones, capturas51/52 |
-| Concurrencia | IMPLEMENTADO Y PROBADO | Matriz MySQL de 7 escenarios; generico 2,5,10 y matriz reciente hasta25 competidores con una sola reserva fisica | No inferir capacidad productiva |
-| Conocimiento y catalogos | IMPLEMENTADO Y PROBADO | Fuentes aprobadas, versiones, caducidad, eliminacion y aislamiento; productos publicos opt-in | Revision humana de contenido comercial |
-| Intencion y continuidad independientes | FALLO REPRODUCIBLE EN CORRECCION | G independiente413/500 conservada; H independiente496/500(99,2%), minimo98% por giro. H conocido posterior500/500 | I500 independiente466/500 no aprobado; conocido tras correcciones500/500. J500 independiente pendiente. Regresiones conocidas no acreditan generalizacion. Revision linguistica humana pendiente |
-| Naturalidad del espanol | REQUIERE VALIDACION HUMANA/LEGAL | Rubrica y 100 muestras H adicionales con casillas vacias | Revision independiente, no existe puntuacion humana |
-| Meta y OpenAI | IMPLEMENTADO, FALTA VALIDACION EXTERNA | Webhooks sinteticos firmados, contratos, cuotas, errores y outbox simulada | Credenciales y sandbox autorizados; sin envios reales |
-| Audio | IMPLEMENTADO, FALTA VALIDACION EXTERNA | OGG/Opus decodificado realmente; 5 pruebas, proveedor de transcripcion simulado | Transcripcion externa autorizada |
-| Worker privado/VPS | IMPLEMENTADO, FALTA VALIDACION EXTERNA | CLI real con Ollama, HTTPS local autenticado y recuperacion de resultado persistido;4 regresiones del protocolo | Conexion real al VPS no autorizada |
-| Recordatorios, planes y permisos | IMPLEMENTADO Y PROBADO | Suites Laravel de presupuestos, politicas de recordatorio, conversaciones y recuperacion aprobadas | No se hicieron cobros ni entregas externas |
-| Datos clinicos ficticios | REQUIERE VALIDACION HUMANA/LEGAL | Suites de roles, adjuntos y auditoria locales aprobadas | Validacion profesional/legal antes de datos reales |
-| Seguridad local | IMPLEMENTADO Y PROBADO | XML 8+12, firma no fiscal3, serializacion10, TokenGuard 19+13, frontera HTTP 18+6; PDF no fiscal | No acredita todo el monolito |
-| Modernizacion del monolito | FALLO REPRODUCIBLE EN CORRECCION | 117 avisos vigentes; sonda PHP8.3 falla; Hyn fija Laravel5.6/5.7. PDF3.1.6 aislado probado en PHP7.4/8.3, sin sustituir monolito | Migracion mayor de tenancy y dependencias, sin compatibilidad demostrada |
-| Estres conversacional y resistencia | FALLO REPRODUCIBLE EN CORRECCION | Soak601,66s:340 solicitudes,0errores,p95=933,05ms; un lector PHP monoproceso | Cola nativa real1/2/3 clientes,102turnos y60inferencias,0errores; p95 11,95/23,29/35,68s, un worker. Repeticion tras ultima correccion pendiente. Sin extrapolar capacidad productiva |
-| Recuperacion | IMPLEMENTADO Y PROBADO | Cinco bases, 1425 tablas, conteos/digests iguales en restauracion aislada | Git e5 restaurado:9977archivos,fsck y checkout verificados. Recuperacion nativa con Ollama real:una inferencia/cuota tras perdida de respuesta y cambio de mes; dump final posterior pendiente |
-| Publicacion y CI | IMPLEMENTADO, FALTA VALIDACION EXTERNA | Rama finish-local publicada hasta4516c0f7; escaneo contra13valores privados y patrones,0hallazgos; CI46214579846 success | Conservar evidencias finales y comprobar CI de los siguientes commits; sin merge ni despliegue |
+| Intencion, herramientas y memoria | IMPLEMENTADO Y PROBADO | J500/500;50/50en cada giro;190hashes sin cambio. MATRIZ_COHERENCIA.md | Muestra sintetica con templates correlacionados, no garantia poblacional |
+| Naturalidad del espanol | REQUIERE VALIDACION HUMANA/LEGAL | Rubrica y100muestrasJ contextualizadas, sin notas inventadas | Revisores independientes; no se declara90%linguistico |
+| Reservas Dental/Tattoo/generico | IMPLEMENTADO Y PROBADO | Repeticion42/42por negocio, Ollama real/MySQL, outbox simulada; VALIDATION_AFTER_CHANGE.json | Entrega externa no probada |
+| Reprogramacion, cancelacion y reintentos | IMPLEMENTADO Y PROBADO | Fallo nativo reproducido;7regresiones,42E2Epor negocio,102turnos de cola posteriores | Conservado fallo inicial; CHANGE_SELECTION_REGRESSION.json |
+| Aislamiento y autorizacion | IMPLEMENTADO Y PROBADO | Suites nativas, usuarios/planes, tokens vigentes, tenant/persona, contexto de worker y RAG separados | Solo alcance local probado; no certificacion integral |
+| Nuevo negocio configurable | IMPLEMENTADO Y PROBADO | Cuarta empresa creada en Superadmin; perfil/capacidad generica mediante panel; Chrome5checks | Sin adaptadores ficticios para habitaciones/mesas/inventario |
+| Panel original y navegador | IMPLEMENTADO Y PROBADO | Chrome Tattoo/Dental/Comercio/Superadmin, dashboards cargados9checks, agente real7checks; capturas revisadas | No se cambio el diseno |
+| Conocimiento por negocio | IMPLEMENTADO Y PROBADO | Catalogos autorizados, documentos aprobados/versiones/caducidad, consulta actual vinculada a herramientas; testsMySQL | Revision del contenido que cada negocio cargue |
+| Concurrencia MySQL | IMPLEMENTADO Y PROBADO | 2/5/10/25competidores, una sola reserva fisica por nivel; carreras y recurso compartido verificados | 50noejecutado:104conexiones necesarias superan techo64; no aumentar sin recursos |
+| Carga conversacional | IMPLEMENTADO Y PROBADO | 102turnos,1/2/3clientes, un worker; p95=11,73/21,50/31,48s bajo SLO20/40/60s | No5clientes, no GPU paralela, no capacidad productiva; TTFTno medido |
+| Recuperacion de inferencia | IMPLEMENTADO Y PROBADO | Perdida de respuesta real:2HTTP,1inferencia/cuota, mismoresultado; cambio de mes ypayloadrechazado | No equivale a suspension realWindows |
+| Worker privado y VPS | IMPLEMENTADO, FALTA VALIDACION EXTERNA | CLI realOllama, HTTPSlocalhost autenticado, cola persistente y recuperacion probada | VPS real no conectado, disponibilidad24/7 no demostrada |
+| Meta/OpenAI y audio | IMPLEMENTADO, FALTA VALIDACION EXTERNA | Eventos firmados sinteticos, outbox/errores/cuotas; OGGOpusFFmpeg real5checks y transcripcionmock | Sandbox/credenciales autorizados; sin envio ni consumo externo |
+| Recordatorios y suscripciones | IMPLEMENTADO Y PROBADO | SuitesLaravel de consentimiento, estados, cuotas, suspension y reintentos | No cobros ni entrega real de plantillas |
+| Odontologia clinica ficticia | REQUIERE VALIDACION HUMANA/LEGAL | Roles, adjuntos privados, auditoria y rechazo de datos clinicos a IA probados | Revision profesional/legal antes de pacientes reales |
+| Controles de seguridad locales | IMPLEMENTADO Y PROBADO | TokenGuard, XML, serializacion, firma no fiscal, fronterasloopback y aislamiento | No acredita eliminacion de vulnerabilidades del monolito |
+| Modernizacion del monolito | FALLO REPRODUCIBLE EN CORRECCION | Auditoria117avisos/23paquetes/15abandonados; HynligaLaravel5.6/5.7; bootstrapPHP8.3incompatible | Migracion mayor tenancy/framework requiere compatibilidad fiscal y profesional validada; no exposicionpublica |
+| PDF aislado actualizado | IMPLEMENTADO Y PROBADO | Dompdf3.1.6,0avisos aislados, fixtureoriginalPHP7.4/8.3 y CI | No sustituye automaticamente el renderer de todos los documentos |
+| Respaldos | IMPLEMENTADO Y PROBADO | Restauracion posterior a J: cinco bases y 1.425 tablas, conteos/digests identicos; recuperacion Git nueva pendiente | Verificacion Git desde bundles en curso; no atribuirle aprobacion anticipada |
+| Publicacion | IMPLEMENTADO Y PROBADO | Unica rama finish-local; escaneos sin hallazgos en archivosseleccionados; CIec03188dsuccess | No merge, despliegue ni certificacion de secretos historicos |
 
-Las filas de tareas aun no ejecutadas describen pendientes, no fallos de producto demostrados. No existe evidencia de conexion real a Meta, VPS, OpenAI comercial ni SUNAT. La contencion de superficies vulnerables en loopback no elimina las vulnerabilidades de las dependencias.
+No hay funciones criticas habilitadas con un fallo conocido de reserva sin corregir en las suites ejecutadas. Esto no prueba ausencia de defectos desconocidos. La etapa opcional50competidores esta BLOQUEADA, no aprobada; el perfilintegration completo conserva exit2 por ese motivo. Los proveedores externos, la valoracion humana y la migracion segura del legado siguen sin aprobacion.
