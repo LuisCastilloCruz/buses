@@ -43,3 +43,11 @@ I500 yperfiles nuevos preparados,no ejecutados,no usados paraajustarproducto. Fa
 
 
 Cola nativa79006 terminada exit0:1/2/3clientes,102turnos,17etapas porcliente; p95=11951/23288/35683ms,SLO20/40/60s aprobados. Settings restaurados. Sampler14777 termino265muestras,min4515MiB,CPU40,25%. No inferencia activa. Smoke28202 en curso; temporalMySQL7/7 ygateway14/14 actuales pasaron. Proximo:commit/escaneo/selloI500,nueva evaluacion independiente; no alterar codigo durante muestra.
+
+
+Fuente ba2900ab publicada; CI46209642646 success. Sello I181archivos y500turnos nuevos publicadoa3601ddb ANTES de inferencia. Sesion78248 calidadI activa,runner200724,ultimo194turnos/183correctos; no aprobado parcial. No modificar producto/evaluador/expectativas hasta fin. Sampler5706 independent-i900s activo. No backups ni otra inferencia/carga simultanea. Documentos de avance/humanreview100sinnotas preparados; faltanpublicartrasresultados.
+
+
+I independiente final466/500(93,2%),34fallos,181hashes intactos. Sampler5706 terminado423muestras,min3080,7MiB,CPU33,02%. Foco corregido:prioridad de disponibilidad,temas administrativos yquery documental vinculada al mensaje actual.31unidad+7MySQL+5presentacionUTF8 pasan. Error de edicionCP1252 reproducido5/5ycorregido; evaluador12232 detenido de forma verificada,47turnos parciales preservados conINTERRUPTED.json. NO usar intento i-after-current-question como aprobado.
+
+Sesion10911 activa:smoke18etapas,luego I500 conocido completo en i-after-current-question-utf8. No cambiar producto/evaluador durante repeticion. J500 nuevo preparado,noejecutado,noutilizado paraajustarproducto. Antes deJ corregir discrepancia conocida del fixture greeting:actualfixture siempreHola inclusoindex>0, mientrasproduccion evita repetir saludo; agregarregresion de fixture, no cambiar expectativas. Luego E2E/cola nativa mismosniveles,freezeJ,independienteJ,respaldofinal ypublicacion. Fuente/documentacion nuevos en staging solo despues de escaneo.

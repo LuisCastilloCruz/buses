@@ -33,3 +33,10 @@ Solo loopback y datos ficticios. No exponer Laravel 5.7 ni Ollama a Internet. El
 ## Ampliacion comprobada de lectores XML
 
 DomCdrReader, ApiPeruDev CdrRead, XmlFormat y la entrada de XmlSigned reutilizan ahora el parser seguro. Doce comprobaciones adicionales pasaron despues de reproducir seis fallos previos. La firma se ejercito realmente con un certificado ficticio efimero: documento valido verificado, contenido alterado rechazado y DTD rechazado antes de firmar. No se guardaron claves ni se usaron certificados de clientes. Los algoritmos fiscales heredados no se cambiaron; esta regresion demuestra compatibilidad del cambio de parser, no modernidad criptografica ni aceptacion SUNAT.
+
+
+## Auditoria oficial posterior e implementacion PDF aislada
+
+Los dos intentos iniciales fallidos se conservan. Posteriormente Composer2.9.4 conPHP8.3 ejecuto audit --locked sin plugins:COMPOSER_ALL_AUDIT.json confirma117avisos/23paquetes y15abandonados; sin dependencias de desarrollo:116/22 y12abandonados. No se confunden con aprobacion de seguridad.
+
+Se implemento y ejecuto un renderer aislado en compatibility/pdf-modern, Dompdf3.1.6. Auditoria de ese lock:0avisos; plantilla original de cotizacion ficticia renderizada y verificada enPHP7.4 y8.3; opciones no autorizadas, papel no admitido y entrada excesiva rechazados. Evidencias PDF_ISOLATED_RUNTIME yCOMPOSER_PDF_AUDIT. El renderer productivo ycomposer.lock del monolito permanecen intactos. Esto es una alternativa de compatibilidad demostrada, no modernizacion completa de facturacion ni aceptacion SUNAT.

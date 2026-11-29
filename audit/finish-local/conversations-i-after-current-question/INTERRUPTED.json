@@ -1,0 +1,7 @@
+{
+  "reason": "Source edit encoded UTF-8 as CP1252; detected in diff before publication. Owned evaluator stopped; no native data affected.",
+  "at": "2026-11-29T01:33:27.446228+00:00",
+  "persisted_turns": 47,
+  "not_approved": true,
+  "next": "New complete attempt after encoding regression passes"
+}

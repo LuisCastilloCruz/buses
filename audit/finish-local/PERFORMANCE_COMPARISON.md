@@ -17,3 +17,8 @@ Resistencia previa:601,66segundos,340requests,0errores,p50=757,81ms,p95=933,05ms
 Se ejecutaran conversaciones completas con1/2/3clientes, un solo consumidor de inferencia y cola persistente. Limites locales propuestos por turno, incluidos espera y carga del modelo: p95<=20s/40s/60s respectivamente, cero perdidas de resultados persistidos y cero inferencias duplicadas tras recuperar el acuse. Debe informarse tambien exactitud semantica por separado; cumplir latencia no compensa una respuesta incorrecta.
 
 RAMcold>=3,25GiB,warm>=2,3GiB,guarda continua>=2,3GiB paracola; no descargar modelos mayores. Detener por recursos, sin matar procesos ajenos. Streaming esta desactivado: no existe medicion real de tiempo al primer token; no sustituirlo por tiempo total. Cinco clientes no se aprobaran sin ejecutarlos con margen.
+
+
+## Resultado posterior de cola nativa
+
+Se ejecutaron los niveles1/2/3conversaciones con un workerLaravel real yOllama,102turnos durante701,20segundos. p95=11951,32/23287,62/35682,77ms,por debajo de los SLO previos20/40/60s. Memoria minima4515,3MiB en265muestras del intervalo medido;CPUmax40,25%. Se verificaronMySQL youtbox simulada en cada operacion,duplicadosyrestauraciondecontexto. VerNATIVE_QUEUE_RESULTS.md. No es inferenciaGPUparalela ni soakconstante;5clientes noejecutados. La pruebaTCPHTTP yesta cola nativa son alcances distintos.

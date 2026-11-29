@@ -11,6 +11,7 @@ final class DialogueState {
   $state['clarification_fields']=array_values(array_filter(array_unique(array_merge($old['clarification_fields']??[],$clear)),function($field)use($selection){return !isset($selection[$field]);}));
   $changed=false;foreach(['service_id','professional_id','day','start'] as $key)if(($state['selection'][$key]??null)!==($selection[$key]??null))$changed=true;
   if($changed){$state['pending']=null;$state['phase']='collecting';foreach(['service_id','professional_id','day'] as $key)if(($state['selection'][$key]??null)!==($selection[$key]??null)){$state['offered']=[];break;}}
+  $state['knowledge_query']=ReceptionAct::knowledgeQuery($text);
   $state['selection']=$selection;if(preg_match('/^(no|mejor no|ya no)\b/iu',trim($text))){$state['pending']=null;$state['offered']=[];$state['phase']='clarification';}
   $newBooking=ReceptionAct::startsBooking($text);
   if($newBooking){$state['intent']='book';$state['booking_id']=null;$state['pending']=null;$state['offered']=[];$state['phase']='collecting';}
@@ -28,6 +29,7 @@ final class DialogueState {
   return $state;
  }
  public static function permitted(array $state,string $tool,array $args):bool {
+  if($tool==='knowledge_search')return isset($state['knowledge_query'])&&strlen($state['knowledge_query'])>=2&&($args['query']??null)===$state['knowledge_query'];
   if(in_array($tool,['availability','prepare_booking'],true)){
    foreach(['service_id','professional_id','day'] as $key)if(!isset($state['selection'][$key])||($args[$key]??null)!==$state['selection'][$key])return false;
    if($tool==='prepare_booking')return isset($state['selection']['start'])&&($args['start']??null)===$state['selection']['start']&&in_array($args['start'],$state['offered']??[],true);

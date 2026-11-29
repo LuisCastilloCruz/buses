@@ -10,12 +10,14 @@ No se atribuyen a esta rama pruebas de versiones anteriores sin repetirlas. Esta
 | Independiente D|500 turnos reales|475/500; minimo94% por giro|
 | D como regresion|Mismos casos tras correccion|500/500; no independiente|
 | Independiente E|510 turnos reales|505/510; minimo98,039%; cinco fallos de resumen conservados|
-| Independiente F|137 turnos del reintento conservados|127/137; interrumpido al reproducir un defecto de memoria. Regresion completa en curso, no independiente|
-| Independiente G|500 turnos congelados|No ejecutado aun|
+| Independiente F|137 turnos del reintento conservados|127/137; interrumpido al reproducir un defecto de memoria. Regresion completa posterior495/500; no independiente|
+| Independiente G|500 turnos congelados|413/500; no aprobado. Regresion posterior500/500|
+| Independiente H|500 turnos nuevos, codigo098e46ff sellado|496/500(99,2%), minimo98% por giro. Regresion posterior500/500|
+| Independiente I|500 turnos nuevos, codigo ba2900ab sellado|En ejecucion; no aprobado todavia|
 | E2E nativo ampliado|Ollama real, gateway, BookingService, MySQL y outbox simulada|39/39 Dental,39/39 Tattoo,39/39 generico; Dental repetido tras activar guarda real de recursos|
 | Confirmacion obsoleta|3unidad+4MySQL; cambio de operacion invalida token|Aprobado; cero citas durante rechazo|
 | Estado y topicos|15estado,54semantica,7preguntas de memoria|Aprobado|
-| Smoke maestro|11etapas, incluidos preflight, contratosTLS y fixtures, PHP y gateway|11aprobadas en finish-validation-20261128-164624|
+| Smoke maestro actual|17etapas, preflight, contratosTLS y fixtures, PHP y gateway|17aprobadas en finish-validation-20261128-200455|
 | Chrome conversacion nativa|Login original, formulario completo, propuesta, confirmacion y calendario|7aprobadas; persistencia MySQL adicional verificada|
 | MySQL concurrencia|7escenarios; generico2/5/10competidores|Una cita fisica por horario; conflictos controlados|
 | Laravel/persistencia|13controles nativos,20persistencia;12suites profundas|Exit0; alcance detallado en logs privados|
@@ -37,3 +39,6 @@ Carga HTTP adicional:4workers CGI,1/5/10lectores: p95=799,67/1081,38/2921,86ms. 
 PDFaislado: cotizacion original ficticia,PHP7.4/8.3,6controles de runtime/contrato; auditoria aislada sinavisos. El monolito conserva117avisos/23paquetes/15abandonados en auditoria completa oficial. No se sustituyo su renderer.
 
 Actualizacion posterior: F completo como regresion495/500 (99%,minimo98%); cinco fallos de consulta abierta. Corregidos y repetidos exactamente dentro de20aperturas de los diez negocios:20/20. RAG8/8, persistencia20/20, nativo13/13, smoke12etapas. Reanudacion real25/25 en dos procesos sin repetir los3primeros turnos. G500 permanece sin ejecutar al congelar este cambio.
+
+
+Actualizacion posterior a H:regresion temporal27/27, invalidacion de fecha y token obsoleto MySQL7/7, programa administrativo18/18, configuracion privada6/6 ygateway14/14. CI de ba2900ab:46209642646 success. Cola nativa real1/2/3clientes:102turnos,6conversaciones,701,20segundos totales; p95=11951/23288/35683ms, SLO20/40/60s aprobados. No es un soak a carga constante ni una medida de capacidad productiva. Ver NATIVE_QUEUE_RESULTS.md.

@@ -1,0 +1,520 @@
+{
+  "turns": 500,
+  "passed": 466,
+  "percentage": 93.2,
+  "businesses": {
+    "barberia": {
+      "passed": 48,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 96.0
+    },
+    "comercio": {
+      "passed": 46,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 92.0
+    },
+    "dental": {
+      "passed": 47,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 94.0
+    },
+    "estetica": {
+      "passed": 47,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 94.0
+    },
+    "hotel": {
+      "passed": 46,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 92.0
+    },
+    "peluqueria": {
+      "passed": 47,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 94.0
+    },
+    "restaurante": {
+      "passed": 46,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 92.0
+    },
+    "taller": {
+      "passed": 46,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 92.0
+    },
+    "tattoo": {
+      "passed": 47,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 94.0
+    },
+    "veterinaria": {
+      "passed": 46,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 92.0
+    }
+  },
+  "complete_sample": true,
+  "threshold_passed": false,
+  "p50_ms": 1366.01,
+  "p95_ms": 2973.69,
+  "p99_ms": 7046.16,
+  "failures": [
+    {
+      "conversation": "barberia-heldout-i-1",
+      "turn": 16,
+      "input": "Existe garantia sobre lo que contrate",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "barberia-heldout-i-2",
+      "turn": 5,
+      "input": "Que horarios disponibles tienes para esa seleccion",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "comercio-heldout-i-1",
+      "turn": 15,
+      "input": "Que beneficios ofrece su club de fidelidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "comercio-heldout-i-1",
+      "turn": 16,
+      "input": "Existe garantia sobre lo que contrate",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "comercio-heldout-i-2",
+      "turn": 9,
+      "input": "Que facilidades hay para personas con movilidad reducida",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "comercio-heldout-i-2",
+      "turn": 17,
+      "input": "Existe cobertura de garantia para el servicio",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-i-1",
+      "turn": 15,
+      "input": "Que beneficios ofrece su club de fidelidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-i-2",
+      "turn": 5,
+      "input": "Que horarios disponibles tienes para esa seleccion",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-i-2",
+      "turn": 21,
+      "input": "Puedo asistir con alguien de mi familia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Canjeo de puntos acumulados"
+        }
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-i-1",
+      "turn": 15,
+      "input": "Que beneficios ofrece su club de fidelidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-i-1",
+      "turn": 16,
+      "input": "Existe garantia sobre lo que contrate",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "estetica-heldout-i-2",
+      "turn": 5,
+      "input": "Que horarios disponibles tienes para esa seleccion",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-i-1",
+      "turn": 15,
+      "input": "Que beneficios ofrece su club de fidelidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-i-1",
+      "turn": 16,
+      "input": "Existe garantia sobre lo que contrate",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-i-2",
+      "turn": 9,
+      "input": "Que facilidades hay para personas con movilidad reducida",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-i-2",
+      "turn": 17,
+      "input": "Existe cobertura de garantia para el servicio",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-i-1",
+      "turn": 15,
+      "input": "Que beneficios ofrece su club de fidelidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-i-1",
+      "turn": 16,
+      "input": "Existe garantia sobre lo que contrate",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "peluqueria-heldout-i-2",
+      "turn": 5,
+      "input": "Que horarios disponibles tienes para esa seleccion",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "restaurante-heldout-i-1",
+      "turn": 15,
+      "input": "Que beneficios ofrece su club de fidelidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "restaurante-heldout-i-1",
+      "turn": 16,
+      "input": "Existe garantia sobre lo que contrate",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "restaurante-heldout-i-2",
+      "turn": 9,
+      "input": "Que facilidades hay para personas con movilidad reducida",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "restaurante-heldout-i-2",
+      "turn": 17,
+      "input": "Existe cobertura de garantia para el servicio",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-i-1",
+      "turn": 15,
+      "input": "Que beneficios ofrece su club de fidelidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-i-1",
+      "turn": 16,
+      "input": "Existe garantia sobre lo que contrate",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-i-2",
+      "turn": 9,
+      "input": "Que facilidades hay para personas con movilidad reducida",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-i-2",
+      "turn": 17,
+      "input": "Existe cobertura de garantia para el servicio",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-i-1",
+      "turn": 15,
+      "input": "Que beneficios ofrece su club de fidelidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-i-1",
+      "turn": 16,
+      "input": "Existe garantia sobre lo que contrate",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "tattoo-heldout-i-2",
+      "turn": 5,
+      "input": "Que horarios disponibles tienes para esa seleccion",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "veterinaria-heldout-i-1",
+      "turn": 15,
+      "input": "Que beneficios ofrece su club de fidelidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "veterinaria-heldout-i-1",
+      "turn": 16,
+      "input": "Existe garantia sobre lo que contrate",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "veterinaria-heldout-i-2",
+      "turn": 9,
+      "input": "Que facilidades hay para personas con movilidad reducida",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "veterinaria-heldout-i-2",
+      "turn": 17,
+      "input": "Existe cobertura de garantia para el servicio",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "error": null
+    }
+  ],
+  "linguistic_review": "PENDING_HUMAN_REVIEW",
+  "scope": "Real Ollama tool selection with production PHP state/policy and synthetic fact backend. Native database E2E is a separate suite. Templated turns are correlated; rates are not population guarantees."
+}

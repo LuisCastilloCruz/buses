@@ -1,0 +1,26 @@
+{
+    "checks": 5,
+    "failed": 4,
+    "failures": [
+        {
+            "field": "service",
+            "expected": "¿Qué servicio necesitas?",
+            "actual": "Â¿QuÃ© servicio necesitas?"
+        },
+        {
+            "field": "professional",
+            "expected": "¿Con qué profesional prefieres atenderte?",
+            "actual": "Â¿Con quÃ© profesional prefieres atenderte?"
+        },
+        {
+            "field": "day",
+            "expected": "¿Qué fecha prefieres?",
+            "actual": "Â¿QuÃ© fecha prefieres?"
+        },
+        {
+            "field": "time",
+            "expected": "¿Qué horario de los disponibles prefieres?",
+            "actual": "Â¿QuÃ© horario de los disponibles prefieres?"
+        }
+    ]
+}

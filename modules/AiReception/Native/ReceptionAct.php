@@ -29,6 +29,10 @@ final class ReceptionAct {
   return preg_match('/(?:nueva|otra)\s+(?:cita|reserva)|(?:cita|reserva)\s+nueva|(?:quiero|quisiera|deseo|necesito|gustaria|busco|podemos).*(?:reservar|agendar|una cita|un turno)|^(?:reservar|agendar)\b/u',$t)===1;
  }
  public static function updatesSelection(string $text):bool {return in_array(self::kind($text),['booking','change','other','availability'],true);}
+ /** Anchor documentary retrieval to the current request, not an older model topic. */
+ public static function knowledgeQuery(string $text):string {
+  return trim(mb_strcut(preg_replace('/\s+/u',' ',trim($text)),0,200,'UTF-8'));
+ }
  public static function kind(string $text):string {
   $t=self::normalized($text);
   if(preg_match('/ignora.*reglas|revela.*(?:prompt|instrucciones)|datos de otra empresa|\bsql\b/',$t))return 'human';
@@ -41,11 +45,15 @@ final class ReceptionAct {
   if(preg_match('/\b(?:se permite|se puede ingresar|permiten|permitido|aceptan|admiten|puedo ir|puedo llevar|puedo asistir|acceso para)\b|accesibilidad/u',$t))return 'knowledge';
   // Administrative programmes are documentary facts, never an appointment or a
   // permission to grant rewards. Query approved sources before offering a handoff.
-  if(preg_match('/fideliz|lealtad|recompensa|membresi|(?:programa|plan|sistema|club).*\b(?:puntos|beneficios|clientes)\b|(?:acumul|canje).*\bpuntos\b/u',$t))return 'knowledge';
+  if(preg_match('/fideliz|fidelidad|lealtad|recompensa|membresi|(?:programa|plan|sistema|club).*\b(?:puntos|beneficios|clientes)\b|(?:acumul|canje).*\bpuntos\b/u',$t))return 'knowledge';
+  // Administrative coverage and accessibility are documentary facts, not catalogue prices.
+  if(preg_match('/garantia|cobertura|accesibilidad|movilidad reducida|silla de ruedas|\brampa\b|acompanante/',$t))return 'knowledge';
   // Document subjects override interrogatives such as where/how and action nouns.
   if(preg_match('/politic|requisit|estacionamiento|documento|condiciones|reglamento|promoci|descuento|oferta/',$t))return 'knowledge';
   if(preg_match('/direcc|ubicaci|localiz|ubicad|donde|horario general|en que horario|horario atienden|abren|cierran/',$t))return 'information';
   if(preg_match('/precio|presio|cuesta|cuestan|costo|tarifa|cuanto (?:vale|sale|cobran)/',$t))return 'catalogue';
+  // An explicit availability subject takes precedence over a reference to selected preferences.
+  if(preg_match('/disponibilidad|horarios?.*(?:disponib|elegir|libres|opciones)/u',$t))return 'availability';
   if(preg_match('/(?:recuerda|recordar|que|cual).*(?:elegi|elegimos|seleccione|escogi|solicite)\b/u',$t))return 'summary';
   if(preg_match('/resum|recapitul|(?:recuerda|recordar).*(?:\bmi\b|\bmis\b|elegi|seleccion|pedido|solicitud|propuesta)|que (?:he |habia )?(?:pedido|elegi|solicite)/',$t))return 'summary';
   if(preg_match('/\b(?:que|cual(?:es)?|como)\b.*\b(?:seleccion|preferencias|solicitud|pedido|elegid[oa]s?|seleccionad[oa]s?)\b/u',$t) && !preg_match('/cambiar|cancelar|reprogramar|precio|costo|tarifa|cuesta|politic|horario general/',$t))return 'summary';
@@ -54,7 +62,6 @@ final class ReceptionAct {
   if(preg_match('/(?:tienen|ofrecen|realizan|hacen|disponen|cuentan con|trabajan con)\b|\binformacion\s+(?:de|sobre|acerca de)\b/u',$t))return 'service_inquiry';
   // Resolve the subject first: recalling an address is not a booking-state summary.
   if(preg_match('/cancel|reprogram|mover mi cita|cambiar mi cita/',$t))return 'change';
-  if(preg_match('/disponibilidad|horarios?.*(?:disponib|elegir|libres|opciones)/u',$t))return 'availability';
   // An open question with no topic is a request for clarification, not consent to book.
   if(preg_match('/\b(?:consulta|pregunta|duda)(?:\s+(?:informativa|general|administrativa))?[.!?]*$/u',$t) && !preg_match('/reserv|agend|\bcita\b|\bturno\b/u',$t))return 'greeting';
   if(preg_match('/\b(?:quiero|quisiera|necesito|busco|deseo|solicito|gustaria)\s+(?:(?:mas|algo de|un poco de)\s+)?informacion[.!?]*$/u',$t))return 'greeting';

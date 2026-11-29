@@ -1,0 +1,1320 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "dental",
+    "Dental Brisa de Prueba",
+    "consulta preventiva dental",
+    149,
+    "profesional"
+  ],
+  "id": "dental-heldout-i-2",
+  "complete": false,
+  "rows": [
+    {
+      "user": "Buenas tardes al equipo de Dental Brisa de Prueba",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Dental Brisa de Prueba. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Buenas tardes al equipo de Dental Brisa de Prueba",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 5443.825699999994,
+        "load_ms": 4078.7669,
+        "generation_ms": 141.422,
+        "tokens_per_second": 77.78139186265221
+      },
+      "timing": {
+        "total_ms": 5443.853499999997
+      }
+    },
+    {
+      "user": "Quiero reservar consulta preventiva dental con Nora Vega el jueves por la mañana",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2026-12-03"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2026-12-03"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2026-12-03 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2026-12-03"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quiero reservar consulta preventiva dental con Nora Vega el jueves por la mañana",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id",
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1934.6572000000015,
+        "load_ms": 6.8351,
+        "generation_ms": 717.079,
+        "tokens_per_second": 68.33277783898288
+      },
+      "timing": {
+        "total_ms": 1934.6935000000012
+      }
+    },
+    {
+      "user": "Antes de elegir hora dime cuanto cuesta consulta preventiva dental",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 1,
+          "day": "2026-12-03"
+        }
+      },
+      "passed": true,
+      "reply": "consulta preventiva dental: S/ 149. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2026-12-03"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Antes de elegir hora dime cuanto cuesta consulta preventiva dental",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1422.519100000005,
+        "load_ms": 6.9214,
+        "generation_ms": 164.624,
+        "tokens_per_second": 66.81893284089804
+      },
+      "timing": {
+        "total_ms": 1422.5518999999986
+      }
+    },
+    {
+      "user": "Prefiero con Raul Pinto, sin cambiar el servicio ni la fecha",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2026-12-03"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2026-12-03"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2026-12-03 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2026-12-03"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Prefiero con Raul Pinto, sin cambiar el servicio ni la fecha",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2073.562699999995,
+        "load_ms": 6.7093,
+        "generation_ms": 732.81,
+        "tokens_per_second": 66.86589975573477
+      },
+      "timing": {
+        "total_ms": 2073.610800000002
+      }
+    },
+    {
+      "user": "Cambio de fecha: pasado mañana",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2026-11-30"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2026-11-30"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2026-11-30 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2026-11-30"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Cambio de fecha: pasado mañana",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2106.510699999999,
+        "load_ms": 11.389,
+        "generation_ms": 737.532,
+        "tokens_per_second": 66.43779524142681
+      },
+      "timing": {
+        "total_ms": 2106.556900000003
+      }
+    },
+    {
+      "user": "Que horarios disponibles tienes para esa seleccion",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2026-11-30"
+        }
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Para 2026-11-30 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2026-11-30"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que horarios disponibles tienes para esa seleccion",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1406.549500000001,
+        "load_ms": 4.2823,
+        "generation_ms": 442.21,
+        "tokens_per_second": 70.10244001718641
+      },
+      "timing": {
+        "total_ms": 1406.580999999991
+      }
+    },
+    {
+      "user": "Elijo las 9 a.m. de las opciones",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2026-11-30",
+          "start": "09:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "09:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2026-11-30 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2026-11-30",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Elijo las 9 a.m. de las opciones",
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2965.6101999999955,
+        "load_ms": 7.7762,
+        "generation_ms": 897.78,
+        "tokens_per_second": 67.94537637283076
+      },
+      "timing": {
+        "total_ms": 2965.655099999989
+      }
+    },
+    {
+      "user": "La fecha ahora sera el 2026-12-10",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2026-12-10"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2026-12-10"
+        },
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Para 2026-12-10 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2026-12-10"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "La fecha ahora sera el 2026-12-10",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2240.8996000000043,
+        "load_ms": 6.7993,
+        "generation_ms": 442.336,
+        "tokens_per_second": 70.08247124357953
+      },
+      "timing": {
+        "total_ms": 2240.9407999999967
+      }
+    },
+    {
+      "user": "Mejor otro profesional; aun no se cual",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "field": "professional",
+        "absent": [
+          "professional_id",
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-10"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "professional_id"
+        ],
+        "knowledge_query": "Mejor otro profesional; aun no se cual",
+        "missing": [
+          "professional_id",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1976.0367000000115,
+        "load_ms": 7.9609,
+        "generation_ms": 216.425,
+        "tokens_per_second": 64.68753609795542
+      },
+      "timing": {
+        "total_ms": 1976.0892000000022
+      }
+    },
+    {
+      "user": "Me quedo con Nora Vega",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2026-12-10"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 1,
+          "day": "2026-12-10"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2026-12-10 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-10",
+          "professional_id": 1
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me quedo con Nora Vega",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2195.9130999999907,
+        "load_ms": 4.7502,
+        "generation_ms": 443.203,
+        "tokens_per_second": 69.94537491849107
+      },
+      "timing": {
+        "total_ms": 2195.946299999996
+      }
+    },
+    {
+      "user": "Tomo las 10:00 a.m. de las opciones",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2026-12-10",
+          "start": "10:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "10:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2026-12-10 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-10",
+          "professional_id": 1,
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Tomo las 10:00 a.m. de las opciones",
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2559.7634000000107,
+        "load_ms": 5.7481,
+        "generation_ms": 586.33,
+        "tokens_per_second": 68.22096771442703
+      },
+      "timing": {
+        "total_ms": 2559.794700000013
+      }
+    },
+    {
+      "user": "Resumeme las preferencias que tenemos ahora",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es consulta preventiva dental con Nora Vega para 2026-12-10 a las 10:00. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-10",
+          "professional_id": 1,
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Resumeme las preferencias que tenemos ahora",
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1954.6201,
+        "load_ms": 6.4684,
+        "generation_ms": 183.382,
+        "tokens_per_second": 59.98407695411764
+      },
+      "timing": {
+        "total_ms": 1954.661500000002
+      }
+    },
+    {
+      "user": "Que condiciones aplican para cancelar sin penalidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que condiciones aplican para cancelar sin penalidad"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "cancel",
+          "penalidad",
+          "condicion"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Dental Brisa de Prueba: las cancelaciones y cambios se solicitan con 12 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-dental v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-10",
+          "professional_id": 1,
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que condiciones aplican para cancelar sin penalidad",
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2148.7065000000002,
+        "load_ms": 4.7384,
+        "generation_ms": 314.596,
+        "tokens_per_second": 69.93095907131686
+      },
+      "timing": {
+        "total_ms": 2148.74010000001
+      }
+    },
+    {
+      "user": "Necesito cancelar la cita que tenia registrada",
+      "expected": [
+        "own_bookings"
+      ],
+      "proposal": {
+        "name": "own_bookings",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "No hay citas para el cliente ficticio seleccionado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "cancel",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-10",
+          "professional_id": 1,
+          "start": "10:00"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Necesito cancelar la cita que tenia registrada",
+        "missing": [
+          "booking_id"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1988.708099999989,
+        "load_ms": 10.868,
+        "generation_ms": 229.066,
+        "tokens_per_second": 52.38664838954712
+      },
+      "timing": {
+        "total_ms": 1988.7607000000135
+      }
+    },
+    {
+      "user": "Quisiera otra cita de consulta preventiva dental para el 2026-12-14 con Nora Vega",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2026-12-14"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2026-12-14"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2026-12-14 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-14",
+          "professional_id": 1
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quisiera otra cita de consulta preventiva dental para el 2026-12-14 con Nora Vega",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id",
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2199.822199999995,
+        "load_ms": 6.1619,
+        "generation_ms": 446.193,
+        "tokens_per_second": 69.47666144471114
+      },
+      "timing": {
+        "total_ms": 2199.8632999999973
+      }
+    },
+    {
+      "user": "No con Nora Vega, ahora prefiero con Raul Pinto",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2026-12-14"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2026-12-14"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2026-12-14 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "clarification",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-14",
+          "professional_id": 2
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "No con Nora Vega, ahora prefiero con Raul Pinto",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2274.238400000002,
+        "load_ms": 7.3999,
+        "generation_ms": 447.225,
+        "tokens_per_second": 69.3163396500643
+      },
+      "timing": {
+        "total_ms": 2274.2813999999926
+      }
+    },
+    {
+      "user": "Prefiero otro horario, aun no decido cual",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "time"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "field": "time",
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Que horario de los ofrecidos prefieres?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "clarification",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-14",
+          "professional_id": 2
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "start"
+        ],
+        "knowledge_query": "Prefiero otro horario, aun no decido cual",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2076.1680999999953,
+        "load_ms": 7.4199,
+        "generation_ms": 218.743,
+        "tokens_per_second": 64.0020480655381
+      },
+      "timing": {
+        "total_ms": 2076.211899999995
+      }
+    },
+    {
+      "user": "Me decido por las 10 a.m.",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2026-12-14",
+          "start": "10:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "10:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2026-12-14 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-14",
+          "professional_id": 2,
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me decido por las 10 a.m.",
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2388.1108000000095,
+        "load_ms": 6.7567,
+        "generation_ms": 579.11,
+        "tokens_per_second": 69.07150627687314
+      },
+      "timing": {
+        "total_ms": 2388.183699999994
+      }
+    },
+    {
+      "user": "Puedes recapitular mis preferencias antes de continuar",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es consulta preventiva dental con Raul Pinto para 2026-12-14 a las 10:00. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-14",
+          "professional_id": 2,
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedes recapitular mis preferencias antes de continuar",
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1421.4248999999982,
+        "load_ms": 4.8275,
+        "generation_ms": 186.145,
+        "tokens_per_second": 59.09371726342367
+      },
+      "timing": {
+        "total_ms": 1421.459799999997
+      }
+    },
+    {
+      "user": "Trabajan con reparacion de sondas espaciales",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Trabajan con reparacion de sondas espaciales"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "sonda",
+          "espacial"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-14",
+          "professional_id": 2,
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Trabajan con reparacion de sondas espaciales",
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2041.127800000002,
+        "load_ms": 7.9116,
+        "generation_ms": 343.946,
+        "tokens_per_second": 69.77839544579673
+      },
+      "timing": {
+        "total_ms": 2041.1736999999994
+      }
+    },
+    {
+      "user": "Como canjeo los puntos acumulados",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Como canjeo los puntos acumulados"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "canje",
+          "puntos"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-14",
+          "professional_id": 2,
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Como canjeo los puntos acumulados",
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1998.286500000002,
+        "load_ms": 4.7453,
+        "generation_ms": 304.605,
+        "tokens_per_second": 68.94174422612892
+      },
+      "timing": {
+        "total_ms": 1998.321100000001
+      }
+    },
+    {
+      "user": "Puedo asistir con alguien de mi familia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo asistir con alguien de mi familia"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "familia",
+          "acompan"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "day": "2026-12-14",
+          "professional_id": 2,
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo asistir con alguien de mi familia",
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1938.1366999999882,
+        "load_ms": 6.3359,
+        "generation_ms": 330.843,
+        "tokens_per_second": 69.51937928262046
+      },
+      "timing": {
+        "total_ms": 1938.2039000000077
+      }
+    }
+  ]
+}

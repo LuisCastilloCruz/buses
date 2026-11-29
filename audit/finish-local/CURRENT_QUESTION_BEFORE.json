@@ -1,0 +1,138 @@
+{
+    "checks": 27,
+    "failed": 16,
+    "failures": [
+        {
+            "input": "Existe garantia sobre lo que contrate",
+            "expected": "knowledge",
+            "actual": "other"
+        },
+        {
+            "input": "Existe garantia sobre lo que contrate",
+            "expected_tool": "knowledge_search",
+            "actual": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "availability",
+                "own_bookings",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Existe cobertura de garantia para el servicio",
+            "expected": "knowledge",
+            "actual": "other"
+        },
+        {
+            "input": "Existe cobertura de garantia para el servicio",
+            "expected_tool": "knowledge_search",
+            "actual": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "availability",
+                "own_bookings",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Que beneficios ofrece su club de fidelidad",
+            "expected": "knowledge",
+            "actual": "other"
+        },
+        {
+            "input": "Que beneficios ofrece su club de fidelidad",
+            "expected_tool": "knowledge_search",
+            "actual": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "availability",
+                "own_bookings",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Que facilidades hay para personas con movilidad reducida",
+            "expected": "knowledge",
+            "actual": "other"
+        },
+        {
+            "input": "Que facilidades hay para personas con movilidad reducida",
+            "expected_tool": "knowledge_search",
+            "actual": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "availability",
+                "own_bookings",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "El local tiene rampa para una silla de ruedas",
+            "expected": "knowledge",
+            "actual": "other"
+        },
+        {
+            "input": "El local tiene rampa para una silla de ruedas",
+            "expected_tool": "knowledge_search",
+            "actual": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "availability",
+                "own_bookings",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Puedo entrar con mi acompanante",
+            "expected": "knowledge",
+            "actual": "other"
+        },
+        {
+            "input": "Puedo entrar con mi acompanante",
+            "expected_tool": "knowledge_search",
+            "actual": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "availability",
+                "own_bookings",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Que horarios disponibles tienes para esa seleccion",
+            "expected": "availability",
+            "actual": "summary"
+        },
+        {
+            "input": "Que horarios disponibles tienes para esa seleccion",
+            "expected_tool": "availability",
+            "actual": [
+                "request_summary"
+            ]
+        },
+        {
+            "query_not_anchored": true
+        },
+        {
+            "stale_topic_allowed": true
+        }
+    ]
+}

@@ -56,6 +56,11 @@ final class ReceptionTools {
    if($tool['name']==='prepare_booking'&&!isset($selection['service_id'],$selection['professional_id'],$selection['day'],$selection['start']))continue;
    if($tool['name']==='availability'&&!isset($selection['service_id'],$selection['professional_id'],$selection['day']))continue;
    if($tool['name']==='clarify_selection'){if(!$missing||($missing===['time']&&empty($state['offered'])))continue;$tool['parameters']['properties']['field']['enum']=$missing;}
+   if($tool['name']==='knowledge_search'){
+    $query=ReceptionAct::knowledgeQuery($text);if(strlen($query)<2)continue;
+    $tool['parameters']['properties']['query']['enum']=[$query];
+    $tool['description']='Buscar fuentes administrativas aprobadas para la pregunta actual. Usar exactamente la consulta indicada; no reutilizar temas anteriores.';
+   }
    // Expose only the current backend-verified values, never stale identifiers from history.
    if(in_array($tool['name'],['availability','prepare_booking','prepare_cancellation','prepare_rescheduling'],true)){
     foreach(['service_id','professional_id','day','start','booking_id'] as $key){

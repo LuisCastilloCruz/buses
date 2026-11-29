@@ -79,3 +79,10 @@ TemporalSelection separa periodo del dia de fecha relativa y convierte AM/PM. An
 
 ## Politica privada de retencion entre arranques y canales
 El sincronizador del cuarto tenant reemplazaba la politica configurada y el gateway reutilizaba proveedor solo por nombre del modelo. Reproduccion gateway6/7: canal keepAlive2m heredaba0 de otro. Ahora la clave incluye modelo/retencion y la configuracion se fusiona conservando limites, desactivacion y opciones verificadas. Seis controles de configuracion y ocho gateway/concurrencia pasaron. No se modificaron configuraciones globales de Ollama ni guardas de RAM.
+
+
+## I independiente:466/500, umbral no aprobado
+
+Los181archivos sellados se mantuvieron intactos hasta completar la muestra.34desvios:garantias/accesibilidad/fidelidad sin clasificacion administrativa suficiente;consulta de disponibilidad confundida con resumen por la palabra seleccion;una busqueda copio el tema documental anterior. Reproduccion27controles,16fallos. La prioridad del sujeto disponibilidad precede al resumen; las categorias administrativas consultan fuentes; el esquema yDialogueState vinculan knowledge_search a la pregunta vigente, normalizada ylimitada200bytesUTF8. El backend rechaza argumentos con otro tema.31controles pasan y7MySQL comprueban estado cifrado,fuente correcta yconservacion de preferencias.
+
+Durante la edicion se introdujo una conversion CP1252 indebida en dos archivos. Se detecto en eldiff antes depublicar. Se detuvo solo el evaluador propio:47turnos parciales conservados, no aprobados. Una regresion nueva reprodujo5mensajes con tildes alterados. Se corrigio la lectura/escrituraUTF8 y5/5pasaron;las diferencias finales solo contienen el cambio funcional previsto. No se modificaron otras aplicaciones ni datos nativos. Repeticion completa I en curso, intento i-after-current-question-utf8.
