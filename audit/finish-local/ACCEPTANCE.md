@@ -1,6 +1,6 @@
 # Panel de aceptacion en ejecucion
 
-No constituye aprobacion final ni productiva. Cada suite acredita solo su alcance. Ultimo hito funcional publicado: `098e46ffe4386473a9c44e4e19f0561f9b32866d`; CI46204132748 aprobada. H500 se sello antes de inferencia en `FROZEN_500_H_FINAL.json`. No hay aprobacion de H todavia.
+No constituye aprobacion final ni productiva. Cada suite acredita solo su alcance. Ultimo hito funcional publicado: `098e46ffe4386473a9c44e4e19f0561f9b32866d`; CI46204132748 aprobada. H500 se sello antes de inferencia en `FROZEN_500_H_FINAL.json`. H independiente terminado:496/500(99,2%), minimo98% por giro; umbral objetivo aprobado, revision humana pendiente. Cambios posteriores requieren nueva muestra I, aun no ejecutada.
 
 | Funcionalidad | Estado | Criterio y evidencia ejecutada | Pendiente |
 |---|---|---|---|
@@ -8,10 +8,10 @@ No constituye aprobacion final ni productiva. Cada suite acredita solo su alcanc
 | Alta de cuarta empresa | IMPLEMENTADO Y PROBADO | Alta por Superadministrador original, tenant y base independientes, acceso nativo | Ningun despliegue externo |
 | Perfil universal y agenda generica | IMPLEMENTADO Y PROBADO | Configuracion nativa, 13 controles MySQL y Chrome; sin instalar Odontologia para la cuarta empresa | Mantener opt-in por negocio |
 | Memoria y propuestas | IMPLEMENTADO Y PROBADO | 7 controles MySQL de cambios ambiguos; revocacion de token viejo y conservacion de dimensiones validas | Regresion final de coherencia independiente |
-| Reservas con Ollama | IMPLEMENTADO Y PROBADO | 42 comprobaciones por Tattoo, Dental y generico en e5; repeticion posterior detenida por RAM en Tattoo, sin citas falsas | Repeticion actual con keep_alive=0 y guardas intactas. Chrome real anterior:7 comprobaciones, capturas51/52 |
+| Reservas con Ollama | IMPLEMENTADO Y PROBADO | 42 comprobaciones por Tattoo, Dental y generico en e5; dos repeticiones intermedias detenidas por RAM en Tattoo, sin citas falsas; repeticion185554 final42/42 en los tres negocios | Repeticion final con keep_alive=0 aprobada y guardas intactas. Chrome real anterior:7 comprobaciones, capturas51/52 |
 | Concurrencia | IMPLEMENTADO Y PROBADO | Matriz MySQL de 7 escenarios; generico 2,5,10 y matriz reciente hasta25 competidores con una sola reserva fisica | No inferir capacidad productiva |
 | Conocimiento y catalogos | IMPLEMENTADO Y PROBADO | Fuentes aprobadas, versiones, caducidad, eliminacion y aislamiento; productos publicos opt-in | Revision humana de contenido comercial |
-| Intencion y continuidad independientes | FALLO REPRODUCIBLE EN CORRECCION | Ultima independiente G413/500 (82,6%), conservada. Tras correcciones G conocido500/500,50/50 por giro | H500 nuevo sellado, sin ejecutar; G conocido no acredita generalizacion. Revision linguistica humana pendiente |
+| Intencion y continuidad independientes | FALLO REPRODUCIBLE EN CORRECCION | G independiente413/500 conservada; H independiente496/500(99,2%), minimo98% por giro. H conocido posterior500/500 | I500 nuevo preparado, pendiente tras cambios temporales. Regresiones conocidas no acreditan generalizacion. Revision linguistica humana pendiente |
 | Naturalidad del espanol | REQUIERE VALIDACION HUMANA/LEGAL | Rubrica y 58 extractos ficticios con casillas vacias | Revision independiente, no existe puntuacion humana |
 | Meta y OpenAI | IMPLEMENTADO, FALTA VALIDACION EXTERNA | Webhooks sinteticos firmados, contratos, cuotas, errores y outbox simulada | Credenciales y sandbox autorizados; sin envios reales |
 | Audio | IMPLEMENTADO, FALTA VALIDACION EXTERNA | OGG/Opus decodificado realmente; 5 pruebas, proveedor de transcripcion simulado | Transcripcion externa autorizada |

@@ -19,3 +19,27 @@ Actualizacion posterior:185009 reprodujo Tattoo15/42; diagnostico persistido res
 
 
 E2E185554 final aprobado:42/42 Dental,Tattoo,generico; recuperacion real perdida de acuse y cuota intermensual aprobada, ledger una inferencia. Comienza H500 independiente con codigo098e46ff y sello186archivos sin cambios. No modificar producto/evaluador/expectativas mientras corre. Modo evaluador retiene2m y descarga al completar cada conversacion25turnos; guardasRAM intactas.
+
+
+H independiente terminado496/500(99,2%),minimo98%por giro;186hashes originales verificados sin cambios al terminar. CI fuente098e46ff success; evidencia/sellos publicados1faa2894. Cuatro desvios de fidelizacion reproducidos12/18, corregida categoria administrativa;18/18 y smoke15etapas aprobadas. Sesion82267 repiteH como regresion conocida, ultimo257/257. No modificar producto/evaluador hasta finalizar.
+
+Nuevo fallo temporal reproducido7/14:por la manana no significa manana,3:30pm se interpretaba03:30. Prueba nueva y evidencia NATURAL_TIME_BEFORE.json; producto aun sin modificar para ese defecto. Corregir tras82267, luego regresiones y muestra nueva independienteI500.
+
+Ensayo nativo de cola escrito (qa/performance/native-queue.php y native-conversations.py),solo sintaxis aprobada;NO ejecutado aun. Ejecutarlo1/2/3 tras acabar inferencia actual. Cola exclusiva,trabajadorLaravel real,contexto tenant restaurado,MySQL youtbox simulada;no drenar colas existentes. Falta validar/depurar runner. Recursos guardados;no otras sesiones de inferencia activas.
+
+
+Prueba preliminar de cola SIN inferencia:primer fixture nq-probe-20261128-193801 uso200dias fuera del horizonte90 de SlotPlanner y fue rechazado correctamente. Corregido solo el fixture a49/57/65dias. Segundo nq-probe-20261128-193922 creo y firmo evento573,un job en cola exclusiva del mismo nombre. AUN NO procesado; no ejecutar worker mientras82267 infiere. Configuracion Dental temporal habilitada y original guardada en .native-runtime/nq-probe-20261128-193922/dental.json. Tras82267:ejecutar worker(count1),inspect(message_id del send-result.private.json),restore, antes del benchmark completo. No borrar el evento ni drenar otras colas.
+
+
+H conocido termino500/500,50/50 cada giro. TemporalSelection agregado:20casos de fechas/AMPM y7de invalidacion aprobados;MySQL rechazo token obsoleto7/7. Smoke primero detecto doblecarga de clase;se separo helperTemporalSelection y rerun16etapas paso. Suite17con local-channel-policy pendiente.
+
+Nuevo fallo de configuracion demostrado:finish-sync-local-channel descartaba keepAlive;Gateway cacheaba solo por modelo e ignoraba retencion de otro canal(6/7). Corregido cachekeymodelo+retencion yhelperNativeLocalChannelConfiguration;8/8gateway+concurrencia y6/6politicas preservadas. Gateway propio reiniciado con validacionPID/fecha/loopback/lease. Tres canales privados keepAlive0, no servicios externos.
+
+Probe nq-probe-20261128-193922 procesado por trabajadorLaravel real,contexto restaurado,outbox simulated_sent;settingsDental original restaurado.
+
+Sesion79006:qa/performance/native-conversations.py --clients1,2,3. ReporteNATIVE_QUEUE_20261128-195221.json. Nivel1paso17turnos,p95=11951,32ms<20000; nivel2en curso. No otra inferencia/restauracion/carga paralela. Sampler native-queue-real600s activo. Preservar checkpoints privados yno drenar queueaireception general.
+
+I500 yperfiles nuevos preparados,no ejecutados,no usados paraajustarproducto. Faltasellartrasvalidarcola ycommit,correrI500independiente,recuperacion/HTTP/Chrome pertinentes,respaldofinal5DB+Git,documentacion,publicacionCI. Calidad humana y117avisosheredados pendientes.No terminado.
+
+
+Cola nativa79006 terminada exit0:1/2/3clientes,102turnos,17etapas porcliente; p95=11951/23288/35683ms,SLO20/40/60s aprobados. Settings restaurados. Sampler14777 termino265muestras,min4515MiB,CPU40,25%. No inferencia activa. Smoke28202 en curso; temporalMySQL7/7 ygateway14/14 actuales pasaron. Proximo:commit/escaneo/selloI500,nueva evaluacion independiente; no alterar codigo durante muestra.

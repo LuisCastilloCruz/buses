@@ -1,0 +1,47 @@
+{
+  "identity": {
+    "code": "16fed53241e70f28ca7dd57080e4af0f310bd04ea899a595566e83315e96d9fd",
+    "dataset": "d1ad3e60722596f95f54adcc744e2e4912a4fbdd6b1a176b62c00222aa217bd7",
+    "cases": {
+      "dental-heldout-h-1": 25,
+      "dental-heldout-h-2": 25,
+      "tattoo-heldout-h-1": 25,
+      "tattoo-heldout-h-2": 25,
+      "peluqueria-heldout-h-1": 25,
+      "peluqueria-heldout-h-2": 25,
+      "barberia-heldout-h-1": 25,
+      "barberia-heldout-h-2": 25,
+      "estetica-heldout-h-1": 25,
+      "estetica-heldout-h-2": 25,
+      "taller-heldout-h-1": 25,
+      "taller-heldout-h-2": 25,
+      "restaurante-heldout-h-1": 25,
+      "restaurante-heldout-h-2": 25,
+      "hotel-heldout-h-1": 25,
+      "hotel-heldout-h-2": 25,
+      "comercio-heldout-h-1": 25,
+      "comercio-heldout-h-2": 25,
+      "veterinaria-heldout-h-1": 25,
+      "veterinaria-heldout-h-2": 25
+    },
+    "lowMemory": false,
+    "stress": false
+  },
+  "resumed": false,
+  "retention": "2m",
+  "kind": "real Ollama + actual PHP selection/policy + fictional fact backend",
+  "started": "2026-11-29T00:07:16.976Z",
+  "manifest_sha256": "34675d7804f571259a98ca9eb204fe72f294f704a6da1f86a3529a63b13fcd42",
+  "levels": [
+    {
+      "clients": 1,
+      "conversations": 20,
+      "turns": 500,
+      "elapsed_ms": 976354.2952,
+      "model_calls": 500,
+      "acknowledgements": 0
+    }
+  ],
+  "samples": [],
+  "limits": "No external API. Clinical or financial facts never generated. Human language ratings pending."
+}

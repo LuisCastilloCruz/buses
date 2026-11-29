@@ -1,0 +1,59 @@
+{
+    "checks": 14,
+    "failed": 7,
+    "failures": [
+        {
+            "input": "el viernes por la mañana",
+            "expected": {
+                "day": "2026-12-04"
+            },
+            "actual": {
+                "day": "2026-11-29"
+            }
+        },
+        {
+            "input": "por la mañana",
+            "expected": [],
+            "actual": {
+                "day": "2026-11-29"
+            }
+        },
+        {
+            "input": "a las 9 a.m.",
+            "expected": {
+                "start": "09:00"
+            },
+            "actual": []
+        },
+        {
+            "input": "a las 3 p.m.",
+            "expected": {
+                "start": "15:00"
+            },
+            "actual": []
+        },
+        {
+            "input": "a las 12 am",
+            "expected": {
+                "start": "00:00"
+            },
+            "actual": []
+        },
+        {
+            "input": "a las 12 pm",
+            "expected": {
+                "start": "12:00"
+            },
+            "actual": []
+        },
+        {
+            "input": "a las 3:30 pm",
+            "expected": {
+                "start": "15:30"
+            },
+            "actual": {
+                "start": "03:30"
+            }
+        }
+    ]
+}

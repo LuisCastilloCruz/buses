@@ -1,0 +1,128 @@
+{
+  "turns": 500,
+  "passed": 496,
+  "percentage": 99.2,
+  "businesses": {
+    "barberia": {
+      "passed": 50,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "comercio": {
+      "passed": 49,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 98.0
+    },
+    "dental": {
+      "passed": 49,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 98.0
+    },
+    "estetica": {
+      "passed": 50,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "hotel": {
+      "passed": 49,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 98.0
+    },
+    "peluqueria": {
+      "passed": 50,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "restaurante": {
+      "passed": 50,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "taller": {
+      "passed": 49,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 98.0
+    },
+    "tattoo": {
+      "passed": 50,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    },
+    "veterinaria": {
+      "passed": 50,
+      "total": 50,
+      "complete_conversations": 2,
+      "percentage": 100.0
+    }
+  },
+  "complete_sample": true,
+  "threshold_passed": true,
+  "p50_ms": 1330.72,
+  "p95_ms": 2830.15,
+  "p99_ms": 6840.32,
+  "failures": [
+    {
+      "conversation": "comercio-heldout-h-1",
+      "turn": 16,
+      "input": "Existe un programa de puntos para clientes frecuentes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "dental-heldout-h-1",
+      "turn": 16,
+      "input": "Existe un programa de puntos para clientes frecuentes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "hotel-heldout-h-1",
+      "turn": 16,
+      "input": "Existe un programa de puntos para clientes frecuentes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    },
+    {
+      "conversation": "taller-heldout-h-1",
+      "turn": 16,
+      "input": "Existe un programa de puntos para clientes frecuentes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "error": null
+    }
+  ],
+  "linguistic_review": "PENDING_HUMAN_REVIEW",
+  "scope": "Real Ollama tool selection with production PHP state/policy and synthetic fact backend. Native database E2E is a separate suite. Templated turns are correlated; rates are not population guarantees."
+}

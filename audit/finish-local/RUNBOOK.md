@@ -66,3 +66,12 @@ La configuracion privada local usa `ollamaKeepAlive:0`: descarga el modelo despu
 Tras liberar carga ajena al ensayo, la sonda acotada con historial conocido midio4918,66MiB libres como minimo (4,80GiB), contexto4096 y tres llamadas reales:6339/452/752ms. El perfil quality y el estres conversacional usan retencion2minutos con las mismas guardas; la opcion `--low-memory` del runner conserva descarga por respuesta. La configuracion privada del gateway nativo sigue en0 hasta validar su cambio por separado. No se modifica Ollama global.
 
 El evaluador guarda RUN.json con huellas de producto, datos y opciones. Un intento existente nunca se sobrescribe: usar `--resume` con el mismo intento y datos para continuar desde el ultimo turno guardado. Rechaza cambios de codigo/expectativas. Los fallos de salud/RAM/timeouts de infraestructura detienen el intento y conservan evidencia, sin contarlos como fallos linguisticos del modelo. El estres parcial exige inspeccionar su cola persistida; no se reanuda ciegamente. El runner maestro permite hasta7200s para una evaluacion larga, manteniendo limites acotados.
+
+
+## Cola nativa con conversaciones completas (opt-in)
+
+`python -X utf8 qa/performance/native-conversations.py --clients 1,2,3` utiliza Ollama real, el worker de cola de Laravel, MySQL aislado y outbox simulada. Crea una cola exclusiva por ejecucion; no drena jobs de otras pruebas. Los eventos firmados pasan por el controlador nativo, no son una carga TCP HTTP. Un worker multiplexa hasta tres conversaciones; no hay inferencias GPU paralelas.
+
+Los checkpoints privados conservan eventos, propuestas y estados. Ante interrupcion, inspeccionar `.native-runtime/native-queue-evidence-*` y `nq-*/runner-checkpoint.private.json`; no relanzar ciegamente los eventos ni borrar jobs. El runner restaura solo los settings cuya huella coincide con la configuracion temporal aplicada; conserva cualquier cambio independiente. Las citas y conversaciones ficticias quedan como evidencia.
+
+SLO definidos antes del ensayo:p95<=20/40/60segundos para1/2/3clientes, cero operaciones duplicadas, cero respuestas sin persistencia. Guardas:RAMfria3,25GiB/caliente2,3GiB,disco8GiB,GPU82C,CPU90%cinco muestras. No ejecutar al mismo tiempo otra inferencia, carga o restauracion. No existe medicion de primer token porque las respuestas estructuradas no son streaming.

@@ -29,3 +29,9 @@ test('resource rejection releases quota and identical retry infers exactly once 
   assert.equal(calls(),1);assert.equal(g.db.prepare('SELECT used FROM caps').get().used,1);assert.equal(g.db.prepare('SELECT attempts FROM requests').get().attempts,1);
  }finally{g.close();}
 });
+
+test('each local channel keeps its configured model retention',async()=>{
+ const {g}=setup();const retention=[];g.channels['10'].ollamaKeepAlive=0;g.channels['11']={...g.channels['10'],ollamaKeepAlive:'2m'};
+ g.fetcher=async(u,o)=>{retention.push(JSON.parse(o.body).keep_alive);return new Response(JSON.stringify({done:true,message:{content:'Hola'},prompt_eval_count:10,eval_count:2}));};
+ try{await g.execute({tenants:[1]},request);await g.execute({tenants:[1]},{...request,channel:11});assert.deepEqual(retention,[0,'2m']);}finally{g.close();}
+});

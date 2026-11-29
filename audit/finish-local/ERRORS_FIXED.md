@@ -71,3 +71,11 @@ Dos reproducciones MySQL fallaban:409 ante una respuesta ya persistida por el ga
 
 ## Admisiones rechazadas por memoria (098e46ff)
 Dos E2E se detuvieron en Tattoo tras15comprobaciones. Diagnostico nuevo persistido:resource_guard antes de I/O. La reconstruccion exacta por hash produjo disponibilidad correcta; no se atribuye el fallo al idioma/modelo. La guarda conserva cold3,25GiB y warm2,3GiB. El error tipado anterior a I/O ahora deja local_deferred, libera cuota del gateway y permite misma clave tras recuperarse. Timeouts/respuestas inciertas siguen unknown, sin duplicacion automatica.19pruebas relacionadas aprobadas. Configuracion privada de laboratorio keep_alive=0; repeticion E2E en curso, mayor latencia no ocultada. Ver NATIVE_INFERENCE_TRANSIENT.json.
+
+## Consultas de fidelizacion y fechas explicitas (continuacion posterior a H)
+H independiente, congelado en 098e46ff, obtuvo496/500(99,2%), minimo98% por giro. Los cuatro errores fueron derivaciones ante una consulta de programa de puntos. No hubo aprobacion humana de naturalidad. Una categoria administrativa general (programas, lealtad, recompensas, membresias) dirige a fuentes verificadas; no inventa beneficios. Reproduccion administrativa12fallos/18; regresion18/18 y H conocido500/500. H repetido ya no es independiente.
+
+TemporalSelection separa periodo del dia de fecha relativa y convierte AM/PM. Antes:7/14fallos; ampliacion11/20fallos. Ahora27controles deterministas pasan. Una fecha invalida borra dia/hora, conserva servicio/profesional e invalida confirmacion antigua. Regresion MySQL7/7. La primera suite general detecto doble carga de RequestSelection; se extrajo el helper compartido y se repitio smoke16etapas correctamente. Fallos originales conservados en NATURAL_TIME_BEFORE y NATURAL_TIME_EXTENDED_BEFORE.
+
+## Politica privada de retencion entre arranques y canales
+El sincronizador del cuarto tenant reemplazaba la politica configurada y el gateway reutilizaba proveedor solo por nombre del modelo. Reproduccion gateway6/7: canal keepAlive2m heredaba0 de otro. Ahora la clave incluye modelo/retencion y la configuracion se fusiona conservando limites, desactivacion y opciones verificadas. Seis controles de configuracion y ocho gateway/concurrencia pasaron. No se modificaron configuraciones globales de Ollama ni guardas de RAM.

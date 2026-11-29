@@ -1,6 +1,7 @@
 <?php
 namespace Modules\AiReception\Native;
 require_once __DIR__.'/PreferenceText.php';
+require_once __DIR__.'/TemporalSelection.php';
 /** Topic before desired action: wanting information is not authorization to book. */
 final class ReceptionAct {
  public static function normalized(string $text):string {
@@ -10,8 +11,12 @@ final class ReceptionAct {
  public static function clearedFields(string $text,array $resolved=[]):array {
   if(!in_array(self::kind($text),['booking','other','change','availability'],true))return [];
   $t=PreferenceText::withoutPreservation(self::normalized($text));
-  if(!preg_match('/\b(?:otro|otra|otros|otras|distinto|distinta|diferente|cambiar|cambio|cambie|cambiemos|mejor|prefiero|no quiero)\b/u',$t))return [];
-  $clear=[];
+  $clear=[];$candidate=PreferenceText::affirmative($t);
+  $resolved=array_unique(array_merge($resolved,array_keys(TemporalSelection::extract($candidate,'2000-01-01'))));
+  // Malformed or incomplete temporal input cannot leave an old confirmation valid.
+  if(!in_array('day',$resolved,true)&&preg_match('/\b(?:\d{4}-\d{1,2}-\d{1,2}|\d{1,2}\/\d{1,2}(?:\/\d{4})?)\b/u',$candidate))$clear[]='day';
+  if(!in_array('start',$resolved,true)&&preg_match('/\b\d{1,2}:\d{2}\b|\b\d{1,2}(?::\d{2})?\s*[ap]\.?\s*m\.?/u',$candidate))$clear[]='start';
+  if(!preg_match('/\b(?:otro|otra|otros|otras|distinto|distinta|diferente|cambiar|cambio|cambie|cambiemos|mejor|prefiero|no quiero)\b/u',$t))return $clear;
   foreach(['professional_id'=>'profesional|especialista|artista|odontologo|barbero|peluquero','service_id'=>'servicio|tratamiento','day'=>'fecha|dia','start'=>'hora|horario'] as $field=>$words)
    if(preg_match('/\b(?:otro|otra|distinto|distinta|diferente|cambiar|cambio|cambie|cambiemos|mejor|prefiero|no quiero)\s+(?:(?:de|el|la|ese|esa|otro|otra|un|una)\s+){0,3}(?:'.$words.')s?\b/u',$t))$clear[]=$field;
   if(preg_match('/(?:mejor|prefiero|cambiar|no quiero).*\bcon\b/u',$t))$clear[]='professional_id';
@@ -34,6 +39,9 @@ final class ReceptionAct {
   // Administrative policy questions do not authorize a transaction.
   if(preg_match('/\b(?:pagar|pagos?|tarjeta|transferencia|efectivo|financiacion|reembolso|devolucion|comprobante)\b/u',$t))return 'knowledge';
   if(preg_match('/\b(?:se permite|se puede ingresar|permiten|permitido|aceptan|admiten|puedo ir|puedo llevar|puedo asistir|acceso para)\b|accesibilidad/u',$t))return 'knowledge';
+  // Administrative programmes are documentary facts, never an appointment or a
+  // permission to grant rewards. Query approved sources before offering a handoff.
+  if(preg_match('/fideliz|lealtad|recompensa|membresi|(?:programa|plan|sistema|club).*\b(?:puntos|beneficios|clientes)\b|(?:acumul|canje).*\bpuntos\b/u',$t))return 'knowledge';
   // Document subjects override interrogatives such as where/how and action nouns.
   if(preg_match('/politic|requisit|estacionamiento|documento|condiciones|reglamento|promoci|descuento|oferta/',$t))return 'knowledge';
   if(preg_match('/direcc|ubicaci|localiz|ubicad|donde|horario general|en que horario|horario atienden|abren|cierran/',$t))return 'information';

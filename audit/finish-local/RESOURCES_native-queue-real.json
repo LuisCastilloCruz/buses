@@ -1,0 +1,2126 @@
+{
+  "sampling_only": true,
+  "interval_seconds": 2,
+  "rows": [
+    {
+      "timestamp": 1795913735.6551487,
+      "memory_free_mb": 4609.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": null,
+      "gpu": "1693, 13"
+    },
+    {
+      "timestamp": 1795913737.7160943,
+      "memory_free_mb": 4597.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 16.29,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913739.8229866,
+      "memory_free_mb": 5108.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 17.1,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913742.3793046,
+      "memory_free_mb": 5255.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 23.87,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913744.9729407,
+      "memory_free_mb": 4951.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 18.83,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795913747.035168,
+      "memory_free_mb": 4598.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 16.4,
+      "gpu": "1717, 41"
+    },
+    {
+      "timestamp": 1795913749.0818253,
+      "memory_free_mb": 4579.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 15.29,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913751.1485162,
+      "memory_free_mb": 5000.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 25.71,
+      "gpu": "55, 1"
+    },
+    {
+      "timestamp": 1795913753.2137482,
+      "memory_free_mb": 5041.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 16.93,
+      "gpu": "9, 0"
+    },
+    {
+      "timestamp": 1795913755.5308769,
+      "memory_free_mb": 4515.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 15.09,
+      "gpu": "1717, 39"
+    },
+    {
+      "timestamp": 1795913757.58463,
+      "memory_free_mb": 4574.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 19.13,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913759.6382313,
+      "memory_free_mb": 5080.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 23.28,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913762.2386684,
+      "memory_free_mb": 5246.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 31.22,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913764.8224676,
+      "memory_free_mb": 5252.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 18.52,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913767.1450372,
+      "memory_free_mb": 5259.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 17.54,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913769.5279956,
+      "memory_free_mb": 5053.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 19.59,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913771.8896117,
+      "memory_free_mb": 4917.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 14.68,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795913773.9426212,
+      "memory_free_mb": 4578.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 15.23,
+      "gpu": "1717, 39"
+    },
+    {
+      "timestamp": 1795913775.9952273,
+      "memory_free_mb": 4583.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 14.74,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913778.0420692,
+      "memory_free_mb": 4584.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 15.84,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913780.098475,
+      "memory_free_mb": 5051.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 18.89,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913782.2214684,
+      "memory_free_mb": 5104.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 16.75,
+      "gpu": "9, 1"
+    },
+    {
+      "timestamp": 1795913784.495222,
+      "memory_free_mb": 4685.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 16.35,
+      "gpu": "1693, 16"
+    },
+    {
+      "timestamp": 1795913786.541515,
+      "memory_free_mb": 4575.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 14.31,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913788.590807,
+      "memory_free_mb": 4579.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 13.03,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913790.6498165,
+      "memory_free_mb": 5070.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.15,
+      "cpu_percent": 17.78,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913792.963039,
+      "memory_free_mb": 5238.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 33.88,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913795.5321615,
+      "memory_free_mb": 5252.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 16.31,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913797.6129477,
+      "memory_free_mb": 5045.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 21.13,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913800.0685349,
+      "memory_free_mb": 4944.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 20.08,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795913802.126151,
+      "memory_free_mb": 4577.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 20.29,
+      "gpu": "1717, 36"
+    },
+    {
+      "timestamp": 1795913804.260815,
+      "memory_free_mb": 4569.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 18.73,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913806.316693,
+      "memory_free_mb": 5055.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 17.46,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913809.01595,
+      "memory_free_mb": 5073.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 16.36,
+      "gpu": "8, 1"
+    },
+    {
+      "timestamp": 1795913811.2738175,
+      "memory_free_mb": 4687.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 15.69,
+      "gpu": "1693, 18"
+    },
+    {
+      "timestamp": 1795913813.336009,
+      "memory_free_mb": 4571.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 13.95,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913815.3808403,
+      "memory_free_mb": 4588.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 13.74,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913817.4246662,
+      "memory_free_mb": 5240.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 15.83,
+      "gpu": "0, 93"
+    },
+    {
+      "timestamp": 1795913819.6572216,
+      "memory_free_mb": 5069.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 27.64,
+      "gpu": "9, 0"
+    },
+    {
+      "timestamp": 1795913821.7318523,
+      "memory_free_mb": 5253.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 23.68,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913824.3846445,
+      "memory_free_mb": 5220.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 30.74,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913826.9962487,
+      "memory_free_mb": 4938.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 23.07,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795913829.0588489,
+      "memory_free_mb": 4564.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 15.56,
+      "gpu": "1717, 41"
+    },
+    {
+      "timestamp": 1795913831.1015284,
+      "memory_free_mb": 4558.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 17.93,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913833.1478992,
+      "memory_free_mb": 5054.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 20.76,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913835.5634816,
+      "memory_free_mb": 5039.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 17.1,
+      "gpu": "9, 2"
+    },
+    {
+      "timestamp": 1795913837.7598705,
+      "memory_free_mb": 4671.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 17.28,
+      "gpu": "1685, 14"
+    },
+    {
+      "timestamp": 1795913839.8200283,
+      "memory_free_mb": 4564.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 14.01,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913841.861675,
+      "memory_free_mb": 5069.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 20.95,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913844.327517,
+      "memory_free_mb": 5218.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 33.63,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913846.9184854,
+      "memory_free_mb": 5032.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 19.18,
+      "gpu": "8, 0"
+    },
+    {
+      "timestamp": 1795913849.2539704,
+      "memory_free_mb": 4565.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 15.52,
+      "gpu": "1717, 45"
+    },
+    {
+      "timestamp": 1795913851.314401,
+      "memory_free_mb": 4572.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 14.38,
+      "gpu": "1719, 100"
+    },
+    {
+      "timestamp": 1795913853.3696344,
+      "memory_free_mb": 5056.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 28.03,
+      "gpu": "8, 0"
+    },
+    {
+      "timestamp": 1795913855.4956908,
+      "memory_free_mb": 5216.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 20.11,
+      "gpu": "0, 1"
+    },
+    {
+      "timestamp": 1795913857.5551012,
+      "memory_free_mb": 4545.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 17.28,
+      "gpu": "1717, 16"
+    },
+    {
+      "timestamp": 1795913859.6007724,
+      "memory_free_mb": 4594.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 12.62,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913861.6437938,
+      "memory_free_mb": 4882.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 15.14,
+      "gpu": "0, 100"
+    },
+    {
+      "timestamp": 1795913863.700892,
+      "memory_free_mb": 5199.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 26.46,
+      "gpu": "9, 2"
+    },
+    {
+      "timestamp": 1795913866.031162,
+      "memory_free_mb": 5268.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 29.12,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913868.6532276,
+      "memory_free_mb": 5260.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.14,
+      "cpu_percent": 25.17,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913871.2873414,
+      "memory_free_mb": 5211.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 22.78,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913873.877691,
+      "memory_free_mb": 4930.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 17.95,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795913875.9410675,
+      "memory_free_mb": 4573.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 15.66,
+      "gpu": "1717, 40"
+    },
+    {
+      "timestamp": 1795913877.9902024,
+      "memory_free_mb": 4576.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 12.64,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913880.04807,
+      "memory_free_mb": 5039.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 16.28,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913882.5475547,
+      "memory_free_mb": 5130.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 21.61,
+      "gpu": "0, 1"
+    },
+    {
+      "timestamp": 1795913884.6066694,
+      "memory_free_mb": 4570.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 20.08,
+      "gpu": "1701, 23"
+    },
+    {
+      "timestamp": 1795913886.670245,
+      "memory_free_mb": 4576.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 14.39,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913888.7158303,
+      "memory_free_mb": 4576.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 19.55,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913890.7579477,
+      "memory_free_mb": 5068.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 22.67,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913893.1917546,
+      "memory_free_mb": 5246.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 27.61,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913895.8279955,
+      "memory_free_mb": 5246.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 18.58,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913898.4224777,
+      "memory_free_mb": 5228.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 19.48,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913901.0116005,
+      "memory_free_mb": 5243.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 22.34,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913903.6300764,
+      "memory_free_mb": 4932.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 17.46,
+      "gpu": "4, 1"
+    },
+    {
+      "timestamp": 1795913905.68153,
+      "memory_free_mb": 4619.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 15.12,
+      "gpu": "1693, 18"
+    },
+    {
+      "timestamp": 1795913907.7289696,
+      "memory_free_mb": 5212.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 18.59,
+      "gpu": "0, 93"
+    },
+    {
+      "timestamp": 1795913909.9917183,
+      "memory_free_mb": 5042.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 25.4,
+      "gpu": "8, 2"
+    },
+    {
+      "timestamp": 1795913912.1013675,
+      "memory_free_mb": 4920.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.13,
+      "cpu_percent": 17.0,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795913914.1514707,
+      "memory_free_mb": 4600.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 17.66,
+      "gpu": "1717, 36"
+    },
+    {
+      "timestamp": 1795913916.201678,
+      "memory_free_mb": 5209.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 20.29,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913918.2580798,
+      "memory_free_mb": 5062.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 18.75,
+      "gpu": "8, 0"
+    },
+    {
+      "timestamp": 1795913920.7549736,
+      "memory_free_mb": 4591.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 15.02,
+      "gpu": "1717, 38"
+    },
+    {
+      "timestamp": 1795913922.8013093,
+      "memory_free_mb": 5254.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 15.63,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913925.4578433,
+      "memory_free_mb": 5194.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 27.84,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913928.05441,
+      "memory_free_mb": 5213.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 16.97,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913930.1092846,
+      "memory_free_mb": 4716.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 15.52,
+      "gpu": "1179, 14"
+    },
+    {
+      "timestamp": 1795913932.1729481,
+      "memory_free_mb": 4556.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 20.14,
+      "gpu": "1719, 98"
+    },
+    {
+      "timestamp": 1795913934.2284393,
+      "memory_free_mb": 5054.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 25.24,
+      "gpu": "8, 1"
+    },
+    {
+      "timestamp": 1795913936.45381,
+      "memory_free_mb": 4960.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 18.06,
+      "gpu": "55, 1"
+    },
+    {
+      "timestamp": 1795913938.5042982,
+      "memory_free_mb": 4683.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 15.76,
+      "gpu": "1685, 15"
+    },
+    {
+      "timestamp": 1795913940.564046,
+      "memory_free_mb": 5213.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 16.06,
+      "gpu": "0, 96"
+    },
+    {
+      "timestamp": 1795913942.6162746,
+      "memory_free_mb": 4915.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 25.72,
+      "gpu": "8, 1"
+    },
+    {
+      "timestamp": 1795913944.676288,
+      "memory_free_mb": 4918.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 16.28,
+      "gpu": "55, 2"
+    },
+    {
+      "timestamp": 1795913946.738646,
+      "memory_free_mb": 4562.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 15.28,
+      "gpu": "1717, 51"
+    },
+    {
+      "timestamp": 1795913948.796602,
+      "memory_free_mb": 5225.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 16.89,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913951.664417,
+      "memory_free_mb": 5230.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.12,
+      "cpu_percent": 28.2,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913954.2482426,
+      "memory_free_mb": 5012.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.11,
+      "cpu_percent": 24.07,
+      "gpu": "8, 1"
+    },
+    {
+      "timestamp": 1795913956.3754606,
+      "memory_free_mb": 4687.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.11,
+      "cpu_percent": 26.78,
+      "gpu": "1179, 12"
+    },
+    {
+      "timestamp": 1795913958.4278092,
+      "memory_free_mb": 4557.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.11,
+      "cpu_percent": 17.67,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913960.468689,
+      "memory_free_mb": 5125.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.11,
+      "cpu_percent": 23.36,
+      "gpu": "8, 0"
+    },
+    {
+      "timestamp": 1795913962.6588495,
+      "memory_free_mb": 5185.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.11,
+      "cpu_percent": 17.85,
+      "gpu": "8, 2"
+    },
+    {
+      "timestamp": 1795913964.9107049,
+      "memory_free_mb": 4563.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.11,
+      "cpu_percent": 16.21,
+      "gpu": "1717, 24"
+    },
+    {
+      "timestamp": 1795913966.9605007,
+      "memory_free_mb": 5044.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.11,
+      "cpu_percent": 17.73,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913969.60605,
+      "memory_free_mb": 5063.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.11,
+      "cpu_percent": 17.57,
+      "gpu": "8, 1"
+    },
+    {
+      "timestamp": 1795913971.8644145,
+      "memory_free_mb": 4696.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 18.93,
+      "gpu": "1179, 12"
+    },
+    {
+      "timestamp": 1795913973.9323192,
+      "memory_free_mb": 4562.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 22.98,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913975.9805164,
+      "memory_free_mb": 5209.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 20.67,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913978.6561036,
+      "memory_free_mb": 5238.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 26.36,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913980.9015882,
+      "memory_free_mb": 5048.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 25.69,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913983.471206,
+      "memory_free_mb": 4918.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 15.98,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795913985.531631,
+      "memory_free_mb": 4560.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 15.05,
+      "gpu": "1717, 39"
+    },
+    {
+      "timestamp": 1795913987.6219182,
+      "memory_free_mb": 5204.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 15.36,
+      "gpu": "0, 93"
+    },
+    {
+      "timestamp": 1795913989.8607209,
+      "memory_free_mb": 5213.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 21.74,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795913991.922596,
+      "memory_free_mb": 5053.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 17.11,
+      "gpu": "8, 0"
+    },
+    {
+      "timestamp": 1795913994.1536694,
+      "memory_free_mb": 4533.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 22.69,
+      "gpu": "1717, 44"
+    },
+    {
+      "timestamp": 1795913996.1956275,
+      "memory_free_mb": 4577.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 12.91,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795913998.253267,
+      "memory_free_mb": 5190.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 35.66,
+      "gpu": "8, 0"
+    },
+    {
+      "timestamp": 1795914000.5194309,
+      "memory_free_mb": 5049.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 26.03,
+      "gpu": "9, 0"
+    },
+    {
+      "timestamp": 1795914002.5949364,
+      "memory_free_mb": 4888.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 27.27,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795914004.6500773,
+      "memory_free_mb": 4565.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 16.04,
+      "gpu": "1717, 42"
+    },
+    {
+      "timestamp": 1795914006.7705774,
+      "memory_free_mb": 5053.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.1,
+      "cpu_percent": 20.89,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914008.967767,
+      "memory_free_mb": 5160.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 40.25,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914011.6818297,
+      "memory_free_mb": 5040.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 28.07,
+      "gpu": "8, 0"
+    },
+    {
+      "timestamp": 1795914013.7634244,
+      "memory_free_mb": 4898.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 15.16,
+      "gpu": "1179, 0"
+    },
+    {
+      "timestamp": 1795914015.8366485,
+      "memory_free_mb": 4574.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 15.79,
+      "gpu": "1717, 44"
+    },
+    {
+      "timestamp": 1795914017.9128366,
+      "memory_free_mb": 5219.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 18.44,
+      "gpu": "0, 67"
+    },
+    {
+      "timestamp": 1795914020.1800907,
+      "memory_free_mb": 5041.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 28.05,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914022.8044403,
+      "memory_free_mb": 4951.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 26.27,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795914024.8651156,
+      "memory_free_mb": 4571.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 21.15,
+      "gpu": "1717, 40"
+    },
+    {
+      "timestamp": 1795914026.9244869,
+      "memory_free_mb": 4567.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 12.9,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914028.9816334,
+      "memory_free_mb": 5057.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 18.77,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914031.4384582,
+      "memory_free_mb": 5153.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 19.96,
+      "gpu": "0, 1"
+    },
+    {
+      "timestamp": 1795914033.4959877,
+      "memory_free_mb": 4714.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 30.31,
+      "gpu": "1179, 10"
+    },
+    {
+      "timestamp": 1795914035.5576615,
+      "memory_free_mb": 4581.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 14.98,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914037.6022751,
+      "memory_free_mb": 5214.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 18.15,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914040.295733,
+      "memory_free_mb": 5209.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 30.33,
+      "gpu": "0, 3"
+    },
+    {
+      "timestamp": 1795914042.5780382,
+      "memory_free_mb": 5220.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 29.28,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914045.1811154,
+      "memory_free_mb": 5238.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 17.98,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914047.35346,
+      "memory_free_mb": 5224.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 28.02,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914049.9602082,
+      "memory_free_mb": 5195.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 21.29,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914052.5300174,
+      "memory_free_mb": 4934.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 23.38,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795914054.5903127,
+      "memory_free_mb": 4535.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 16.17,
+      "gpu": "1717, 46"
+    },
+    {
+      "timestamp": 1795914056.6482506,
+      "memory_free_mb": 4542.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 14.22,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914058.691871,
+      "memory_free_mb": 4539.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 14.12,
+      "gpu": "1717, 93"
+    },
+    {
+      "timestamp": 1795914060.7418683,
+      "memory_free_mb": 4987.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.09,
+      "cpu_percent": 19.54,
+      "gpu": "8, 1"
+    },
+    {
+      "timestamp": 1795914062.94744,
+      "memory_free_mb": 4894.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 23.58,
+      "gpu": "37, 0"
+    },
+    {
+      "timestamp": 1795914065.0196977,
+      "memory_free_mb": 4626.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 24.54,
+      "gpu": "1179, 12"
+    },
+    {
+      "timestamp": 1795914067.0858438,
+      "memory_free_mb": 4538.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 23.63,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914069.1413558,
+      "memory_free_mb": 4537.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 15.27,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914071.1829977,
+      "memory_free_mb": 4529.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 14.44,
+      "gpu": "1717, 92"
+    },
+    {
+      "timestamp": 1795914073.2330465,
+      "memory_free_mb": 5163.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 19.72,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914075.3022277,
+      "memory_free_mb": 5000.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 17.42,
+      "gpu": "9, 0"
+    },
+    {
+      "timestamp": 1795914077.8556285,
+      "memory_free_mb": 4537.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 16.16,
+      "gpu": "1717, 40"
+    },
+    {
+      "timestamp": 1795914079.9169245,
+      "memory_free_mb": 4545.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 14.14,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914081.9722805,
+      "memory_free_mb": 4523.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 13.07,
+      "gpu": "1719, 92"
+    },
+    {
+      "timestamp": 1795914084.0354805,
+      "memory_free_mb": 5048.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 21.82,
+      "gpu": "8, 1"
+    },
+    {
+      "timestamp": 1795914086.312578,
+      "memory_free_mb": 5191.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 34.37,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914088.9418569,
+      "memory_free_mb": 5188.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 21.15,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914091.5364473,
+      "memory_free_mb": 5192.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 24.16,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914094.1346793,
+      "memory_free_mb": 5018.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 22.51,
+      "gpu": "8, 0"
+    },
+    {
+      "timestamp": 1795914096.6010919,
+      "memory_free_mb": 4556.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 20.46,
+      "gpu": "1717, 42"
+    },
+    {
+      "timestamp": 1795914098.663525,
+      "memory_free_mb": 4560.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.08,
+      "cpu_percent": 13.02,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914100.7206526,
+      "memory_free_mb": 4561.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 13.14,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914102.7648706,
+      "memory_free_mb": 5021.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 17.08,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914104.815933,
+      "memory_free_mb": 5042.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 17.01,
+      "gpu": "8, 0"
+    },
+    {
+      "timestamp": 1795914107.1493793,
+      "memory_free_mb": 4913.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 19.43,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795914109.2005804,
+      "memory_free_mb": 4560.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 20.29,
+      "gpu": "1717, 41"
+    },
+    {
+      "timestamp": 1795914111.2637496,
+      "memory_free_mb": 4563.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 13.96,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914113.3223968,
+      "memory_free_mb": 5048.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 21.7,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914116.0913131,
+      "memory_free_mb": 5176.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 18.74,
+      "gpu": "0, 1"
+    },
+    {
+      "timestamp": 1795914118.1500475,
+      "memory_free_mb": 4677.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 15.39,
+      "gpu": "1179, 14"
+    },
+    {
+      "timestamp": 1795914120.209008,
+      "memory_free_mb": 4573.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 16.76,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914122.2562327,
+      "memory_free_mb": 4567.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 19.78,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914124.3220782,
+      "memory_free_mb": 5054.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 24.01,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914126.4085321,
+      "memory_free_mb": 5172.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 39.69,
+      "gpu": "0, 2"
+    },
+    {
+      "timestamp": 1795914128.6745274,
+      "memory_free_mb": 5235.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 21.0,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914131.2590451,
+      "memory_free_mb": 5211.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 21.46,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914133.6526167,
+      "memory_free_mb": 5029.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 29.19,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914135.9728253,
+      "memory_free_mb": 5019.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 23.47,
+      "gpu": "9, 0"
+    },
+    {
+      "timestamp": 1795914138.0303013,
+      "memory_free_mb": 4556.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 14.92,
+      "gpu": "1717, 39"
+    },
+    {
+      "timestamp": 1795914140.09225,
+      "memory_free_mb": 4543.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 12.69,
+      "gpu": "1719, 100"
+    },
+    {
+      "timestamp": 1795914142.1390996,
+      "memory_free_mb": 4966.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 20.8,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795914144.2249477,
+      "memory_free_mb": 5177.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 19.05,
+      "gpu": "0, 1"
+    },
+    {
+      "timestamp": 1795914146.2751195,
+      "memory_free_mb": 4535.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 17.11,
+      "gpu": "1715, 11"
+    },
+    {
+      "timestamp": 1795914148.3401632,
+      "memory_free_mb": 4541.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 14.7,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914150.3964472,
+      "memory_free_mb": 5194.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 19.76,
+      "gpu": "0, 69"
+    },
+    {
+      "timestamp": 1795914152.791377,
+      "memory_free_mb": 5177.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 30.72,
+      "gpu": "0, 3"
+    },
+    {
+      "timestamp": 1795914154.8513606,
+      "memory_free_mb": 5028.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 24.18,
+      "gpu": "9, 0"
+    },
+    {
+      "timestamp": 1795914157.3330235,
+      "memory_free_mb": 4547.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 17.35,
+      "gpu": "1717, 46"
+    },
+    {
+      "timestamp": 1795914159.3887987,
+      "memory_free_mb": 4553.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 14.39,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914161.4474099,
+      "memory_free_mb": 5174.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 26.14,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914163.510581,
+      "memory_free_mb": 5233.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 33.17,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914166.0992086,
+      "memory_free_mb": 4950.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 18.88,
+      "gpu": "55, 1"
+    },
+    {
+      "timestamp": 1795914168.1574225,
+      "memory_free_mb": 4646.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 16.92,
+      "gpu": "1693, 16"
+    },
+    {
+      "timestamp": 1795914170.2196405,
+      "memory_free_mb": 4539.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 16.22,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914172.2878428,
+      "memory_free_mb": 4533.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 15.79,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914174.3436184,
+      "memory_free_mb": 5109.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 24.49,
+      "gpu": "8, 0"
+    },
+    {
+      "timestamp": 1795914176.5509315,
+      "memory_free_mb": 4947.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 21.02,
+      "gpu": "41, 0"
+    },
+    {
+      "timestamp": 1795914178.6135545,
+      "memory_free_mb": 4856.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 19.06,
+      "gpu": "1179, 0"
+    },
+    {
+      "timestamp": 1795914180.6789138,
+      "memory_free_mb": 4524.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 17.74,
+      "gpu": "1717, 44"
+    },
+    {
+      "timestamp": 1795914182.7306607,
+      "memory_free_mb": 4526.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 23.68,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914184.7813535,
+      "memory_free_mb": 5166.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 22.89,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914186.8548758,
+      "memory_free_mb": 5003.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 18.92,
+      "gpu": "9, 0"
+    },
+    {
+      "timestamp": 1795914189.446034,
+      "memory_free_mb": 4538.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 17.21,
+      "gpu": "1717, 46"
+    },
+    {
+      "timestamp": 1795914191.489986,
+      "memory_free_mb": 4528.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 13.82,
+      "gpu": "1719, 100"
+    },
+    {
+      "timestamp": 1795914193.555625,
+      "memory_free_mb": 5041.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 23.04,
+      "gpu": "9, 0"
+    },
+    {
+      "timestamp": 1795914196.2305398,
+      "memory_free_mb": 5196.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 29.04,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914198.8590834,
+      "memory_free_mb": 5203.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 25.92,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914201.5035915,
+      "memory_free_mb": 5215.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 38.39,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914204.1014276,
+      "memory_free_mb": 5170.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 20.04,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914206.7988338,
+      "memory_free_mb": 4972.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 22.39,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795914208.8718889,
+      "memory_free_mb": 4687.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 16.38,
+      "gpu": "1179, 0"
+    },
+    {
+      "timestamp": 1795914210.935095,
+      "memory_free_mb": 4532.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 15.54,
+      "gpu": "1717, 38"
+    },
+    {
+      "timestamp": 1795914212.9811797,
+      "memory_free_mb": 4546.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 19.27,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914215.0253446,
+      "memory_free_mb": 5010.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 20.66,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914217.1573741,
+      "memory_free_mb": 5183.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 20.53,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914219.215984,
+      "memory_free_mb": 4913.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 20.77,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795914221.2946978,
+      "memory_free_mb": 4548.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 25.97,
+      "gpu": "1717, 19"
+    },
+    {
+      "timestamp": 1795914223.3527815,
+      "memory_free_mb": 4550.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 18.22,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914225.4100497,
+      "memory_free_mb": 5165.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 18.02,
+      "gpu": "0, 93"
+    },
+    {
+      "timestamp": 1795914227.676327,
+      "memory_free_mb": 5177.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 22.31,
+      "gpu": "0, 2"
+    },
+    {
+      "timestamp": 1795914229.8847709,
+      "memory_free_mb": 4914.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 17.2,
+      "gpu": "55, 0"
+    },
+    {
+      "timestamp": 1795914231.9583197,
+      "memory_free_mb": 4553.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 17.82,
+      "gpu": "1717, 41"
+    },
+    {
+      "timestamp": 1795914234.005017,
+      "memory_free_mb": 4568.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.07,
+      "cpu_percent": 13.9,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914236.061926,
+      "memory_free_mb": 4568.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 12.06,
+      "gpu": "1717, 100"
+    },
+    {
+      "timestamp": 1795914238.1227665,
+      "memory_free_mb": 5070.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 23.67,
+      "gpu": "9, 0"
+    },
+    {
+      "timestamp": 1795914240.758182,
+      "memory_free_mb": 5211.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 33.58,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914243.3503506,
+      "memory_free_mb": 5182.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 23.46,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914245.9462185,
+      "memory_free_mb": 5299.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 15.64,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914248.5479555,
+      "memory_free_mb": 5308.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 6.95,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914251.1049087,
+      "memory_free_mb": 5316.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 12.51,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914253.6741517,
+      "memory_free_mb": 5309.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 6.37,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914256.2527559,
+      "memory_free_mb": 5316.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 9.67,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914258.8071961,
+      "memory_free_mb": 5316.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 12.7,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914261.3746438,
+      "memory_free_mb": 5283.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 9.32,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914263.9248188,
+      "memory_free_mb": 5287.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 10.05,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914266.4928362,
+      "memory_free_mb": 5283.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 11.95,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914269.0614774,
+      "memory_free_mb": 5283.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 13.4,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914271.624678,
+      "memory_free_mb": 5285.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.06,
+      "cpu_percent": 5.89,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914274.1921127,
+      "memory_free_mb": 5310.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 9.28,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914276.7565818,
+      "memory_free_mb": 5312.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 7.93,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914279.3202047,
+      "memory_free_mb": 5261.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 18.17,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914281.8879526,
+      "memory_free_mb": 5275.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 6.76,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914284.4636424,
+      "memory_free_mb": 5292.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 20.91,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914287.0199306,
+      "memory_free_mb": 5295.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 12.7,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914289.5757182,
+      "memory_free_mb": 5265.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 6.39,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914292.1527302,
+      "memory_free_mb": 5272.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 5.76,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914294.7069726,
+      "memory_free_mb": 5270.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 7.65,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914297.2747862,
+      "memory_free_mb": 5206.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 18.38,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914299.8489032,
+      "memory_free_mb": 5181.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 19.34,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914302.4242294,
+      "memory_free_mb": 5199.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.05,
+      "cpu_percent": 19.14,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914304.9975495,
+      "memory_free_mb": 5194.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 18.15,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914307.600384,
+      "memory_free_mb": 5195.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 19.5,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914310.1769454,
+      "memory_free_mb": 5196.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 14.01,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914312.747517,
+      "memory_free_mb": 5189.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 16.33,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914315.3428502,
+      "memory_free_mb": 5184.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 15.26,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914317.9185567,
+      "memory_free_mb": 5180.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 15.91,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914320.4982285,
+      "memory_free_mb": 5186.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 17.07,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914323.0758433,
+      "memory_free_mb": 5182.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 19.14,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914325.7899332,
+      "memory_free_mb": 5124.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 24.88,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914328.4499083,
+      "memory_free_mb": 5170.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 27.27,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914331.0369437,
+      "memory_free_mb": 5174.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 30.06,
+      "gpu": "0, 0"
+    },
+    {
+      "timestamp": 1795914333.6462831,
+      "memory_free_mb": 5202.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.04,
+      "cpu_percent": 25.26,
+      "gpu": "0, 0"
+    }
+  ]
+}
