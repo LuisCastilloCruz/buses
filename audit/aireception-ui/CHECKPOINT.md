@@ -1,18 +1,10 @@
-# Checkpoint UI — 29 noviembre 2026
+# Checkpoint UI
 
-Rama: `feature/aireception-ui-modern`. Base: `f2857ee94bd3019869885fc9b499472167fc1322`.
+Implementación y pruebas locales finalizadas para el alcance visual; ver `INFORME.md` y `TEST_RESULTS.json`.
 
-Implementadas las 13 vistas interiores con CSS `.ar-modern`; backend, layouts globales y assets heredados sin modificaciones. Agenda de Odontología extraída sin alterar su contenido.
-
-Verificado hasta ahora:
-- 242 invariantes estáticos, incluyendo funciones transaccionales de frontend idénticas.
-- 18 rutas capturadas; header/sidebar idénticos píxel a píxel en todas.
-- Odontología/calendario y Empresas: captura completa idéntica.
-- Chrome: crear/reprogramar/cancelar cita, editar servicio, crear profesional, conocimiento con versión nueva, configuración del agente, asignación/respuesta humana, automatizaciones y plan.
-- Comercio sin módulo: acceso rechazado.
-
-En curso: repetición final de capturas, pruebas restantes de formularios, E2E Ollama con guardas de recursos, revisión/publicación.
-
-Fallos conservados en evidencias privadas: autoload inicialmente apuntaba a la base; corregido solo en harness. Selectores/ruta del runner corregidos. Diálogo cerrado visible por CSS heredado: regla scoped añadida. E2E real detenido por `resource_guard` tras 1 y 13 aserciones; no aprobado ni ocultado.
-
-Laboratorio propio: HTTP 8893, MySQL 13339, gateway 8911, todos loopback. No migraciones. Configuración y PIDs privados en `.native-runtime`. Reanudar con `ui-lab/start.ps1` solo tras comprobar identidad y marcadores. No recrear ni restaurar automáticamente.
+- Código: `6e480cd4681d81cc6c91bdd151988a37a1537d22`.
+- 248 invariantes estáticos; 41 aserciones UI; 84 E2E con Ollama real.
+- Capturas finales sin desbordamientos, navbar/sidebar idénticos.
+- Servicios propios: HTTP 8893, MySQL 13339, gateway 8911. PIDs/configuración privados en `.native-runtime`.
+- No reinicializar ni restaurar automáticamente. `ui-lab/start.ps1` conserva los procesos y datos existentes.
+- Próximo paso seguro: verificar bundle, publicación de la rama UI y estado de Actions. La publicación definitiva se registra en `PUBLICACION.md`.
