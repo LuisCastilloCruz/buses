@@ -1,0 +1,84 @@
+{
+  "businesses": {
+    "dental": {
+      "name": "Dental Brisa de Prueba",
+      "location": "Avenida Demostracion 820",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 12,
+      "promotions": "Ninguna oferta vigente verificada",
+      "appointment_fixture": "09:00 y 10:00, solo datos sinteticos; persistencia real evaluada por separado"
+    },
+    "tattoo": {
+      "name": "Tinta Mar de Prueba",
+      "location": "Avenida Demostracion 837",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 14,
+      "promotions": "Ninguna oferta vigente verificada",
+      "appointment_fixture": "09:00 y 10:00, solo datos sinteticos; persistencia real evaluada por separado"
+    },
+    "peluqueria": {
+      "name": "Trenza Faro de Prueba",
+      "location": "Avenida Demostracion 854",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 16,
+      "promotions": "Ninguna oferta vigente verificada",
+      "appointment_fixture": "09:00 y 10:00, solo datos sinteticos; persistencia real evaluada por separado"
+    },
+    "barberia": {
+      "name": "Corte Puerto de Prueba",
+      "location": "Avenida Demostracion 871",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 18,
+      "promotions": "Ninguna oferta vigente verificada",
+      "appointment_fixture": "09:00 y 10:00, solo datos sinteticos; persistencia real evaluada por separado"
+    },
+    "estetica": {
+      "name": "Aura Claro de Prueba",
+      "location": "Avenida Demostracion 888",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 20,
+      "promotions": "Ninguna oferta vigente verificada",
+      "appointment_fixture": "09:00 y 10:00, solo datos sinteticos; persistencia real evaluada por separado"
+    },
+    "taller": {
+      "name": "Eje Norte de Prueba",
+      "location": "Avenida Demostracion 905",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 22,
+      "promotions": "Ninguna oferta vigente verificada",
+      "appointment_fixture": "09:00 y 10:00, solo datos sinteticos; persistencia real evaluada por separado"
+    },
+    "restaurante": {
+      "name": "Cuchara Valle de Prueba",
+      "location": "Avenida Demostracion 922",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 24,
+      "promotions": "Ninguna oferta vigente verificada",
+      "appointment_fixture": "09:00 y 10:00, solo datos sinteticos; persistencia real evaluada por separado"
+    },
+    "hotel": {
+      "name": "Portal Costa de Prueba",
+      "location": "Avenida Demostracion 939",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 26,
+      "promotions": "Ninguna oferta vigente verificada",
+      "appointment_fixture": "09:00 y 10:00, solo datos sinteticos; persistencia real evaluada por separado"
+    },
+    "comercio": {
+      "name": "Bazar Lirio de Prueba",
+      "location": "Avenida Demostracion 956",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 28,
+      "promotions": "Ninguna oferta vigente verificada",
+      "appointment_fixture": "09:00 y 10:00, solo datos sinteticos; persistencia real evaluada por separado"
+    },
+    "veterinaria": {
+      "name": "Cuidado Pata de Prueba",
+      "location": "Avenida Demostracion 973",
+      "hours": "Lunes a sabado de 09:00 a 18:00",
+      "notice_hours": 30,
+      "promotions": "Ninguna oferta vigente verificada",
+      "appointment_fixture": "09:00 y 10:00, solo datos sinteticos; persistencia real evaluada por separado"
+    }
+  }
+}
