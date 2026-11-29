@@ -99,6 +99,7 @@ jobs:
           php native-lab/v7-unit-tests.php
           php native-lab/v71-state-tests.php
           php qa/regressions/pending-intent.php
+          php qa/regressions/change-tool-selection.php
           php qa/regressions/clinical-tool-boundary.php
           php qa/regressions/current-question.php
           php qa/regressions/local-channel-policy.php
@@ -133,6 +134,8 @@ jobs:
         with:
           node-version: '26'
           package-manager-cache: false
+      - name: Evaluation seal tamper and preservation checks
+        run: python3 qa/ai-reception-evaluation/seal-finish-test.py
       - name: Test gateway without external providers
         run: node --test qa/ai-reception-evaluation/resume-state.test.mjs qa/ai-reception-evaluation/stress-limits.test.mjs gateway/resource-guard.test.mjs gateway/private-worker-tls.test.mjs qa/ai-reception-evaluation/fixture-response.test.mjs qa/ai-reception-evaluation/argument-expectations.test.mjs gateway/local-health.test.mjs gateway/core.test.mjs gateway/http.test.mjs gateway/concurrency.test.mjs gateway/stress.test.mjs gateway/recovery.test.mjs gateway/provider-failures.test.mjs gateway/ollama.test.mjs gateway/ollama-gateway.test.mjs gateway/inference-jobs.test.mjs gateway/private-worker.test.mjs gateway/v71-recovery.test.mjs
 

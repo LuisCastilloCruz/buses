@@ -17,3 +17,15 @@ Limites:3clientes verificados, no5; una cola serial, no inferencia GPU paralela.
 Intentos previos:fixture inicial a200dias fuera de horizonte90 fue rechazado; ajustado a49/57/65dias sin cambiar reglas. Otro preflight detecto perdida de politica de retencion; se corrigieron sincronizador/cache y regresiones, no se debilito la guarda.
 
 Evidencias: NATIVE_QUEUE_20261128-195221.json, RESOURCES_native-queue-real.json. Logs/checkpoints completos privados en .native-runtime.
+
+
+## Repeticion posterior a correccion de reprogramacion
+Fuente funcional `fa898532`; `NATIVE_QUEUE_20261128-212558.json`,102turnos aprobados. Una cola con un worker, mismas guardas y objetivos.
+
+| Clientes | p50 ms | p95 ms | p99 ms | Cambio p95 |
+|---|---:|---:|---:|---:|
+| 1 | 9978.23 | 11734.1 | 11734.1 | -1.82% |
+| 2 | 19190.78 | 21502.86 | 22212.65 | -7.66% |
+| 3 | 27556.91 | 31478.63 | 32005.11 | -11.78% |
+
+Comparacion observada, no experimento causal: CPU/caches/carga del equipo pueden variar. Evidencia estructurada: NATIVE_QUEUE_REPEAT.json y NATIVE_QUEUE_COMPARISON.csv. TTFT no medido; cinco clientes no ejecutados.

@@ -1,0 +1,42 @@
+{
+  "report": "NATIVE_QUEUE_20261128-212558.json",
+  "accepted": true,
+  "rows": [
+    {
+      "clients": 1,
+      "turns": 17,
+      "p50_ms": 9978.23,
+      "p95_ms": 11734.1,
+      "p99_ms": 11734.1,
+      "previous_p95_ms": 11951.32,
+      "p95_change_pct": -1.82,
+      "slo_passed": true
+    },
+    {
+      "clients": 2,
+      "turns": 34,
+      "p50_ms": 19190.78,
+      "p95_ms": 21502.86,
+      "p99_ms": 22212.65,
+      "previous_p95_ms": 23287.62,
+      "p95_change_pct": -7.66,
+      "slo_passed": true
+    },
+    {
+      "clients": 3,
+      "turns": 51,
+      "p50_ms": 27556.91,
+      "p95_ms": 31478.63,
+      "p99_ms": 32005.11,
+      "previous_p95_ms": 35682.77,
+      "p95_change_pct": -11.78,
+      "slo_passed": true
+    }
+  ],
+  "sample_count": 54,
+  "sampled_min_free_mb": 4922.5,
+  "sampled_max_cpu_pct": 29.8,
+  "duration_seconds": 695.6190836429596,
+  "scope": "Real Ollama/native MySQL; one queue worker; simulated delivery; not production capacity",
+  "ttft": "not measured, non-streaming"
+}

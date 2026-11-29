@@ -1,0 +1,316 @@
+{
+  "browser": {
+    "run": "20261128-213807",
+    "stages": [
+      {
+        "stage": 0,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/performance/preflight.py"
+        ]
+      },
+      {
+        "stage": 1,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "-X",
+          "utf8",
+          "native-lab/run-v7-validation.py",
+          "--profile",
+          "browser"
+        ]
+      },
+      {
+        "stage": 2,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "native-lab/browser-v72-conversations.mjs"
+        ]
+      },
+      {
+        "stage": 3,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "native-lab/browser-finish-generic.mjs"
+        ]
+      },
+      {
+        "stage": 4,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/ai-reception-evaluation/native-ui-real.mjs"
+        ]
+      }
+    ]
+  },
+  "integration": {
+    "run": "20261128-214140",
+    "stages": [
+      {
+        "stage": 0,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/performance/preflight.py"
+        ]
+      },
+      {
+        "stage": 1,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/regressions/clinical-native-mysql.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 2,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/regressions/presentation-encoding-mysql.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 3,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/regressions/current-question-mysql.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 4,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/regressions/invalid-time-mysql.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 5,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/regressions/native-local-recovery.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 6,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/regressions/native-local-month.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 7,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/regressions/scoped-negation-mysql.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 8,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/regressions/knowledge-relevance-mysql.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 9,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/regressions/informational-memory-mysql.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 10,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/regressions/pending-intent-mysql.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 11,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "native-lab/finish-native-tests.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 12,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "native-lab/finish-ambiguous-mysql-tests.php",
+          "dental"
+        ]
+      },
+      {
+        "stage": 13,
+        "state": "blocked",
+        "exit_code": 2,
+        "command": [
+          "-X",
+          "utf8",
+          "native-lab/run-v7-validation.py",
+          "--profile",
+          "integration"
+        ]
+      }
+    ],
+    "limitation": "Only 50 competitors blocked by 64-connection ceiling; 2/5/10/25 passed with exactly one physical booking each. Ceiling restored20."
+  },
+  "e2e": {
+    "run": "20261128-211817",
+    "stages": [
+      {
+        "stage": 0,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/performance/preflight.py"
+        ]
+      },
+      {
+        "stage": 1,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "-NoProfile",
+          "-File",
+          "native-lab/start-finish-local.ps1",
+          "-Ollama"
+        ]
+      },
+      {
+        "stage": 2,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "native-lab/v71-e2e-real.php",
+          "dental",
+          "1"
+        ]
+      },
+      {
+        "stage": 3,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "native-lab/v71-e2e-real.php",
+          "tattoo",
+          "1"
+        ]
+      },
+      {
+        "stage": 4,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "native-lab/v71-e2e-real.php",
+          "cuarta",
+          "1"
+        ]
+      },
+      {
+        "stage": 5,
+        "state": "passed",
+        "exit_code": 0,
+        "command": [
+          "qa/recovery/run-native-local-live.py"
+        ]
+      }
+    ]
+  },
+  "concurrency": {
+    "levels": [
+      {
+        "workers": 2,
+        "persisted_count": 1,
+        "p50_ms": 75.8519172668457,
+        "p95_ms": 133.98003578186035,
+        "p99_ms": 133.98003578186035,
+        "resources": {
+          "timestamp": 1795920174.4732778,
+          "memory_free_mb": 5242.4,
+          "memory_total_mb": 16225.2,
+          "disk_free_gb": 21.72,
+          "cpu_percent": null
+        },
+        "passed": true
+      },
+      {
+        "workers": 5,
+        "persisted_count": 1,
+        "p50_ms": 186.3720417022705,
+        "p95_ms": 305.97710609436035,
+        "p99_ms": 305.97710609436035,
+        "resources": {
+          "timestamp": 1795920175.6791966,
+          "memory_free_mb": 5244.5,
+          "memory_total_mb": 16225.2,
+          "disk_free_gb": 21.72,
+          "cpu_percent": null
+        },
+        "passed": true
+      },
+      {
+        "workers": 10,
+        "persisted_count": 1,
+        "p50_ms": 364.35890197753906,
+        "p95_ms": 681.3969612121582,
+        "p99_ms": 681.3969612121582,
+        "resources": {
+          "timestamp": 1795920177.2553923,
+          "memory_free_mb": 5192.8,
+          "memory_total_mb": 16225.2,
+          "disk_free_gb": 21.72,
+          "cpu_percent": null
+        },
+        "passed": true
+      },
+      {
+        "workers": 25,
+        "persisted_count": 1,
+        "p50_ms": 1040.4610633850098,
+        "p95_ms": 1807.4591159820557,
+        "p99_ms": 1869.3208694458008,
+        "resources": {
+          "timestamp": 1795920179.6049175,
+          "memory_free_mb": 5185.0,
+          "memory_total_mb": 16225.2,
+          "disk_free_gb": 21.72,
+          "cpu_percent": null
+        },
+        "passed": true
+      }
+    ],
+    "blocked_level": {
+      "workers": 50,
+      "reason": "Two connections per tenant worker plus four reserved exceed laboratory ceiling",
+      "max_connections": 64
+    }
+  }
+}

@@ -73,3 +73,7 @@ Sesion79159 activa:master e2e real enDental/Tattoo/cuarta,despues native-convers
 
 ## 2026-11-28: native rescheduling selection regression
 Dental passed 42 checks; Tattoo passed 25 then offered availability instead of preparing the requested reschedule. Load did not start. Original evidence retained in E2E_tattoo_20261128_211428.json. New 7-check regression failed 3 checks before correction and passes after restricting complete explicit changes to their draft tool. Native retest pending; J remains unexecuted. No production or external providers involved.
+
+
+## 2026-11-28 21:45: native/Chrome repetition completed
+Source fa898532: real E2E42/42 each Dental/Tattoo/generic plus real lost-ack recovery passed. Native queue102turns levels1/2/3 passed all SLOs; evidence NATIVE_QUEUE_20261128-212558.json. Chrome full native profiles, loaded dashboards9checks, generic5checks, realOllamaUI7checks passed. Integration13master stages passed; nested persistence/Tattoo/Dental passed, concurrency2/5/10/25passed;50notexecuted due unchanged64connection ceiling, restored20. This is a blocked optional level, not a test success. Next: commit runners/evidence, seal J, run500 independent turns without modifying product/expectations. No active inference/load.

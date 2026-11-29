@@ -1,0 +1,3526 @@
+{
+  "started": "2026-11-29T02:25:58.081586+00:00",
+  "real_ollama": true,
+  "real_mysql": true,
+  "real_laravel_database_queue": true,
+  "webhook_transport": "signed HTTP-shaped requests through native controller, not TCP load",
+  "delivery": "simulated outbox",
+  "workers": 1,
+  "parallel_gpu_inference": false,
+  "first_token_latency": null,
+  "first_token_note": "Non-streaming; not measured",
+  "client_levels": [
+    1,
+    2,
+    3
+  ],
+  "levels": [
+    {
+      "clients": 1,
+      "run": "nq-20261128-212558-1-855f2f",
+      "started": 1795919158.6452096,
+      "turns": [
+        {
+          "host": "dental",
+          "stage": 0,
+          "user": "Buenas tardes",
+          "reply": "Hola, soy Lucia. ¿En que puedo ayudarte?",
+          "latency_ms": 9126.70111656189,
+          "queue_wait_ms": 561.439697265625,
+          "provider_metrics": {
+            "elapsed_ms": 6604.491399999708,
+            "load_ms": 4387.3771,
+            "generation_ms": 150.322,
+            "tokens_per_second": 73.17624832027248
+          },
+          "usage": {
+            "input_tokens": 818,
+            "output_tokens": 11
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 1,
+          "user": "Existe un programa de puntos para clientes frecuentes",
+          "reply": "No dispongo de una fuente verificada. Consulta a recepcion humana.",
+          "latency_ms": 9887.840747833252,
+          "queue_wait_ms": 582.53564453125,
+          "provider_metrics": {
+            "elapsed_ms": 7260.8777999999,
+            "load_ms": 4590.696,
+            "generation_ms": 311.325,
+            "tokens_per_second": 70.66570304344334
+          },
+          "usage": {
+            "input_tokens": 901,
+            "output_tokens": 22
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 2,
+          "user": "Quiero Limpieza dental ficticia con Odontologo ficticio 1 el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+          "latency_ms": 9978.23166847229,
+          "queue_wait_ms": 631.478515625,
+          "provider_metrics": {
+            "elapsed_ms": 7076.2066000001505,
+            "load_ms": 4094.927,
+            "generation_ms": 482.385,
+            "tokens_per_second": 64.26402147662137
+          },
+          "usage": {
+            "input_tokens": 1010,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 3,
+          "user": "Mejor el 25/01/2027 sin cambiar el profesional",
+          "reply": "Horarios disponibles el 2027-01-25: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+          "latency_ms": 10406.301975250244,
+          "queue_wait_ms": 594.507568359375,
+          "provider_metrics": {
+            "elapsed_ms": 7425.976100000553,
+            "load_ms": 4067.9863,
+            "generation_ms": 492.158,
+            "tokens_per_second": 62.98790225903064
+          },
+          "usage": {
+            "input_tokens": 1150,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 4,
+          "user": "Elijo el horario 9:15 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Limpieza dental ficticia con Odontologo ficticio 1 para 2027-01-25 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 10992.850303649902,
+          "queue_wait_ms": 645.016357421875,
+          "provider_metrics": {
+            "elapsed_ms": 8157.451900000684,
+            "load_ms": 4190.9267,
+            "generation_ms": 612.178,
+            "tokens_per_second": 65.34047286900216
+          },
+          "usage": {
+            "input_tokens": 1328,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 5,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:15. Referencia: 79.",
+          "latency_ms": 2313.953161239624,
+          "queue_wait_ms": 632.73681640625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 79,
+            "day": "2027-01-25",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 6,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:15. Referencia: 79.",
+          "latency_ms": 1116.5084838867188,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 79,
+            "day": "2027-01-25",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 7,
+          "user": "Quiero reprogramar cita #79 al 2027-02-01 a las 09:15",
+          "reply": "Solicitud de reprogramacion para cita #79 al 2027-02-01 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 11010.35451889038,
+          "queue_wait_ms": 531.931884765625,
+          "provider_metrics": {
+            "elapsed_ms": 8355.135400000028,
+            "load_ms": 4072.9246,
+            "generation_ms": 589.392,
+            "tokens_per_second": 62.77655617992779
+          },
+          "usage": {
+            "input_tokens": 1472,
+            "output_tokens": 37
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 8,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-02-01 a las 09:15. Referencia: 79.",
+          "latency_ms": 2421.0987091064453,
+          "queue_wait_ms": 685.783447265625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 79,
+            "day": "2027-02-01",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 9,
+          "user": "Quiero cancelar cita #79",
+          "reply": "Solicitud de cancelacion para cita #79 del 2027-02-01 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 11734.100818634033,
+          "queue_wait_ms": 537.842529296875,
+          "provider_metrics": {
+            "elapsed_ms": 9133.079699999653,
+            "load_ms": 5180.4806,
+            "generation_ms": 235.346,
+            "tokens_per_second": 67.98500930544814
+          },
+          "usage": {
+            "input_tokens": 1445,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 10,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-02-01 a las 09:15. Referencia: 79.",
+          "latency_ms": 2344.5839881896973,
+          "queue_wait_ms": 651.15869140625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 79,
+            "day": "2027-02-01",
+            "start": "09:15",
+            "status": "cancelled",
+            "version": 3
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 11,
+          "user": "Quiero una nueva cita para Limpieza dental ficticia con Odontologo ficticio 1 el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+          "latency_ms": 11299.647331237793,
+          "queue_wait_ms": 542.02490234375,
+          "provider_metrics": {
+            "elapsed_ms": 8565.151999999769,
+            "load_ms": 4593.3874,
+            "generation_ms": 470.023,
+            "tokens_per_second": 65.9542192616106
+          },
+          "usage": {
+            "input_tokens": 1378,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 12,
+          "user": "Elijo el horario 9:15 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Limpieza dental ficticia con Odontologo ficticio 1 para 2027-01-16 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 11512.051105499268,
+          "queue_wait_ms": 612.370849609375,
+          "provider_metrics": {
+            "elapsed_ms": 8627.194600000046,
+            "load_ms": 4334.0461,
+            "generation_ms": 614.717,
+            "tokens_per_second": 65.07059346008
+          },
+          "usage": {
+            "input_tokens": 1461,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 13,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:15. Referencia: 80.",
+          "latency_ms": 2383.0363750457764,
+          "queue_wait_ms": 650.54638671875,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 80,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 14,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:15. Referencia: 80.",
+          "latency_ms": 1097.3548889160156,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 80,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 15,
+          "user": "Quiero cancelar cita #80",
+          "reply": "Solicitud de cancelacion para cita #80 del 2027-01-16 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 10357.41925239563,
+          "queue_wait_ms": 571.33349609375,
+          "provider_metrics": {
+            "elapsed_ms": 7764.42959999945,
+            "load_ms": 4058.9492,
+            "generation_ms": 257.814,
+            "tokens_per_second": 62.060244982817075
+          },
+          "usage": {
+            "input_tokens": 1361,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 16,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-01-16 a las 09:15. Referencia: 80.",
+          "latency_ms": 2418.846845626831,
+          "queue_wait_ms": 620.27197265625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 80,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "cancelled",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        }
+      ],
+      "worker_rounds": [
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 757,
+              "started_epoch_ms": 1795919161290.2578,
+              "completed_epoch_ms": 1795919168620.792,
+              "duration_ms": 7330.533981323242
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 758,
+              "started_epoch_ms": 1795919170705.739,
+              "completed_epoch_ms": 1795919178645.8088,
+              "duration_ms": 7940.069913864136
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 759,
+              "started_epoch_ms": 1795919180729.228,
+              "completed_epoch_ms": 1795919188770.5679,
+              "duration_ms": 8041.339874267578
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 760,
+              "started_epoch_ms": 1795919190830.976,
+              "completed_epoch_ms": 1795919199243.0452,
+              "duration_ms": 8412.069082260132
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 761,
+              "started_epoch_ms": 1795919201307.57,
+              "completed_epoch_ms": 1795919210402.044,
+              "duration_ms": 9094.474077224731
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 762,
+              "started_epoch_ms": 1795919212517.3381,
+              "completed_epoch_ms": 1795919212914.635,
+              "duration_ms": 397.2969055175781
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 763,
+              "started_epoch_ms": 1795919216898.586,
+              "completed_epoch_ms": 1795919226156.54,
+              "duration_ms": 9257.953882217407
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 764,
+              "started_epoch_ms": 1795919228308.739,
+              "completed_epoch_ms": 1795919228773.4202,
+              "duration_ms": 464.68114852905273
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 765,
+              "started_epoch_ms": 1795919231114.4832,
+              "completed_epoch_ms": 1795919241075.8518,
+              "duration_ms": 9961.36999130249
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 766,
+              "started_epoch_ms": 1795919243262.254,
+              "completed_epoch_ms": 1795919243739.503,
+              "duration_ms": 477.2489070892334
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 767,
+              "started_epoch_ms": 1795919246000.234,
+              "completed_epoch_ms": 1795919255440.734,
+              "duration_ms": 9440.500020980835
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 768,
+              "started_epoch_ms": 1795919257645.7988,
+              "completed_epoch_ms": 1795919267237.019,
+              "duration_ms": 9591.220140457153
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 769,
+              "started_epoch_ms": 1795919269334.933,
+              "completed_epoch_ms": 1795919269790.5469,
+              "duration_ms": 455.6138515472412
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 770,
+              "started_epoch_ms": 1795919273811.2322,
+              "completed_epoch_ms": 1795919282332.4028,
+              "duration_ms": 8521.171808242798
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 1,
+          "duration_ms": [
+            {
+              "job_id": 771,
+              "started_epoch_ms": 1795919284475.029,
+              "completed_epoch_ms": 1795919284948.6138,
+              "duration_ms": 473.5848903656006
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        }
+      ],
+      "state": "passed",
+      "finished": 1795919285.5856948,
+      "p50_ms": 9978.23166847229,
+      "p95_ms": 11734.100818634033,
+      "p99_ms": 11734.100818634033,
+      "slo_passed": true
+    },
+    {
+      "clients": 2,
+      "run": "nq-20261128-212558-2-f0df10",
+      "started": 1795919286.7765994,
+      "turns": [
+        {
+          "host": "dental",
+          "stage": 0,
+          "user": "Buenas tardes",
+          "reply": "Hola, soy Lucia. ¿En que puedo ayudarte?",
+          "latency_ms": 16143.840074539185,
+          "queue_wait_ms": 6689.724609375,
+          "provider_metrics": {
+            "elapsed_ms": 7336.95380000025,
+            "load_ms": 5102.1779,
+            "generation_ms": 149.708,
+            "tokens_per_second": 73.47636732839928
+          },
+          "usage": {
+            "input_tokens": 818,
+            "output_tokens": 11
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 0,
+          "user": "Buenas tardes",
+          "reply": "Hola. ¿En qué puedo ayudarte?",
+          "latency_ms": 16838.26470375061,
+          "queue_wait_ms": 568.156005859375,
+          "provider_metrics": {
+            "elapsed_ms": 5407.5466000000015,
+            "load_ms": 4087.1197,
+            "generation_ms": 140.15,
+            "tokens_per_second": 78.4873349982162
+          },
+          "usage": {
+            "input_tokens": 434,
+            "output_tokens": 11
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 1,
+          "user": "Existe un programa de puntos para clientes frecuentes",
+          "reply": "No dispongo de una fuente verificada. Consulta a recepcion humana.",
+          "latency_ms": 17400.481939315796,
+          "queue_wait_ms": 7017.431884765625,
+          "provider_metrics": {
+            "elapsed_ms": 8174.501000000164,
+            "load_ms": 5542.3415,
+            "generation_ms": 313.323,
+            "tokens_per_second": 70.21508156120042
+          },
+          "usage": {
+            "input_tokens": 901,
+            "output_tokens": 22
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 1,
+          "user": "Existe un programa de puntos para clientes frecuentes",
+          "reply": "No dispongo de una fuente verificada. Consulta a recepcion humana.",
+          "latency_ms": 18112.457275390625,
+          "queue_wait_ms": 582.429931640625,
+          "provider_metrics": {
+            "elapsed_ms": 5695.961299999617,
+            "load_ms": 4136.9917,
+            "generation_ms": 309.024,
+            "tokens_per_second": 71.19188153670912
+          },
+          "usage": {
+            "input_tokens": 514,
+            "output_tokens": 22
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 2,
+          "user": "Quiero Limpieza dental ficticia con Odontologo ficticio 1 el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+          "latency_ms": 20662.24241256714,
+          "queue_wait_ms": 2603.03173828125,
+          "provider_metrics": {
+            "elapsed_ms": 7155.604899999686,
+            "load_ms": 4176.4414,
+            "generation_ms": 478.729,
+            "tokens_per_second": 64.75479864390918
+          },
+          "usage": {
+            "input_tokens": 1010,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 2,
+          "user": "Quiero Sesion tatuaje ficticia con Tatuador ficticio 1 el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 14:15. El horario se revalida al confirmar.",
+          "latency_ms": 21448.39310646057,
+          "queue_wait_ms": 10647.600830078125,
+          "provider_metrics": {
+            "elapsed_ms": 7716.616399999708,
+            "load_ms": 5706.5446,
+            "generation_ms": 433.738,
+            "tokens_per_second": 71.47171794954558
+          },
+          "usage": {
+            "input_tokens": 622,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 3,
+          "user": "Mejor el 25/01/2027 sin cambiar el profesional",
+          "reply": "Horarios disponibles el 2027-01-25: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+          "latency_ms": 19190.78230857849,
+          "queue_wait_ms": 8442.3828125,
+          "provider_metrics": {
+            "elapsed_ms": 8283.140700000338,
+            "load_ms": 4910.9821,
+            "generation_ms": 506.605,
+            "tokens_per_second": 61.19165819524087
+          },
+          "usage": {
+            "input_tokens": 1150,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 3,
+          "user": "Mejor el 25/01/2027 sin cambiar el profesional",
+          "reply": "Horarios disponibles el 2027-01-25: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 14:15. El horario se revalida al confirmar.",
+          "latency_ms": 19897.963523864746,
+          "queue_wait_ms": 571.533447265625,
+          "provider_metrics": {
+            "elapsed_ms": 6965.995899999514,
+            "load_ms": 4609.1081,
+            "generation_ms": 464.839,
+            "tokens_per_second": 66.68975709869439
+          },
+          "usage": {
+            "input_tokens": 762,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 4,
+          "user": "Elijo el horario 9:15 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Limpieza dental ficticia con Odontologo ficticio 1 para 2027-01-25 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 19814.313650131226,
+          "queue_wait_ms": 8512.779052734375,
+          "provider_metrics": {
+            "elapsed_ms": 8683.93730000034,
+            "load_ms": 4734.2895,
+            "generation_ms": 613.522,
+            "tokens_per_second": 65.19733603684953
+          },
+          "usage": {
+            "input_tokens": 1328,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 4,
+          "user": "Elijo el horario 9:15 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Sesion tatuaje ficticia con Tatuador ficticio 1 para 2027-01-25 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 20477.277040481567,
+          "queue_wait_ms": 531.656005859375,
+          "provider_metrics": {
+            "elapsed_ms": 6994.6277999999,
+            "load_ms": 4065.6055,
+            "generation_ms": 577.403,
+            "tokens_per_second": 69.27570518338145
+          },
+          "usage": {
+            "input_tokens": 940,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 5,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:15. Referencia: 81.",
+          "latency_ms": 2975.8141040802,
+          "queue_wait_ms": 976.448974609375,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 81,
+            "day": "2027-01-25",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 5,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:15. Referencia: 33.",
+          "latency_ms": 3613.215684890747,
+          "queue_wait_ms": 506.098876953125,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 33,
+            "day": "2027-01-25",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 6,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:15. Referencia: 81.",
+          "latency_ms": 1316.0936832427979,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 81,
+            "day": "2027-01-25",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 6,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:15. Referencia: 33.",
+          "latency_ms": 1945.5151557922363,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 33,
+            "day": "2027-01-25",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 7,
+          "user": "Quiero reprogramar cita #81 al 2027-02-01 a las 09:15",
+          "reply": "Solicitud de reprogramacion para cita #81 al 2027-02-01 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 21475.110054016113,
+          "queue_wait_ms": 9082.965576171875,
+          "provider_metrics": {
+            "elapsed_ms": 10065.161799999885,
+            "load_ms": 5625.8554,
+            "generation_ms": 586.028,
+            "tokens_per_second": 63.13691495969476
+          },
+          "usage": {
+            "input_tokens": 1476,
+            "output_tokens": 37
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 7,
+          "user": "Quiero reprogramar cita #33 al 2027-02-01 a las 09:15",
+          "reply": "Solicitud de reprogramacion para cita #33 al 2027-02-01 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 22212.650775909424,
+          "queue_wait_ms": 599.865478515625,
+          "provider_metrics": {
+            "elapsed_ms": 7412.286600000225,
+            "load_ms": 4181.7121,
+            "generation_ms": 546.337,
+            "tokens_per_second": 67.72376756470824
+          },
+          "usage": {
+            "input_tokens": 1081,
+            "output_tokens": 37
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 8,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-02-01 a las 09:15. Referencia: 81.",
+          "latency_ms": 2844.3126678466797,
+          "queue_wait_ms": 615.751708984375,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 81,
+            "day": "2027-02-01",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 8,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-02-01 a las 09:15. Referencia: 33.",
+          "latency_ms": 3476.1579036712646,
+          "queue_wait_ms": 1022.305908203125,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 33,
+            "day": "2027-02-01",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 9,
+          "user": "Quiero cancelar cita #81",
+          "reply": "Solicitud de cancelacion para cita #81 del 2027-02-01 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 19532.52363204956,
+          "queue_wait_ms": 8500.184814453125,
+          "provider_metrics": {
+            "elapsed_ms": 8882.12509999983,
+            "load_ms": 4946.1285,
+            "generation_ms": 238.188,
+            "tokens_per_second": 67.17382907619191
+          },
+          "usage": {
+            "input_tokens": 1447,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 9,
+          "user": "Quiero cancelar cita #33",
+          "reply": "Solicitud de cancelacion para cita #33 del 2027-02-01 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 20232.202768325806,
+          "queue_wait_ms": 552.061279296875,
+          "provider_metrics": {
+            "elapsed_ms": 7125.586500000209,
+            "load_ms": 4235.4606,
+            "generation_ms": 230.732,
+            "tokens_per_second": 69.34452091604112
+          },
+          "usage": {
+            "input_tokens": 1060,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 10,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-02-01 a las 09:15. Referencia: 81.",
+          "latency_ms": 2727.0097732543945,
+          "queue_wait_ms": 979.40625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 81,
+            "day": "2027-02-01",
+            "start": "09:15",
+            "status": "cancelled",
+            "version": 3
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 10,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-02-01 a las 09:15. Referencia: 33.",
+          "latency_ms": 3307.065725326538,
+          "queue_wait_ms": 550.55126953125,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 33,
+            "day": "2027-02-01",
+            "start": "09:15",
+            "status": "cancelled",
+            "version": 3
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 11,
+          "user": "Quiero una nueva cita para Limpieza dental ficticia con Odontologo ficticio 1 el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+          "latency_ms": 20000.73552131653,
+          "queue_wait_ms": 580.19921875,
+          "provider_metrics": {
+            "elapsed_ms": 8078.487999999896,
+            "load_ms": 4115.6311,
+            "generation_ms": 471.462,
+            "tokens_per_second": 65.75291327827057
+          },
+          "usage": {
+            "input_tokens": 1380,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 11,
+          "user": "Quiero una nueva cita para Sesion tatuaje ficticia con Tatuador ficticio 1 el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 14:15. El horario se revalida al confirmar.",
+          "latency_ms": 20660.722494125366,
+          "queue_wait_ms": 9489.220458984375,
+          "provider_metrics": {
+            "elapsed_ms": 8338.332399999723,
+            "load_ms": 5389.1365,
+            "generation_ms": 449.878,
+            "tokens_per_second": 68.90757049689027
+          },
+          "usage": {
+            "input_tokens": 994,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 12,
+          "user": "Elijo el horario 9:15 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Limpieza dental ficticia con Odontologo ficticio 1 para 2027-01-16 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 20825.056552886963,
+          "queue_wait_ms": 650.530029296875,
+          "provider_metrics": {
+            "elapsed_ms": 8377.003999999724,
+            "load_ms": 4100.8801,
+            "generation_ms": 611.584,
+            "tokens_per_second": 65.40393470071159
+          },
+          "usage": {
+            "input_tokens": 1459,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 12,
+          "user": "Elijo el horario 9:15 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Sesion tatuaje ficticia con Tatuador ficticio 1 para 2027-01-16 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 21502.864360809326,
+          "queue_wait_ms": 9919.439208984375,
+          "provider_metrics": {
+            "elapsed_ms": 8371.629600000568,
+            "load_ms": 5127.7771,
+            "generation_ms": 595.076,
+            "tokens_per_second": 67.21830488878732
+          },
+          "usage": {
+            "input_tokens": 1080,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 13,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:15. Referencia: 82.",
+          "latency_ms": 2733.835458755493,
+          "queue_wait_ms": 548.167724609375,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 82,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 13,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:15. Referencia: 34.",
+          "latency_ms": 3321.6116428375244,
+          "queue_wait_ms": 964.153564453125,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 34,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 14,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:15. Referencia: 82.",
+          "latency_ms": 1344.0947532653809,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 82,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 14,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:15. Referencia: 34.",
+          "latency_ms": 1993.955373764038,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 34,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 15,
+          "user": "Quiero cancelar cita #82",
+          "reply": "Solicitud de cancelacion para cita #82 del 2027-01-16 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 20429.07190322876,
+          "queue_wait_ms": 653.3349609375,
+          "provider_metrics": {
+            "elapsed_ms": 8328.599999999627,
+            "load_ms": 4679.7966,
+            "generation_ms": 261.685999,
+            "tokens_per_second": 61.14197955237185
+          },
+          "usage": {
+            "input_tokens": 1359,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 15,
+          "user": "Quiero cancelar cita #34",
+          "reply": "Solicitud de cancelacion para cita #34 del 2027-01-16 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 21133.06212425232,
+          "queue_wait_ms": 9883.623046875,
+          "provider_metrics": {
+            "elapsed_ms": 8318.091000000015,
+            "load_ms": 5585.7501,
+            "generation_ms": 223.989,
+            "tokens_per_second": 71.43207925389193
+          },
+          "usage": {
+            "input_tokens": 973,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 16,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-01-16 a las 09:15. Referencia: 82.",
+          "latency_ms": 2725.8901596069336,
+          "queue_wait_ms": 597.20263671875,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 82,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "cancelled",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 16,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-01-16 a las 09:15. Referencia: 34.",
+          "latency_ms": 3303.875684738159,
+          "queue_wait_ms": 966.671630859375,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 34,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "cancelled",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        }
+      ],
+      "worker_rounds": [
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 772,
+              "started_epoch_ms": 1795919290340.291,
+              "completed_epoch_ms": 1795919296460.3838,
+              "duration_ms": 6120.092868804932
+            },
+            {
+              "job_id": 773,
+              "started_epoch_ms": 1795919296461.855,
+              "completed_epoch_ms": 1795919304614.831,
+              "duration_ms": 8152.976036071777
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 774,
+              "started_epoch_ms": 1795919307817.88,
+              "completed_epoch_ms": 1795919314251.649,
+              "duration_ms": 6433.770179748535
+            },
+            {
+              "job_id": 775,
+              "started_epoch_ms": 1795919314252.877,
+              "completed_epoch_ms": 1795919323215.7112,
+              "duration_ms": 8962.834119796753
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 776,
+              "started_epoch_ms": 1795919328019.472,
+              "completed_epoch_ms": 1795919336064.525,
+              "duration_ms": 8045.054197311401
+            },
+            {
+              "job_id": 777,
+              "started_epoch_ms": 1795919336065.9968,
+              "completed_epoch_ms": 1795919344657.177,
+              "duration_ms": 8591.18103981018
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 778,
+              "started_epoch_ms": 1795919347727.288,
+              "completed_epoch_ms": 1795919355596.395,
+              "duration_ms": 7869.107961654663
+            },
+            {
+              "job_id": 779,
+              "started_epoch_ms": 1795919355598.1318,
+              "completed_epoch_ms": 1795919364902.864,
+              "duration_ms": 9304.733037948608
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 780,
+              "started_epoch_ms": 1795919367880.658,
+              "completed_epoch_ms": 1795919375860.453,
+              "duration_ms": 7979.794979095459
+            },
+            {
+              "job_id": 781,
+              "started_epoch_ms": 1795919375861.7761,
+              "completed_epoch_ms": 1795919385663.1611,
+              "duration_ms": 9801.384925842285
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 782,
+              "started_epoch_ms": 1795919388781.0928,
+              "completed_epoch_ms": 1795919389250.2551,
+              "duration_ms": 469.1622257232666
+            },
+            {
+              "job_id": 783,
+              "started_epoch_ms": 1795919389251.16,
+              "completed_epoch_ms": 1795919389636.328,
+              "duration_ms": 385.16807556152344
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 784,
+              "started_epoch_ms": 1795919395515.784,
+              "completed_epoch_ms": 1795919403997.388,
+              "duration_ms": 8481.605052947998
+            },
+            {
+              "job_id": 785,
+              "started_epoch_ms": 1795919403998.877,
+              "completed_epoch_ms": 1795919414965.978,
+              "duration_ms": 10967.100858688354
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 786,
+              "started_epoch_ms": 1795919418220.7798,
+              "completed_epoch_ms": 1795919418626.991,
+              "duration_ms": 406.21113777160645
+            },
+            {
+              "job_id": 787,
+              "started_epoch_ms": 1795919418628.205,
+              "completed_epoch_ms": 1795919419033.319,
+              "duration_ms": 405.11393547058105
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 788,
+              "started_epoch_ms": 1795919422088.916,
+              "completed_epoch_ms": 1795919430035.688,
+              "duration_ms": 7946.773052215576
+            },
+            {
+              "job_id": 789,
+              "started_epoch_ms": 1795919430037.035,
+              "completed_epoch_ms": 1795919439735.891,
+              "duration_ms": 9698.856115341187
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 790,
+              "started_epoch_ms": 1795919442542.1729,
+              "completed_epoch_ms": 1795919442969.876,
+              "duration_ms": 427.7040958404541
+            },
+            {
+              "job_id": 791,
+              "started_epoch_ms": 1795919442971.022,
+              "completed_epoch_ms": 1795919443316.4622,
+              "duration_ms": 345.440149307251
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 792,
+              "started_epoch_ms": 1795919446317.966,
+              "completed_epoch_ms": 1795919455235.1611,
+              "duration_ms": 8917.196035385132
+            },
+            {
+              "job_id": 793,
+              "started_epoch_ms": 1795919455236.5469,
+              "completed_epoch_ms": 1795919464425.308,
+              "duration_ms": 9188.760995864868
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 794,
+              "started_epoch_ms": 1795919467404.5042,
+              "completed_epoch_ms": 1795919476691.515,
+              "duration_ms": 9287.010908126831
+            },
+            {
+              "job_id": 795,
+              "started_epoch_ms": 1795919476692.7458,
+              "completed_epoch_ms": 1795919485995.851,
+              "duration_ms": 9303.105115890503
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 796,
+              "started_epoch_ms": 1795919489025.779,
+              "completed_epoch_ms": 1795919489441.153,
+              "duration_ms": 415.3740406036377
+            },
+            {
+              "job_id": 797,
+              "started_epoch_ms": 1795919489442.302,
+              "completed_epoch_ms": 1795919489823.954,
+              "duration_ms": 381.6521167755127
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 798,
+              "started_epoch_ms": 1795919495571.571,
+              "completed_epoch_ms": 1795919504800.844,
+              "duration_ms": 9229.272842407227
+            },
+            {
+              "job_id": 799,
+              "started_epoch_ms": 1795919504802.257,
+              "completed_epoch_ms": 1795919513978.011,
+              "duration_ms": 9175.753831863403
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 2,
+          "duration_ms": [
+            {
+              "job_id": 800,
+              "started_epoch_ms": 1795919517042.4868,
+              "completed_epoch_ms": 1795919517421.259,
+              "duration_ms": 378.7720203399658
+            },
+            {
+              "job_id": 801,
+              "started_epoch_ms": 1795919517422.19,
+              "completed_epoch_ms": 1795919517797.2432,
+              "duration_ms": 375.05316734313965
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        }
+      ],
+      "state": "passed",
+      "offline_pause": {
+        "seconds": 2,
+        "queued_messages": 2,
+        "worker_not_started": true
+      },
+      "finished": 1795919518.9523542,
+      "p50_ms": 19190.78230857849,
+      "p95_ms": 21502.864360809326,
+      "p99_ms": 22212.650775909424,
+      "slo_passed": true
+    },
+    {
+      "clients": 3,
+      "run": "nq-20261128-212558-3-84f848",
+      "started": 1795919520.5641165,
+      "turns": [
+        {
+          "host": "dental",
+          "stage": 0,
+          "user": "Buenas tardes",
+          "reply": "Hola, soy Lucia. ¿En que puedo ayudarte?",
+          "latency_ms": 24387.810707092285,
+          "queue_wait_ms": 697.536865234375,
+          "provider_metrics": {
+            "elapsed_ms": 6543.264499999583,
+            "load_ms": 4306.4673,
+            "generation_ms": 151.781,
+            "tokens_per_second": 72.47283915641616
+          },
+          "usage": {
+            "input_tokens": 818,
+            "output_tokens": 11
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 0,
+          "user": "Buenas tardes",
+          "reply": "Hola. ¿En qué puedo ayudarte?",
+          "latency_ms": 25043.227434158325,
+          "queue_wait_ms": 15782.072998046875,
+          "provider_metrics": {
+            "elapsed_ms": 6383.911299999803,
+            "load_ms": 5080.8579,
+            "generation_ms": 139.757,
+            "tokens_per_second": 78.70804324649212
+          },
+          "usage": {
+            "input_tokens": 434,
+            "output_tokens": 11
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 0,
+          "user": "Buenas tardes",
+          "reply": "Hola. ¿En qué puedo ayudarte?",
+          "latency_ms": 25706.34126663208,
+          "queue_wait_ms": 7922.3017578125,
+          "provider_metrics": {
+            "elapsed_ms": 7127.032100000419,
+            "load_ms": 5640.955,
+            "generation_ms": 145.382,
+            "tokens_per_second": 75.66273678997399
+          },
+          "usage": {
+            "input_tokens": 526,
+            "output_tokens": 11
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 1,
+          "user": "Existe un programa de puntos para clientes frecuentes",
+          "reply": "No dispongo de una fuente verificada. Consulta a recepcion humana.",
+          "latency_ms": 25188.169717788696,
+          "queue_wait_ms": 6918.028076171875,
+          "provider_metrics": {
+            "elapsed_ms": 8389.618699999526,
+            "load_ms": 5727.5134,
+            "generation_ms": 311.326,
+            "tokens_per_second": 70.66547606046396
+          },
+          "usage": {
+            "input_tokens": 901,
+            "output_tokens": 22
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 1,
+          "user": "Existe un programa de puntos para clientes frecuentes",
+          "reply": "No dispongo de una fuente verificada. Consulta a recepcion humana.",
+          "latency_ms": 25847.98240661621,
+          "queue_wait_ms": 527.120849609375,
+          "provider_metrics": {
+            "elapsed_ms": 5669.487900000066,
+            "load_ms": 4098.5121,
+            "generation_ms": 310.575,
+            "tokens_per_second": 70.83635192787571
+          },
+          "usage": {
+            "input_tokens": 514,
+            "output_tokens": 22
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 1,
+          "user": "Existe un programa de puntos para clientes frecuentes",
+          "reply": "No dispongo de una fuente verificada. Consulta a recepcion humana.",
+          "latency_ms": 26565.245389938354,
+          "queue_wait_ms": 16051.63818359375,
+          "provider_metrics": {
+            "elapsed_ms": 6888.10869999975,
+            "load_ms": 5063.5955,
+            "generation_ms": 332.594,
+            "tokens_per_second": 66.14671341034415
+          },
+          "usage": {
+            "input_tokens": 606,
+            "output_tokens": 22
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 2,
+          "user": "Quiero Limpieza dental ficticia con Odontologo ficticio 1 el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+          "latency_ms": 26820.13249397278,
+          "queue_wait_ms": 8426.470458984375,
+          "provider_metrics": {
+            "elapsed_ms": 8110.415400000289,
+            "load_ms": 5101.6475,
+            "generation_ms": 483.863,
+            "tokens_per_second": 64.06772164848314
+          },
+          "usage": {
+            "input_tokens": 1010,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 2,
+          "user": "Quiero Sesion tatuaje ficticia con Tatuador ficticio 1 el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 14:15. El horario se revalida al confirmar.",
+          "latency_ms": 27556.909322738647,
+          "queue_wait_ms": 17467.966552734375,
+          "provider_metrics": {
+            "elapsed_ms": 6931.011999999173,
+            "load_ms": 4947.1733,
+            "generation_ms": 430.787,
+            "tokens_per_second": 71.96131730994668
+          },
+          "usage": {
+            "input_tokens": 622,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 2,
+          "user": "Quiero Corte personalizado ficticio con Elena Profesional el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:10, 09:25, 09:40, 09:55, 10:10, 10:25, 10:40, 10:55, 11:10, 11:25, 11:40, 11:55. El horario se revalida al confirmar.",
+          "latency_ms": 28278.226852416992,
+          "queue_wait_ms": 547.319580078125,
+          "provider_metrics": {
+            "elapsed_ms": 6963.05700000003,
+            "load_ms": 4694.6995,
+            "generation_ms": 454.673,
+            "tokens_per_second": 68.1808684483134
+          },
+          "usage": {
+            "input_tokens": 710,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 3,
+          "user": "Mejor el 25/01/2027 sin cambiar el profesional",
+          "reply": "Horarios disponibles el 2027-01-25: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+          "latency_ms": 28243.329763412476,
+          "queue_wait_ms": 7984.227783203125,
+          "provider_metrics": {
+            "elapsed_ms": 8305.690300000831,
+            "load_ms": 4986.2585,
+            "generation_ms": 487.201,
+            "tokens_per_second": 63.62876923487431
+          },
+          "usage": {
+            "input_tokens": 1150,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 3,
+          "user": "Mejor el 25/01/2027 sin cambiar el profesional",
+          "reply": "Horarios disponibles el 2027-01-25: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 14:15. El horario se revalida al confirmar.",
+          "latency_ms": 29146.1124420166,
+          "queue_wait_ms": 580.06494140625,
+          "provider_metrics": {
+            "elapsed_ms": 6489.990299999714,
+            "load_ms": 4166.274,
+            "generation_ms": 464.378,
+            "tokens_per_second": 66.75596173806683
+          },
+          "usage": {
+            "input_tokens": 762,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 3,
+          "user": "Mejor el 25/01/2027 sin cambiar el profesional",
+          "reply": "Horarios disponibles el 2027-01-25: 09:10, 09:25, 09:40, 09:55, 10:10, 10:25, 10:40, 10:55, 11:10, 11:25, 11:40, 11:55. El horario se revalida al confirmar.",
+          "latency_ms": 29854.05707359314,
+          "queue_wait_ms": 17142.64306640625,
+          "provider_metrics": {
+            "elapsed_ms": 8771.891999999993,
+            "load_ms": 6071.4935,
+            "generation_ms": 471.336,
+            "tokens_per_second": 65.77049069029313
+          },
+          "usage": {
+            "input_tokens": 850,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 4,
+          "user": "Elijo el horario 9:15 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Limpieza dental ficticia con Odontologo ficticio 1 para 2027-01-25 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 29787.265300750732,
+          "queue_wait_ms": 17571.907958984375,
+          "provider_metrics": {
+            "elapsed_ms": 9811.408099999651,
+            "load_ms": 5855.1999,
+            "generation_ms": 611.77,
+            "tokens_per_second": 65.38404956110956
+          },
+          "usage": {
+            "input_tokens": 1328,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 4,
+          "user": "Elijo el horario 9:15 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Sesion tatuaje ficticia con Tatuador ficticio 1 para 2027-01-25 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 30487.217664718628,
+          "queue_wait_ms": 8708.115234375,
+          "provider_metrics": {
+            "elapsed_ms": 7901.858800000511,
+            "load_ms": 4965.9641,
+            "generation_ms": 579.419,
+            "tokens_per_second": 69.03467093761164
+          },
+          "usage": {
+            "input_tokens": 940,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 4,
+          "user": "Elijo el horario 9:10 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Corte personalizado ficticio con Elena Profesional para 2027-01-25 a las 09:10. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 31188.065767288208,
+          "queue_wait_ms": 567.622802734375,
+          "provider_metrics": {
+            "elapsed_ms": 7178.496899999678,
+            "load_ms": 4061.5519,
+            "generation_ms": 600.228,
+            "tokens_per_second": 66.64134295634325
+          },
+          "usage": {
+            "input_tokens": 1028,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 5,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:15. Referencia: 83.",
+          "latency_ms": 3461.602210998535,
+          "queue_wait_ms": 588.607666015625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 83,
+            "day": "2027-01-25",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 5,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:15. Referencia: 35.",
+          "latency_ms": 3984.626054763794,
+          "queue_wait_ms": 1121.38134765625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 35,
+            "day": "2027-01-25",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 5,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:10. Referencia: 27.",
+          "latency_ms": 4612.747430801392,
+          "queue_wait_ms": 1580.76806640625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 27,
+            "day": "2027-01-25",
+            "start": "09:10",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 6,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:15. Referencia: 83.",
+          "latency_ms": 1310.673475265503,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 83,
+            "day": "2027-01-25",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 6,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:15. Referencia: 35.",
+          "latency_ms": 1883.2781314849854,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 35,
+            "day": "2027-01-25",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 6,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-25 a las 09:10. Referencia: 27.",
+          "latency_ms": 2455.052137374878,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 27,
+            "day": "2027-01-25",
+            "start": "09:10",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 7,
+          "user": "Quiero reprogramar cita #83 al 2027-02-01 a las 09:15",
+          "reply": "Solicitud de reprogramacion para cita #83 al 2027-02-01 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 30055.830717086792,
+          "queue_wait_ms": 18251.311279296875,
+          "provider_metrics": {
+            "elapsed_ms": 9345.715000000782,
+            "load_ms": 4961.6229,
+            "generation_ms": 587.127,
+            "tokens_per_second": 63.01873359596817
+          },
+          "usage": {
+            "input_tokens": 1474,
+            "output_tokens": 37
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 7,
+          "user": "Quiero reprogramar cita #35 al 2027-02-01 a las 09:15",
+          "reply": "Solicitud de reprogramacion para cita #35 al 2027-02-01 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 30758.36682319641,
+          "queue_wait_ms": 9244.024169921875,
+          "provider_metrics": {
+            "elapsed_ms": 8012.400100000203,
+            "load_ms": 4767.2993,
+            "generation_ms": 550.98,
+            "tokens_per_second": 67.1530727068133
+          },
+          "usage": {
+            "input_tokens": 1085,
+            "output_tokens": 37
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 7,
+          "user": "Quiero reprogramar cita #27 al 2027-02-01 a las 09:10",
+          "reply": "Solicitud de reprogramacion para cita #27 al 2027-02-01 a las 09:10. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 31478.62696647644,
+          "queue_wait_ms": 592.876708984375,
+          "provider_metrics": {
+            "elapsed_ms": 7674.502000000328,
+            "load_ms": 4180.4677,
+            "generation_ms": 580.673,
+            "tokens_per_second": 63.71916724214834
+          },
+          "usage": {
+            "input_tokens": 1167,
+            "output_tokens": 37
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 8,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-02-01 a las 09:15. Referencia: 83.",
+          "latency_ms": 3255.3443908691406,
+          "queue_wait_ms": 999.4833984375,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 83,
+            "day": "2027-02-01",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 8,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-02-01 a las 09:15. Referencia: 35.",
+          "latency_ms": 3786.372661590576,
+          "queue_wait_ms": 578.258056640625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 35,
+            "day": "2027-02-01",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 8,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-02-01 a las 09:10. Referencia: 27.",
+          "latency_ms": 4380.761623382568,
+          "queue_wait_ms": 1406.03369140625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 27,
+            "day": "2027-02-01",
+            "start": "09:10",
+            "status": "confirmed",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 9,
+          "user": "Quiero cancelar cita #83",
+          "reply": "Solicitud de cancelacion para cita #83 del 2027-02-01 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 29112.00523376465,
+          "queue_wait_ms": 588.201904296875,
+          "provider_metrics": {
+            "elapsed_ms": 8039.487199999392,
+            "load_ms": 4117.1416,
+            "generation_ms": 236.044,
+            "tokens_per_second": 67.78397247970717
+          },
+          "usage": {
+            "input_tokens": 1447,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 9,
+          "user": "Quiero cancelar cita #35",
+          "reply": "Solicitud de cancelacion para cita #35 del 2027-02-01 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 29806.535005569458,
+          "queue_wait_ms": 9521.484375,
+          "provider_metrics": {
+            "elapsed_ms": 8293.945299999788,
+            "load_ms": 5389.6451,
+            "generation_ms": 231.04,
+            "tokens_per_second": 69.25207756232687
+          },
+          "usage": {
+            "input_tokens": 1060,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 9,
+          "user": "Quiero cancelar cita #27",
+          "reply": "Solicitud de cancelacion para cita #27 del 2027-02-01 a las 09:10. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 30555.995225906372,
+          "queue_wait_ms": 18634.196533203125,
+          "provider_metrics": {
+            "elapsed_ms": 8301.92109999992,
+            "load_ms": 5204.683,
+            "generation_ms": 255.076,
+            "tokens_per_second": 62.72640311122959
+          },
+          "usage": {
+            "input_tokens": 1150,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 10,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-02-01 a las 09:15. Referencia: 83.",
+          "latency_ms": 3156.7842960357666,
+          "queue_wait_ms": 606.927734375,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 83,
+            "day": "2027-02-01",
+            "start": "09:15",
+            "status": "cancelled",
+            "version": 3
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 10,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-02-01 a las 09:15. Referencia: 35.",
+          "latency_ms": 3765.3772830963135,
+          "queue_wait_ms": 1032.932373046875,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 35,
+            "day": "2027-02-01",
+            "start": "09:15",
+            "status": "cancelled",
+            "version": 3
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 10,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-02-01 a las 09:10. Referencia: 27.",
+          "latency_ms": 4348.210096359253,
+          "queue_wait_ms": 1383.310791015625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 27,
+            "day": "2027-02-01",
+            "start": "09:10",
+            "status": "cancelled",
+            "version": 3
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 11,
+          "user": "Quiero una nueva cita para Limpieza dental ficticia con Odontologo ficticio 1 el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 12:00. El horario se revalida al confirmar.",
+          "latency_ms": 30492.347717285156,
+          "queue_wait_ms": 18620.93994140625,
+          "provider_metrics": {
+            "elapsed_ms": 9489.840700000525,
+            "load_ms": 5519.2591,
+            "generation_ms": 470.851,
+            "tokens_per_second": 65.83823757409456
+          },
+          "usage": {
+            "input_tokens": 1382,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 11,
+          "user": "Quiero una nueva cita para Sesion tatuaje ficticia con Tatuador ficticio 1 el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 14:15. El horario se revalida al confirmar.",
+          "latency_ms": 31145.246028900146,
+          "queue_wait_ms": 8663.19482421875,
+          "provider_metrics": {
+            "elapsed_ms": 9023.974900000729,
+            "load_ms": 6080.8089,
+            "generation_ms": 444.801,
+            "tokens_per_second": 69.6940879179678
+          },
+          "usage": {
+            "input_tokens": 990,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 11,
+          "user": "Quiero una nueva cita para Corte personalizado ficticio con Elena Profesional el 2027-01-16",
+          "reply": "Horarios disponibles el 2027-01-16: 09:10, 09:25, 09:40, 09:55, 10:10, 10:25, 10:40, 10:55, 11:10, 11:25, 11:40, 11:55. El horario se revalida al confirmar.",
+          "latency_ms": 31869.13251876831,
+          "queue_wait_ms": 576.63330078125,
+          "provider_metrics": {
+            "elapsed_ms": 7200.693299999461,
+            "load_ms": 4061.4647,
+            "generation_ms": 460.015,
+            "tokens_per_second": 67.38910687694967
+          },
+          "usage": {
+            "input_tokens": 1076,
+            "output_tokens": 31
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 12,
+          "user": "Elijo el horario 9:15 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Limpieza dental ficticia con Odontologo ficticio 1 para 2027-01-16 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 30600.42715072632,
+          "queue_wait_ms": 634.464111328125,
+          "provider_metrics": {
+            "elapsed_ms": 8405.943300000392,
+            "load_ms": 4144.6029,
+            "generation_ms": 615.979,
+            "tokens_per_second": 64.9372787059299
+          },
+          "usage": {
+            "input_tokens": 1463,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 12,
+          "user": "Elijo el horario 9:15 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Sesion tatuaje ficticia con Tatuador ficticio 1 para 2027-01-16 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 31315.985441207886,
+          "queue_wait_ms": 20008.857666015625,
+          "provider_metrics": {
+            "elapsed_ms": 8165.576999999583,
+            "load_ms": 4935.051,
+            "generation_ms": 595.907,
+            "tokens_per_second": 67.12456809535716
+          },
+          "usage": {
+            "input_tokens": 1072,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 12,
+          "user": "Elijo el horario 9:10 a.m.. Prepara mi solicitud de cita",
+          "reply": "Propuesta: Corte personalizado ficticio con Elena Profesional para 2027-01-16 a las 09:10. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 32005.11384010315,
+          "queue_wait_ms": 9985.40478515625,
+          "provider_metrics": {
+            "elapsed_ms": 9049.679600000381,
+            "load_ms": 5526.1623,
+            "generation_ms": 596.871,
+            "tokens_per_second": 67.01615591978836
+          },
+          "usage": {
+            "input_tokens": 1164,
+            "output_tokens": 40
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 13,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:15. Referencia: 84.",
+          "latency_ms": 3066.8578147888184,
+          "queue_wait_ms": 587.3388671875,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 84,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 13,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:15. Referencia: 36.",
+          "latency_ms": 3656.214714050293,
+          "queue_wait_ms": 1361.884765625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 36,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 13,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:10. Referencia: 28.",
+          "latency_ms": 4261.183261871338,
+          "queue_wait_ms": 947.28955078125,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 28,
+            "day": "2027-01-16",
+            "start": "09:10",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 14,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:15. Referencia: 84.",
+          "latency_ms": 1310.2869987487793,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 84,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 14,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:15. Referencia: 36.",
+          "latency_ms": 1874.119520187378,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 36,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 14,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta confirmada para el 2027-01-16 a las 09:10. Referencia: 28.",
+          "latency_ms": 2435.192584991455,
+          "queue_wait_ms": 0,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 28,
+            "day": "2027-01-16",
+            "start": "09:10",
+            "status": "confirmed",
+            "version": 1
+          },
+          "outbox": "simulated_sent",
+          "duplicate": true,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 15,
+          "user": "Quiero cancelar cita #84",
+          "reply": "Solicitud de cancelacion para cita #84 del 2027-01-16 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 28081.429719924927,
+          "queue_wait_ms": 17152.22705078125,
+          "provider_metrics": {
+            "elapsed_ms": 8705.05420000013,
+            "load_ms": 4968.7329,
+            "generation_ms": 259.024999,
+            "tokens_per_second": 61.77009964972532
+          },
+          "usage": {
+            "input_tokens": 1365,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 15,
+          "user": "Quiero cancelar cita #36",
+          "reply": "Solicitud de cancelacion para cita #36 del 2027-01-16 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 28790.225982666016,
+          "queue_wait_ms": 8543.686279296875,
+          "provider_metrics": {
+            "elapsed_ms": 7790.015300000086,
+            "load_ms": 5072.0089,
+            "generation_ms": 225.689,
+            "tokens_per_second": 70.89401787415426
+          },
+          "usage": {
+            "input_tokens": 975,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 15,
+          "user": "Quiero cancelar cita #28",
+          "reply": "Solicitud de cancelacion para cita #28 del 2027-01-16 a las 09:10. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+          "latency_ms": 29481.268405914307,
+          "queue_wait_ms": 634.18603515625,
+          "provider_metrics": {
+            "elapsed_ms": 7042.126900000498,
+            "load_ms": 4144.1294,
+            "generation_ms": 254.621,
+            "tokens_per_second": 62.838493290027145
+          },
+          "usage": {
+            "input_tokens": 1059,
+            "output_tokens": 16
+          },
+          "physical_booking": null,
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "dental",
+          "stage": 16,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-01-16 a las 09:15. Referencia: 84.",
+          "latency_ms": 3081.855297088623,
+          "queue_wait_ms": 1365.35888671875,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 84,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "cancelled",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "tattoo",
+          "stage": 16,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-01-16 a las 09:15. Referencia: 36.",
+          "latency_ms": 3766.066074371338,
+          "queue_wait_ms": 574.731201171875,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 36,
+            "day": "2027-01-16",
+            "start": "09:15",
+            "status": "cancelled",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        },
+        {
+          "host": "cuarta",
+          "stage": 16,
+          "user": "CONFIRMAR [CODIGO_REDACTADO]",
+          "reply": "Tu cita esta cancelada para el 2027-01-16 a las 09:10. Referencia: 28.",
+          "latency_ms": 4422.532796859741,
+          "queue_wait_ms": 974.408447265625,
+          "provider_metrics": null,
+          "usage": null,
+          "physical_booking": {
+            "id": 28,
+            "day": "2027-01-16",
+            "start": "09:10",
+            "status": "cancelled",
+            "version": 2
+          },
+          "outbox": "simulated_sent",
+          "duplicate": false,
+          "passed": true
+        }
+      ],
+      "worker_rounds": [
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 802,
+              "started_epoch_ms": 1795919525184.125,
+              "completed_epoch_ms": 1795919532434.535,
+              "duration_ms": 7250.410079956055
+            },
+            {
+              "job_id": 803,
+              "started_epoch_ms": 1795919532435.73,
+              "completed_epoch_ms": 1795919540294.289,
+              "duration_ms": 7858.560085296631
+            },
+            {
+              "job_id": 804,
+              "started_epoch_ms": 1795919540295.491,
+              "completed_epoch_ms": 1795919547389.62,
+              "duration_ms": 7094.1290855407715
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 805,
+              "started_epoch_ms": 1795919551027.7048,
+              "completed_epoch_ms": 1795919557416.993,
+              "duration_ms": 6389.289140701294
+            },
+            {
+              "job_id": 806,
+              "started_epoch_ms": 1795919557418.608,
+              "completed_epoch_ms": 1795919566557.209,
+              "duration_ms": 9138.601064682007
+            },
+            {
+              "job_id": 807,
+              "started_epoch_ms": 1795919566558.288,
+              "completed_epoch_ms": 1795919574184.105,
+              "duration_ms": 7625.816822052002
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 808,
+              "started_epoch_ms": 1795919577661.184,
+              "completed_epoch_ms": 1795919585530.116,
+              "duration_ms": 7868.932008743286
+            },
+            {
+              "job_id": 809,
+              "started_epoch_ms": 1795919585531.455,
+              "completed_epoch_ms": 1795919594580.252,
+              "duration_ms": 9048.797845840454
+            },
+            {
+              "job_id": 810,
+              "started_epoch_ms": 1795919594581.824,
+              "completed_epoch_ms": 1795919602464.101,
+              "duration_ms": 7882.277011871338
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 811,
+              "started_epoch_ms": 1795919606595.86,
+              "completed_epoch_ms": 1795919613998.1028,
+              "duration_ms": 7402.244091033936
+            },
+            {
+              "job_id": 812,
+              "started_epoch_ms": 1795919614000.0159,
+              "completed_epoch_ms": 1795919623166.7532,
+              "duration_ms": 9166.737079620361
+            },
+            {
+              "job_id": 813,
+              "started_epoch_ms": 1795919623168.232,
+              "completed_epoch_ms": 1795919632792.417,
+              "duration_ms": 9624.18508529663
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 814,
+              "started_epoch_ms": 1795919636514.7148,
+              "completed_epoch_ms": 1795919644654.0378,
+              "duration_ms": 8139.322996139526
+            },
+            {
+              "job_id": 815,
+              "started_epoch_ms": 1795919644655.205,
+              "completed_epoch_ms": 1795919653517.711,
+              "duration_ms": 8862.507104873657
+            },
+            {
+              "job_id": 816,
+              "started_epoch_ms": 1795919653518.991,
+              "completed_epoch_ms": 1795919664320.3462,
+              "duration_ms": 10801.355123519897
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 817,
+              "started_epoch_ms": 1795919667770.7131,
+              "completed_epoch_ms": 1795919668345.536,
+              "duration_ms": 574.8238563537598
+            },
+            {
+              "job_id": 818,
+              "started_epoch_ms": 1795919668346.916,
+              "completed_epoch_ms": 1795919668816.825,
+              "duration_ms": 469.9089527130127
+            },
+            {
+              "job_id": 819,
+              "started_epoch_ms": 1795919668817.864,
+              "completed_epoch_ms": 1795919669282.1409,
+              "duration_ms": 464.2770290374756
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 820,
+              "started_epoch_ms": 1795919676248.9,
+              "completed_epoch_ms": 1795919684898.456,
+              "duration_ms": 8649.556159973145
+            },
+            {
+              "job_id": 821,
+              "started_epoch_ms": 1795919684900.043,
+              "completed_epoch_ms": 1795919693905.3599,
+              "duration_ms": 9005.316972732544
+            },
+            {
+              "job_id": 822,
+              "started_epoch_ms": 1795919693907.017,
+              "completed_epoch_ms": 1795919704285.848,
+              "duration_ms": 10378.830909729004
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 823,
+              "started_epoch_ms": 1795919707987.53,
+              "completed_epoch_ms": 1795919708407.676,
+              "duration_ms": 420.14598846435547
+            },
+            {
+              "job_id": 824,
+              "started_epoch_ms": 1795919708408.749,
+              "completed_epoch_ms": 1795919708814.179,
+              "duration_ms": 405.43079376220703
+            },
+            {
+              "job_id": 825,
+              "started_epoch_ms": 1795919708815.308,
+              "completed_epoch_ms": 1795919709204.634,
+              "duration_ms": 389.326810836792
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 826,
+              "started_epoch_ms": 1795919713056.4329,
+              "completed_epoch_ms": 1795919721991.43,
+              "duration_ms": 8934.997081756592
+            },
+            {
+              "job_id": 827,
+              "started_epoch_ms": 1795919721993.323,
+              "completed_epoch_ms": 1795919731115.651,
+              "duration_ms": 9122.32780456543
+            },
+            {
+              "job_id": 828,
+              "started_epoch_ms": 1795919731117.347,
+              "completed_epoch_ms": 1795919740178.61,
+              "duration_ms": 9061.263084411621
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 829,
+              "started_epoch_ms": 1795919743876.502,
+              "completed_epoch_ms": 1795919744302.5889,
+              "duration_ms": 426.0869026184082
+            },
+            {
+              "job_id": 830,
+              "started_epoch_ms": 1795919744303.697,
+              "completed_epoch_ms": 1795919744675.167,
+              "duration_ms": 371.4709281921387
+            },
+            {
+              "job_id": 831,
+              "started_epoch_ms": 1795919744676.169,
+              "completed_epoch_ms": 1795919745056.967,
+              "duration_ms": 380.7981014251709
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 832,
+              "started_epoch_ms": 1795919748969.9932,
+              "completed_epoch_ms": 1795919757055.1099,
+              "duration_ms": 8085.116863250732
+            },
+            {
+              "job_id": 833,
+              "started_epoch_ms": 1795919757056.553,
+              "completed_epoch_ms": 1795919767012.881,
+              "duration_ms": 9956.329107284546
+            },
+            {
+              "job_id": 834,
+              "started_epoch_ms": 1795919767014.293,
+              "completed_epoch_ms": 1795919777457.0662,
+              "duration_ms": 10442.77310371399
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 835,
+              "started_epoch_ms": 1795919780954.3918,
+              "completed_epoch_ms": 1795919790348.27,
+              "duration_ms": 9393.877983093262
+            },
+            {
+              "job_id": 836,
+              "started_epoch_ms": 1795919790349.24,
+              "completed_epoch_ms": 1795919800371.552,
+              "duration_ms": 10022.311925888062
+            },
+            {
+              "job_id": 837,
+              "started_epoch_ms": 1795919800372.6858,
+              "completed_epoch_ms": 1795919809486.092,
+              "duration_ms": 9113.40618133545
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 838,
+              "started_epoch_ms": 1795919813537.7668,
+              "completed_epoch_ms": 1795919813919.322,
+              "duration_ms": 381.55508041381836
+            },
+            {
+              "job_id": 839,
+              "started_epoch_ms": 1795919813920.482,
+              "completed_epoch_ms": 1795919814333.859,
+              "duration_ms": 413.377046585083
+            },
+            {
+              "job_id": 840,
+              "started_epoch_ms": 1795919814335.0698,
+              "completed_epoch_ms": 1795919814699.535,
+              "duration_ms": 364.46499824523926
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 841,
+              "started_epoch_ms": 1795919821444.7031,
+              "completed_epoch_ms": 1795919829353.084,
+              "duration_ms": 7908.38098526001
+            },
+            {
+              "job_id": 842,
+              "started_epoch_ms": 1795919829354.2012,
+              "completed_epoch_ms": 1795919837961.2751,
+              "duration_ms": 8607.07402229309
+            },
+            {
+              "job_id": 843,
+              "started_epoch_ms": 1795919837962.7349,
+              "completed_epoch_ms": 1795919847509.9001,
+              "duration_ms": 9547.166109085083
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        },
+        {
+          "jobs": 3,
+          "duration_ms": [
+            {
+              "job_id": 844,
+              "started_epoch_ms": 1795919851164.968,
+              "completed_epoch_ms": 1795919851563.779,
+              "duration_ms": 398.81110191345215
+            },
+            {
+              "job_id": 845,
+              "started_epoch_ms": 1795919851564.647,
+              "completed_epoch_ms": 1795919851954.398,
+              "duration_ms": 389.7509574890137
+            },
+            {
+              "job_id": 846,
+              "started_epoch_ms": 1795919851955.59,
+              "completed_epoch_ms": 1795919852324.152,
+              "duration_ms": 368.5629367828369
+            }
+          ],
+          "pending": 0,
+          "context_restored": true
+        }
+      ],
+      "state": "passed",
+      "finished": 1795919854.2642932,
+      "p50_ms": 27556.909322738647,
+      "p95_ms": 31478.62696647644,
+      "p99_ms": 32005.11384010315,
+      "slo_passed": true
+    }
+  ],
+  "samples": [
+    {
+      "timestamp": 1795919158.0817106,
+      "memory_free_mb": 5388.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.31,
+      "cpu_percent": null,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919159.559335,
+      "memory_free_mb": 5371.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.31,
+      "cpu_percent": 13.63,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919169.2837825,
+      "memory_free_mb": 5178.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.31,
+      "cpu_percent": 20.93,
+      "gpu": "0, 0, 71"
+    },
+    {
+      "timestamp": 1795919179.284985,
+      "memory_free_mb": 5166.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.3,
+      "cpu_percent": 20.12,
+      "gpu": "0, 0, 71"
+    },
+    {
+      "timestamp": 1795919189.4483488,
+      "memory_free_mb": 5164.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.3,
+      "cpu_percent": 17.99,
+      "gpu": "0, 0, 71"
+    },
+    {
+      "timestamp": 1795919199.9234352,
+      "memory_free_mb": 5348.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.3,
+      "cpu_percent": 22.22,
+      "gpu": "0, 0, 71"
+    },
+    {
+      "timestamp": 1795919210.9890308,
+      "memory_free_mb": 5177.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.3,
+      "cpu_percent": 18.13,
+      "gpu": "0, 0, 70"
+    },
+    {
+      "timestamp": 1795919213.5304215,
+      "memory_free_mb": 5347.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.3,
+      "cpu_percent": 21.33,
+      "gpu": "0, 0, 70"
+    },
+    {
+      "timestamp": 1795919215.2164237,
+      "memory_free_mb": 5344.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.3,
+      "cpu_percent": 15.59,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919226.8002849,
+      "memory_free_mb": 5180.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.29,
+      "cpu_percent": 16.82,
+      "gpu": "0, 0, 71"
+    },
+    {
+      "timestamp": 1795919229.4028177,
+      "memory_free_mb": 5337.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.29,
+      "cpu_percent": 28.46,
+      "gpu": "0, 0, 70"
+    },
+    {
+      "timestamp": 1795919241.7111266,
+      "memory_free_mb": 5168.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.29,
+      "cpu_percent": 20.98,
+      "gpu": "0, 0, 71"
+    },
+    {
+      "timestamp": 1795919244.3101604,
+      "memory_free_mb": 5327.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.29,
+      "cpu_percent": 29.8,
+      "gpu": "0, 0, 70"
+    },
+    {
+      "timestamp": 1795919256.1815424,
+      "memory_free_mb": 5174.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.28,
+      "cpu_percent": 18.64,
+      "gpu": "0, 0, 70"
+    },
+    {
+      "timestamp": 1795919267.8569276,
+      "memory_free_mb": 5195.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.31,
+      "cpu_percent": 20.04,
+      "gpu": "0, 0, 72"
+    },
+    {
+      "timestamp": 1795919270.4258776,
+      "memory_free_mb": 5365.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.31,
+      "cpu_percent": 24.71,
+      "gpu": "0, 0, 70"
+    },
+    {
+      "timestamp": 1795919272.0876906,
+      "memory_free_mb": 5358.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.31,
+      "cpu_percent": 14.77,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919283.0179398,
+      "memory_free_mb": 5184.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.31,
+      "cpu_percent": 16.23,
+      "gpu": "0, 0, 72"
+    },
+    {
+      "timestamp": 1795919286.2106118,
+      "memory_free_mb": 5353.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.31,
+      "cpu_percent": 24.1,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919288.5417824,
+      "memory_free_mb": 5369.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.31,
+      "cpu_percent": 15.65,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919305.9521697,
+      "memory_free_mb": 5199.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.3,
+      "cpu_percent": 19.1,
+      "gpu": "9, 0, 68"
+    },
+    {
+      "timestamp": 1795919324.5899582,
+      "memory_free_mb": 5126.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.3,
+      "cpu_percent": 19.39,
+      "gpu": "0, 0, 71"
+    },
+    {
+      "timestamp": 1795919346.1113439,
+      "memory_free_mb": 5169.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.29,
+      "cpu_percent": 20.37,
+      "gpu": "9, 0, 70"
+    },
+    {
+      "timestamp": 1795919366.2709076,
+      "memory_free_mb": 5157.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.29,
+      "cpu_percent": 21.65,
+      "gpu": "9, 0, 71"
+    },
+    {
+      "timestamp": 1795919387.0019822,
+      "memory_free_mb": 5185.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.29,
+      "cpu_percent": 18.95,
+      "gpu": "8, 0, 71"
+    },
+    {
+      "timestamp": 1795919391.054928,
+      "memory_free_mb": 5356.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.29,
+      "cpu_percent": 24.3,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919393.5873404,
+      "memory_free_mb": 5365.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.29,
+      "cpu_percent": 21.59,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919416.3706062,
+      "memory_free_mb": 5181.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.29,
+      "cpu_percent": 19.93,
+      "gpu": "8, 0, 71"
+    },
+    {
+      "timestamp": 1795919420.3216505,
+      "memory_free_mb": 5334.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.28,
+      "cpu_percent": 23.22,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919441.123737,
+      "memory_free_mb": 5097.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 19.59,
+      "gpu": "0, 0, 71"
+    },
+    {
+      "timestamp": 1795919444.5019548,
+      "memory_free_mb": 5342.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 18.81,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919465.7535973,
+      "memory_free_mb": 5286.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 18.8,
+      "gpu": "0, 0, 70"
+    },
+    {
+      "timestamp": 1795919487.3272154,
+      "memory_free_mb": 5144.7,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 18.11,
+      "gpu": "8, 0, 69"
+    },
+    {
+      "timestamp": 1795919491.0155642,
+      "memory_free_mb": 5302.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 19.28,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919493.5729551,
+      "memory_free_mb": 5323.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 20.93,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919515.3297944,
+      "memory_free_mb": 5155.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 18.88,
+      "gpu": "9, 0, 70"
+    },
+    {
+      "timestamp": 1795919519.988481,
+      "memory_free_mb": 5331.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 19.47,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919523.1444829,
+      "memory_free_mb": 5309.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 17.07,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919549.4018712,
+      "memory_free_mb": 5296.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.26,
+      "cpu_percent": 19.21,
+      "gpu": "8, 0, 70"
+    },
+    {
+      "timestamp": 1795919576.2612422,
+      "memory_free_mb": 5320.0,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.25,
+      "cpu_percent": 19.56,
+      "gpu": "0, 1, 70"
+    },
+    {
+      "timestamp": 1795919604.609232,
+      "memory_free_mb": 5303.6,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.25,
+      "cpu_percent": 21.5,
+      "gpu": "0, 0, 70"
+    },
+    {
+      "timestamp": 1795919635.1275916,
+      "memory_free_mb": 5204.2,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.24,
+      "cpu_percent": 20.18,
+      "gpu": "0, 0, 70"
+    },
+    {
+      "timestamp": 1795919666.3888655,
+      "memory_free_mb": 5296.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 19.83,
+      "gpu": "0, 1, 71"
+    },
+    {
+      "timestamp": 1795919671.0541658,
+      "memory_free_mb": 5278.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 22.3,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919674.2686026,
+      "memory_free_mb": 5301.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 19.55,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919706.3297884,
+      "memory_free_mb": 5264.8,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.27,
+      "cpu_percent": 19.23,
+      "gpu": "0, 1, 71"
+    },
+    {
+      "timestamp": 1795919710.9716473,
+      "memory_free_mb": 5275.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.26,
+      "cpu_percent": 24.79,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919742.28887,
+      "memory_free_mb": 5278.1,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.26,
+      "cpu_percent": 19.76,
+      "gpu": "0, 1, 71"
+    },
+    {
+      "timestamp": 1795919746.8665075,
+      "memory_free_mb": 5280.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.26,
+      "cpu_percent": 20.2,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919779.4949186,
+      "memory_free_mb": 4922.5,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.25,
+      "cpu_percent": 19.64,
+      "gpu": "0, 2, 71"
+    },
+    {
+      "timestamp": 1795919811.5616233,
+      "memory_free_mb": 5285.9,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.25,
+      "cpu_percent": 18.75,
+      "gpu": "0, 0, 70"
+    },
+    {
+      "timestamp": 1795919816.4863958,
+      "memory_free_mb": 5279.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.25,
+      "cpu_percent": 16.32,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919819.5044773,
+      "memory_free_mb": 5275.4,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.25,
+      "cpu_percent": 18.03,
+      "gpu": "0, 0, 69"
+    },
+    {
+      "timestamp": 1795919849.5632374,
+      "memory_free_mb": 5172.3,
+      "memory_total_mb": 16225.2,
+      "disk_free_gb": 22.24,
+      "cpu_percent": 19.73,
+      "gpu": "9, 0, 71"
+    }
+  ],
+  "slo_p95_ms": {
+    "1": 20000,
+    "2": 40000,
+    "3": 60000
+  },
+  "resource_policy": "cold RAM3.25GiB, disk8GiB, GPU82C, CPU90% five consecutive samples; provider warm guard2.3GiB unchanged",
+  "completed": true,
+  "accepted": true
+}

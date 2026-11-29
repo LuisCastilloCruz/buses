@@ -18,7 +18,8 @@
     "dental": "42 passed",
     "tattoo": "42 passed including exact failed rescheduling assertion",
     "generic": "42 passed",
-    "stress": "running levels1/2/3",
+    "stress": "passed102turns levels1/2/3 same conditions; all original SLOs met",
     "lost_ack": "passed; one actual inference/quota and stable replay"
-  }
+  },
+  "commit": "fa8985321305845bdc5c469d56369086861bf4dd"
 }

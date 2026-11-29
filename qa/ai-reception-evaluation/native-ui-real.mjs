@@ -8,7 +8,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..');
 const chrome=process.env.AGENDA_TEST_CHROME||'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const port=19232;
 const clientName='Cliente ficticio UI '+Date.now();
-const artifacts=path.join(root,'audit/finish-local/screenshots');await fs.mkdir(artifacts,{recursive:true});
+const captureStamp=Date.now();const artifacts=path.join(root,'audit/finish-local/screenshots','native-ui-real-'+captureStamp);await fs.mkdir(artifacts,{recursive:true});console.log('ARTIFACTS '+path.relative(root,artifacts));
 const profile=path.join(root,'.native-runtime/browser-'+Date.now());
 if(os.freemem()<2400*1024**2)throw Error('RESOURCE_BLOCKED: Chrome requires headroom');
 const proc=spawn(chrome,['--headless=new','--disable-gpu','--no-first-run','--no-default-browser-check','--disable-background-networking','--remote-debugging-address=127.0.0.1','--remote-debugging-port='+port,'--user-data-dir='+profile,'about:blank'],{windowsHide:true,stdio:'ignore'});
@@ -53,6 +53,6 @@ try{
  const booking=rows.find(x=>Number(x.person_id)===Number(selected.person.id)&&Number(x.professional_id)===Number(selected.professional.id)&&x.start===selected.slot.start&&x.status==='confirmed');
  check(!!booking,'confirmed web booking appears in canonical calendar');
  await shot('52-native-ollama-confirmed');
- await fs.writeFile(path.join(root,'.native-runtime/native-web-booking.json'),JSON.stringify({booking_id:booking.id,conversation_id:await evaluate('window.lastAgent.conversation_id'),conversation_text:await evaluate("document.querySelector('#messages').innerText"),day:selected.day,person_id:selected.person.id,professional_id:selected.professional.id}));
+ await fs.writeFile(path.join(root,'.native-runtime/native-web-booking-'+captureStamp+'.json'),JSON.stringify({booking_id:booking.id,conversation_id:await evaluate('window.lastAgent.conversation_id'),conversation_text:await evaluate("document.querySelector('#messages').innerText"),day:selected.day,person_id:selected.person.id,professional_id:selected.professional.id}));
  check(errors.length===0,'no new page JavaScript exceptions');console.log('RESULT '+count+' native web real Ollama Chrome assertions');
 }catch(e){console.error(String(e));console.error('JS_ERRORS '+JSON.stringify(errors));process.exitCode=1;}finally{clearInterval(resourceTimer);if(socket){try{await command('Browser.close');}catch{}socket.close();}else proc.kill();}

@@ -1,0 +1,11 @@
+{
+  "real_chrome": true,
+  "review": "Visually inspected; fictional local accounts, no displayed credentials. No image editing. Initial skeleton captures excluded.",
+  "files": {
+    "browser-v72-conversations-1795920017288/25-loaded-dashboard-dental.png": "bc04032811370021e4a198b72ba7a824c7a2cb8eefd902dd1dccfd096734cf67",
+    "browser-v72-conversations-1795920017288/25-loaded-dashboard-tattoo.png": "edfd95d50c4faf8b3fee60c05bf67795bdd8cd57551c38bfc740028b58d21062",
+    "browser-v72-conversations-1795920017288/25-loaded-dashboard-comercio.png": "45938910139ee98778e81b8414f8928ca143f48863205ae327ce8fd10a4824ce",
+    "native-ui-real-1795920061067/51-native-ollama-proposal.png": "65b27c3c6f8fb4b121a9b4a0476440b0f8ed3c229bc6e8514c44ce81cee37626",
+    "native-ui-real-1795920061067/52-native-ollama-confirmed.png": "6a76c7184f54d6a20b1216fd14ea2fbdbab31bcdef2378c0db585ca22cdccfc7"
+  }
+}
