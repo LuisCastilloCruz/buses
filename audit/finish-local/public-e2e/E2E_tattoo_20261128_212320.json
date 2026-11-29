@@ -1,0 +1,659 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "assertions": 42,
+  "transcript": [
+    {
+      "user": "Quiero Sesion tatuaje ficticia con Tatuador ficticio 1 el 2027-01-09",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-09: 10:45, 11:00, 11:15, 11:30, 11:45, 14:15, 14:30, 14:45, 15:00, 15:15, 15:30, 15:45. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "10:45",
+            "end": "11:45"
+          },
+          {
+            "start": "11:00",
+            "end": "12:00"
+          },
+          {
+            "start": "11:15",
+            "end": "12:15"
+          },
+          {
+            "start": "11:30",
+            "end": "12:30"
+          },
+          {
+            "start": "11:45",
+            "end": "12:45"
+          },
+          {
+            "start": "14:15",
+            "end": "15:15"
+          },
+          {
+            "start": "14:30",
+            "end": "15:30"
+          },
+          {
+            "start": "14:45",
+            "end": "15:45"
+          },
+          {
+            "start": "15:00",
+            "end": "16:00"
+          },
+          {
+            "start": "15:15",
+            "end": "16:15"
+          },
+          {
+            "start": "15:30",
+            "end": "16:30"
+          },
+          {
+            "start": "15:45",
+            "end": "16:45"
+          },
+          {
+            "start": "16:00",
+            "end": "17:00"
+          },
+          {
+            "start": "16:15",
+            "end": "17:15"
+          },
+          {
+            "start": "16:30",
+            "end": "17:30"
+          },
+          {
+            "start": "16:45",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 246,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 10:45. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Sesion tatuaje ficticia con Tatuador ficticio 1 para 2027-01-09 a las 10:45. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 247,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Cuanto cuesta V6 concurrency a8e70df4917bbf9a3c8cd453",
+      "reply": {
+        "reply": "Sesion tatuaje ficticia (60 min): 100.00 PEN\nV6 concurrency a8e70df4917bbf9a3c8cd453 (30 min): precio por confirmar",
+        "outbox_id": 248,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Mejor otro profesional, aun no se cual",
+      "reply": {
+        "reply": "¿Con qué profesional prefieres atenderte?",
+        "outbox_id": 249,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Prefiero con Tatuador ficticio 1",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-09: 10:45, 11:00, 11:15, 11:30, 11:45, 14:15, 14:30, 14:45, 15:00, 15:15, 15:30, 15:45. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "10:45",
+            "end": "11:45"
+          },
+          {
+            "start": "11:00",
+            "end": "12:00"
+          },
+          {
+            "start": "11:15",
+            "end": "12:15"
+          },
+          {
+            "start": "11:30",
+            "end": "12:30"
+          },
+          {
+            "start": "11:45",
+            "end": "12:45"
+          },
+          {
+            "start": "14:15",
+            "end": "15:15"
+          },
+          {
+            "start": "14:30",
+            "end": "15:30"
+          },
+          {
+            "start": "14:45",
+            "end": "15:45"
+          },
+          {
+            "start": "15:00",
+            "end": "16:00"
+          },
+          {
+            "start": "15:15",
+            "end": "16:15"
+          },
+          {
+            "start": "15:30",
+            "end": "16:30"
+          },
+          {
+            "start": "15:45",
+            "end": "16:45"
+          },
+          {
+            "start": "16:00",
+            "end": "17:00"
+          },
+          {
+            "start": "16:15",
+            "end": "17:15"
+          },
+          {
+            "start": "16:30",
+            "end": "17:30"
+          },
+          {
+            "start": "16:45",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 250,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Mejor con Tatuador ficticio 1 sin cambiar la fecha",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-09: 10:45, 11:00, 11:15, 11:30, 11:45, 14:15, 14:30, 14:45, 15:00, 15:15, 15:30, 15:45. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "10:45",
+            "end": "11:45"
+          },
+          {
+            "start": "11:00",
+            "end": "12:00"
+          },
+          {
+            "start": "11:15",
+            "end": "12:15"
+          },
+          {
+            "start": "11:30",
+            "end": "12:30"
+          },
+          {
+            "start": "11:45",
+            "end": "12:45"
+          },
+          {
+            "start": "14:15",
+            "end": "15:15"
+          },
+          {
+            "start": "14:30",
+            "end": "15:30"
+          },
+          {
+            "start": "14:45",
+            "end": "15:45"
+          },
+          {
+            "start": "15:00",
+            "end": "16:00"
+          },
+          {
+            "start": "15:15",
+            "end": "16:15"
+          },
+          {
+            "start": "15:30",
+            "end": "16:30"
+          },
+          {
+            "start": "15:45",
+            "end": "16:45"
+          },
+          {
+            "start": "16:00",
+            "end": "17:00"
+          },
+          {
+            "start": "16:15",
+            "end": "17:15"
+          },
+          {
+            "start": "16:30",
+            "end": "17:30"
+          },
+          {
+            "start": "16:45",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 251,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Que horarios disponibles puedo revisar",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-09: 10:45, 11:00, 11:15, 11:30, 11:45, 14:15, 14:30, 14:45, 15:00, 15:15, 15:30, 15:45. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "10:45",
+            "end": "11:45"
+          },
+          {
+            "start": "11:00",
+            "end": "12:00"
+          },
+          {
+            "start": "11:15",
+            "end": "12:15"
+          },
+          {
+            "start": "11:30",
+            "end": "12:30"
+          },
+          {
+            "start": "11:45",
+            "end": "12:45"
+          },
+          {
+            "start": "14:15",
+            "end": "15:15"
+          },
+          {
+            "start": "14:30",
+            "end": "15:30"
+          },
+          {
+            "start": "14:45",
+            "end": "15:45"
+          },
+          {
+            "start": "15:00",
+            "end": "16:00"
+          },
+          {
+            "start": "15:15",
+            "end": "16:15"
+          },
+          {
+            "start": "15:30",
+            "end": "16:30"
+          },
+          {
+            "start": "15:45",
+            "end": "16:45"
+          },
+          {
+            "start": "16:00",
+            "end": "17:00"
+          },
+          {
+            "start": "16:15",
+            "end": "17:15"
+          },
+          {
+            "start": "16:30",
+            "end": "17:30"
+          },
+          {
+            "start": "16:45",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 252,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 10:45. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Sesion tatuaje ficticia con Tatuador ficticio 1 para 2027-01-09 a las 10:45. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 253,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero cancelar mi cita",
+      "reply": {
+        "reply": "Cita #26: 2027-02-01 09:15 / cancelada\nCita #28: 2027-02-01 09:15 / cancelada\nCita #27: 2027-01-16 09:15 / cancelada\nCita #29: 2027-01-16 09:15 / cancelada\nCita #3: 2027-01-13 09:15 / cancelada\nCita #9: 2027-01-13 09:15 / cancelada\nCita #11: 2027-01-13 09:15 / cancelada\nCita #13: 2027-01-13 09:15 / cancelada\nCita #15: 2027-01-13 09:15 / cancelada\nCita #17: 2027-01-13 09:15 / cancelada",
+        "outbox_id": 254,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero una nueva cita para Sesion tatuaje ficticia con Tatuador ficticio 1 el 2027-01-09",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-09: 10:45, 11:00, 11:15, 11:30, 11:45, 14:15, 14:30, 14:45, 15:00, 15:15, 15:30, 15:45. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "10:45",
+            "end": "11:45"
+          },
+          {
+            "start": "11:00",
+            "end": "12:00"
+          },
+          {
+            "start": "11:15",
+            "end": "12:15"
+          },
+          {
+            "start": "11:30",
+            "end": "12:30"
+          },
+          {
+            "start": "11:45",
+            "end": "12:45"
+          },
+          {
+            "start": "14:15",
+            "end": "15:15"
+          },
+          {
+            "start": "14:30",
+            "end": "15:30"
+          },
+          {
+            "start": "14:45",
+            "end": "15:45"
+          },
+          {
+            "start": "15:00",
+            "end": "16:00"
+          },
+          {
+            "start": "15:15",
+            "end": "16:15"
+          },
+          {
+            "start": "15:30",
+            "end": "16:30"
+          },
+          {
+            "start": "15:45",
+            "end": "16:45"
+          },
+          {
+            "start": "16:00",
+            "end": "17:00"
+          },
+          {
+            "start": "16:15",
+            "end": "17:15"
+          },
+          {
+            "start": "16:30",
+            "end": "17:30"
+          },
+          {
+            "start": "16:45",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 255,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 10:45. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Sesion tatuaje ficticia con Tatuador ficticio 1 para 2027-01-09 a las 10:45. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 256,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta confirmada para el 2027-01-09 a las 10:45. Referencia: 31.",
+        "booking": {
+          "id": 31,
+          "business_id": 1,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-09",
+          "start": "10:45",
+          "end": "11:45",
+          "duration_minutes": 60,
+          "buffer_minutes": 15,
+          "status": "confirmed",
+          "version": 1,
+          "created_at": "2026-11-28 21:22:39",
+          "updated_at": "2026-11-28 21:22:39",
+          "origin": "assisted"
+        },
+        "outbox_id": 257,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero reprogramar cita #31 al 2027-01-11 a las 09:15",
+      "reply": {
+        "reply": "Solicitud de reprogramacion para cita #31 al 2027-01-11 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 258,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta confirmada para el 2027-01-11 a las 09:15. Referencia: 31.",
+        "booking": {
+          "id": 31,
+          "business_id": 1,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-11",
+          "start": "09:15",
+          "end": "10:15",
+          "duration_minutes": 60,
+          "buffer_minutes": 15,
+          "status": "confirmed",
+          "version": 2,
+          "created_at": "2026-11-28 21:22:39",
+          "updated_at": "2026-11-28 21:22:49",
+          "origin": "assisted"
+        },
+        "outbox_id": 259,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero cancelar cita #31",
+      "reply": {
+        "reply": "Solicitud de cancelacion para cita #31 del 2027-01-11 a las 09:15. Requiere confirmacion explicita; aun no se ha modificado. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 260,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta cancelada para el 2027-01-11 a las 09:15. Referencia: 31.",
+        "booking": {
+          "id": 31,
+          "business_id": 1,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-11",
+          "start": "09:15",
+          "end": "10:15",
+          "duration_minutes": 60,
+          "buffer_minutes": 15,
+          "status": "cancelled",
+          "version": 3,
+          "created_at": "2026-11-28 21:22:39",
+          "updated_at": "2026-11-28 21:23:00",
+          "origin": "assisted"
+        },
+        "outbox_id": 261,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Quiero una nueva cita para Sesion tatuaje ficticia con Tatuador ficticio 1 el 2027-01-13",
+      "reply": {
+        "reply": "Horarios disponibles el 2027-01-13: 09:15, 09:30, 09:45, 10:00, 10:15, 10:30, 10:45, 11:00, 11:15, 11:30, 11:45, 14:15. El horario se revalida al confirmar.",
+        "slots": [
+          {
+            "start": "09:15",
+            "end": "10:15"
+          },
+          {
+            "start": "09:30",
+            "end": "10:30"
+          },
+          {
+            "start": "09:45",
+            "end": "10:45"
+          },
+          {
+            "start": "10:00",
+            "end": "11:00"
+          },
+          {
+            "start": "10:15",
+            "end": "11:15"
+          },
+          {
+            "start": "10:30",
+            "end": "11:30"
+          },
+          {
+            "start": "10:45",
+            "end": "11:45"
+          },
+          {
+            "start": "11:00",
+            "end": "12:00"
+          },
+          {
+            "start": "11:15",
+            "end": "12:15"
+          },
+          {
+            "start": "11:30",
+            "end": "12:30"
+          },
+          {
+            "start": "11:45",
+            "end": "12:45"
+          },
+          {
+            "start": "14:15",
+            "end": "15:15"
+          },
+          {
+            "start": "14:30",
+            "end": "15:30"
+          },
+          {
+            "start": "14:45",
+            "end": "15:45"
+          },
+          {
+            "start": "15:00",
+            "end": "16:00"
+          },
+          {
+            "start": "15:15",
+            "end": "16:15"
+          },
+          {
+            "start": "15:30",
+            "end": "16:30"
+          },
+          {
+            "start": "15:45",
+            "end": "16:45"
+          },
+          {
+            "start": "16:00",
+            "end": "17:00"
+          },
+          {
+            "start": "16:15",
+            "end": "17:15"
+          },
+          {
+            "start": "16:30",
+            "end": "17:30"
+          },
+          {
+            "start": "16:45",
+            "end": "17:45"
+          }
+        ],
+        "outbox_id": 262,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "Elijo el horario 09:15. Prepara mi solicitud de cita",
+      "reply": {
+        "reply": "Propuesta: Sesion tatuaje ficticia con Tatuador ficticio 1 para 2027-01-13 a las 09:15. Aun no esta reservada. Confirma explicitamente para guardarla. Responde exactamente CONFIRMAR [CODIGO_REDACTADO] antes de 5 minutos.",
+        "outbox_id": 263,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "si",
+      "reply": {
+        "reply": "Para confirmar esta solicitud, responde exactamente CONFIRMAR [CODIGO_REDACTADO]. Todavia no se ha realizado una nueva operacion.",
+        "outbox_id": 264,
+        "state": "completed"
+      }
+    },
+    {
+      "user": "CONFIRMAR [CODIGO_REDACTADO]",
+      "reply": {
+        "reply": "Tu cita esta confirmada para el 2027-01-13 a las 09:15. Referencia: 32.",
+        "booking": {
+          "id": 32,
+          "business_id": 1,
+          "professional_id": 1,
+          "service_id": 1,
+          "person_id": 1,
+          "client_name": "Clientes - Varios",
+          "day": "2027-01-13",
+          "start": "09:15",
+          "end": "10:15",
+          "duration_minutes": 60,
+          "buffer_minutes": 15,
+          "status": "confirmed",
+          "version": 1,
+          "created_at": "2026-11-28 21:23:19",
+          "updated_at": "2026-11-28 21:23:19",
+          "origin": "assisted"
+        },
+        "outbox_id": 265,
+        "state": "completed"
+      }
+    }
+  ]
+}

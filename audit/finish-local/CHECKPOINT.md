@@ -69,3 +69,7 @@ Preparado para despues:argument-expectations.mjs ytest6/6, AUN NO importado en f
 44919 terminado exit0:I conocido500/500,50/50por giro;MySQL13329 reanudado. Sampler42735 termino290muestras,min3304MiB,CPU32,15%. clinical-native-mysql12/12 ypresentacion6/6 ejecutados;14tests evaluador/fixture/resume y1000veredictosanteriorescompatibles. Helperargument-expectations integrado enfinish-conversations yfingerprint; masterquality ahora usaJ ywrapperoffline,timeoutpadre7500s para permitirfinally. CIregistrada.
 
 Sesion79159 activa:master e2e real enDental/Tattoo/cuarta,despues native-conversations1/2/3 enmismascondiciones. NO cambiar producto ni hacerbackup/inferencia paralela. Trasaprobar,sellarJ ypublicarsu selloANTES deejecutarlo. Restan nuevaindependienteJ,regresionesHTTP/Chrome pertinentes,respaldofinal5DB/Git,reportesCI. Jnoha sidoejecutada.
+
+
+## 2026-11-28: native rescheduling selection regression
+Dental passed 42 checks; Tattoo passed 25 then offered availability instead of preparing the requested reschedule. Load did not start. Original evidence retained in E2E_tattoo_20261128_211428.json. New 7-check regression failed 3 checks before correction and passes after restricting complete explicit changes to their draft tool. Native retest pending; J remains unexecuted. No production or external providers involved.

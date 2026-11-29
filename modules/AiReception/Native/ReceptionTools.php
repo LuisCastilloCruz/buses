@@ -19,7 +19,14 @@ final class ReceptionTools {
   $tools=[];$fields=['service'=>'service_id','professional'=>'professional_id','day'=>'day','time'=>'start'];$missing=[];
   foreach($fields as $field=>$key)if(!isset($selection[$key]))$missing[]=$field;
   if($act==='availability')$missing=array_values(array_diff($missing,['time']));
+  // A complete, explicit change has one next step: an authorized draft, never a write.
+  $changeTool=null;
+  if($booking&&$act==='change'&&!empty($state['booking_id'])){
+   if(($state['intent']??'')==='cancel')$changeTool='prepare_cancellation';
+   elseif(($state['intent']??'')==='reschedule'&&isset($selection['day'],$selection['start']))$changeTool='prepare_rescheduling';
+  }
   foreach($this->definitions() as $tool){
+   if($changeTool!==null&&$tool['name']!==$changeTool)continue;
    if($act==='availability'){
     $next=!$booking?'human_handoff':(isset($selection['service_id'],$selection['professional_id'],$selection['day'])?'availability':'clarify_selection');
     if($tool['name']!==$next)continue;

@@ -93,3 +93,7 @@ La regresion conocida posterior a I detecto que la herramienta documental, ahora
 
 ## Fixture de saludos y recursos
 El fixture de evaluacion repetia Hola despues del primer turno, a diferencia del backend nativo. Regresion3/4 antes,4/4 despues; equivalencia nativa6/6. No se cambiaron expectativas de no repetir saludos. Un intento de regresion se detuvo por recursos tras12/12turnos, sin enviar la solicitud siguiente. El wrapper de evaluacion ahora puede pausar solo MySQL13329 verificado, ejecutar fixtures que no usan base y reanudarlo en finally. Una interrupcion deliberada de su evaluador ya comprobo la reanudacion. Los umbrales de RAM permanecen intactos. No se detuvieron servicios de otras versiones.
+
+
+## Complete change exposed unrelated tools (real Tattoo E2E)
+The 21:09 run passed Dental42 and Tattoo25 checks, then selected availability for an explicit rescheduling request with booking/date/time. No false confirmation or unauthorized write occurred. The allowed tool set still exposed nine alternatives. Restrict complete explicit changes to their authorized draft tool; all existing ownership, availability, version and explicit confirmation checks remain in BookingProposals. New `change-tool-selection.php` failed3/7 before, passed7/7 after. Smoke20stages passed. Same real Tattoo E2E now42/42, Dental42/42; generic and queue repetition in progress. Original failure retained. J independent has not run.
