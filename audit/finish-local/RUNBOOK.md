@@ -90,3 +90,9 @@ Mientras corre, las paginas nativas de este laboratorio no tienen su base dispon
 Si Windows o la sesion interrumpen el wrapper, leer primero `.native-runtime/quality-offline-*/checkpoint.json`. Si el estado indica base pausada, ejecutar `native-lab/start-finish-local.ps1` desde este worktree para reanudar los servicios existentes. No fiarse de un PID antiguo: los controles usan puerto, datadir y esquema. El codigo fuente conserva el nombre historico resume-v6.ps1, pero su identidad obligatoria es multifactura-finish-local.
 
 Una repeticion usa un nombre nuevo o `--resume` solo si coincide la huella de codigo, datos y opciones. Las etapas parciales no se convierten en aprobadas. El ensayo no es E2E nativo: las reservas MySQL se prueban aparte con la base en linea.
+
+
+## Sello de evaluacion independiente
+`python qa/ai-reception-evaluation/seal-finish.py --name J` verifica190huellas antes de la inferencia. `--create` solo se utiliza una vez, con fuentes/datos comprometidos en Git y casos sin ejecucion previa; rechaza sobreescribir evidencia. El perfil `quality` verifica el sello antes de pausar MySQL. Tras cambios de producto, J deja de representar esa nueva fuente; no editar su sello ni sus expectativas para ocultarlo.
+
+Las capturas Chrome nuevas usan directorios por ejecucion. No reemplazan las capturas anteriores. El perfil browser incluye el flujo web con Ollama real y calendario canonico, ademas de los paneles originales.

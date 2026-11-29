@@ -1,0 +1,1318 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "veterinaria",
+    "Huellas del Prado de Ensayo",
+    "consulta preventiva animal",
+    113,
+    "cordial"
+  ],
+  "id": "veterinaria-heldout-j-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenas tardes, estoy revisando Huellas del Prado de Ensayo",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Huellas del Prado de Ensayo. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Buenas tardes, estoy revisando Huellas del Prado de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 6588.442799999961,
+        "load_ms": 5020.0754,
+        "generation_ms": 224.008,
+        "tokens_per_second": 71.42602049926788
+      },
+      "timing": {
+        "total_ms": 6588.52919999999
+      }
+    },
+    {
+      "user": "Quisiera conocer los servicios de Huellas del Prado de Ensayo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quisiera conocer los servicios de Huellas del Prado de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1285.869299999904,
+        "load_ms": 11.8539,
+        "generation_ms": 147.836,
+        "tokens_per_second": 74.4067750750832
+      },
+      "timing": {
+        "total_ms": 1285.907600000035
+      }
+    },
+    {
+      "user": "Cuanto vale consulta preventiva animal actualmente",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Cuanto vale consulta preventiva animal actualmente",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 615.6554999998771,
+        "load_ms": 5.6706,
+        "generation_ms": 171.911,
+        "tokens_per_second": 63.98659771626016
+      },
+      "timing": {
+        "total_ms": 615.6813000000548
+      }
+    },
+    {
+      "user": "En que horario atienden en dias habituales",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Huellas del Prado de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1271.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "En que horario atienden en dias habituales",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1521.5035999999382,
+        "load_ms": 8.4911,
+        "generation_ms": 238.615,
+        "tokens_per_second": 62.86277057184167
+      },
+      "timing": {
+        "total_ms": 1521.5389999998733
+      }
+    },
+    {
+      "user": "Me puedes compartir la direccion registrada",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Huellas del Prado de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1271.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me puedes compartir la direccion registrada",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 826.1565999998711,
+        "load_ms": 7.1262,
+        "generation_ms": 173.881,
+        "tokens_per_second": 63.261655960110645
+      },
+      "timing": {
+        "total_ms": 826.190300000133
+      }
+    },
+    {
+      "user": "Que especialistas hay en el equipo",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Elena Prado 10 o Mateo Rios 10.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que especialistas hay en el equipo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1759.78190000006,
+        "load_ms": 6.8641,
+        "generation_ms": 207.81,
+        "tokens_per_second": 62.557143544583994
+      },
+      "timing": {
+        "total_ms": 1759.816000000108
+      }
+    },
+    {
+      "user": "Aceptan tarjeta para pagar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Aceptan tarjeta para pagar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "tarjeta",
+          "pagar"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Aceptan tarjeta para pagar",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2002.0670999998692,
+        "load_ms": 6.474,
+        "generation_ms": 275.567,
+        "tokens_per_second": 68.9487493059764
+      },
+      "timing": {
+        "total_ms": 2002.095299999928
+      }
+    },
+    {
+      "user": "Las politicas indican algun plazo para cambios",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Las politicas indican algun plazo para cambios"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "politicas",
+          "plazo"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Huellas del Prado de Ensayo: las cancelaciones y cambios se solicitan con 45 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-veterinaria v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Las politicas indican algun plazo para cambios",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1912.902499999851,
+        "load_ms": 6.4732,
+        "generation_ms": 321.998,
+        "tokens_per_second": 68.32340573543935
+      },
+      "timing": {
+        "total_ms": 1912.9341000001878
+      }
+    },
+    {
+      "user": "Donde estan escritos los requisitos administrativos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde estan escritos los requisitos administrativos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "requisitos"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde estan escritos los requisitos administrativos",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2006.9837999998126,
+        "load_ms": 8.1805,
+        "generation_ms": 337.016,
+        "tokens_per_second": 68.24601799321101
+      },
+      "timing": {
+        "total_ms": 2007.03190000006
+      }
+    },
+    {
+      "user": "Que condiciones aplican a clientes con acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que condiciones aplican a clientes con acompanante"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "acompanante",
+          "condiciones"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que condiciones aplican a clientes con acompanante",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1966.6413000000175,
+        "load_ms": 12.2629,
+        "generation_ms": 306.981,
+        "tokens_per_second": 68.40814252347865
+      },
+      "timing": {
+        "total_ms": 1966.6875999998301
+      }
+    },
+    {
+      "user": "Todavia no decido; quiero revisar el catalogo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Todavia no decido; quiero revisar el catalogo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1967.4463000001851,
+        "load_ms": 5.9116,
+        "generation_ms": 203.946,
+        "tokens_per_second": 53.93584576309416
+      },
+      "timing": {
+        "total_ms": 1967.497399999993
+      }
+    },
+    {
+      "user": "Puedo llevar a una persona de mi familia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo llevar a una persona de mi familia"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "familia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo llevar a una persona de mi familia",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1943.278199999826,
+        "load_ms": 6.5103,
+        "generation_ms": 323.617,
+        "tokens_per_second": 67.98159552804705
+      },
+      "timing": {
+        "total_ms": 1943.313300000038
+      }
+    },
+    {
+      "user": "Donde puedo leer la politica de devoluciones",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde puedo leer la politica de devoluciones"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "devoluciones",
+          "politica"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Huellas del Prado de Ensayo: las cancelaciones y cambios se solicitan con 45 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-veterinaria v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde puedo leer la politica de devoluciones",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1929.7975000001024,
+        "load_ms": 6.581,
+        "generation_ms": 335.819,
+        "tokens_per_second": 68.48927547279933
+      },
+      "timing": {
+        "total_ms": 1929.8324000001885
+      }
+    },
+    {
+      "user": "Existe algun beneficio de fidelidad para clientes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Existe algun beneficio de fidelidad para clientes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "fidelidad",
+          "beneficio"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Existe algun beneficio de fidelidad para clientes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2098.7128000000957,
+        "load_ms": 6.2711,
+        "generation_ms": 337.259,
+        "tokens_per_second": 68.19684574763016
+      },
+      "timing": {
+        "total_ms": 2098.746700000018
+      }
+    },
+    {
+      "user": "El establecimiento cuenta con accesibilidad para silla de ruedas",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "El establecimiento cuenta con accesibilidad para silla de ruedas"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "accesibilidad",
+          "ruedas"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "El establecimiento cuenta con accesibilidad para silla de ruedas",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2032.094500000123,
+        "load_ms": 9.5603,
+        "generation_ms": 387.546,
+        "tokens_per_second": 67.08881010254267
+      },
+      "timing": {
+        "total_ms": 2032.130700000096
+      }
+    },
+    {
+      "user": "Me repites el precio de consulta preventiva animal",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me repites el precio de consulta preventiva animal",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1253.7713000001386,
+        "load_ms": 8.7787,
+        "generation_ms": 174.739,
+        "tokens_per_second": 62.95102982161967
+      },
+      "timing": {
+        "total_ms": 1253.812300000107
+      }
+    },
+    {
+      "user": "Que garantia corresponde al servicio contratado",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que garantia corresponde al servicio contratado"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "garantia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que garantia corresponde al servicio contratado",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1923.254200000083,
+        "load_ms": 6.2017,
+        "generation_ms": 305.922,
+        "tokens_per_second": 68.64494871241689
+      },
+      "timing": {
+        "total_ms": 1923.286800000118
+      }
+    },
+    {
+      "user": "Hay ofertas autorizadas durante este mes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Hay ofertas autorizadas durante este mes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "ofertas"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Hay ofertas autorizadas durante este mes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1880.7343999999575,
+        "load_ms": 4.9986,
+        "generation_ms": 306.929,
+        "tokens_per_second": 68.41973225078112
+      },
+      "timing": {
+        "total_ms": 1880.7660000000615
+      }
+    },
+    {
+      "user": "Ofrecen instalacion de motores espaciales",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Ofrecen instalacion de motores espaciales"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "motores",
+          "espaciales"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Ofrecen instalacion de motores espaciales",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1990.8989999999758,
+        "load_ms": 6.1921,
+        "generation_ms": 336.232,
+        "tokens_per_second": 68.40514882581076
+      },
+      "timing": {
+        "total_ms": 1990.9335000000428
+      }
+    },
+    {
+      "user": "Tengo una duda general",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "¿En qué puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Tengo una duda general",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1091.654899999965,
+        "load_ms": 4.7569,
+        "generation_ms": 154.315,
+        "tokens_per_second": 71.28276577131193
+      },
+      "timing": {
+        "total_ms": 1091.690100000007
+      }
+    },
+    {
+      "user": "Necesito informacion de consulta preventiva animal, no una reserva",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Necesito informacion de consulta preventiva animal, no una reserva",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1129.7021000001114,
+        "load_ms": 5.0619,
+        "generation_ms": 179.072,
+        "tokens_per_second": 61.42780557541101
+      },
+      "timing": {
+        "total_ms": 1129.7347999999765
+      }
+    },
+    {
+      "user": "En que ubicacion se encuentra el negocio",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Huellas del Prado de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1271.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "En que ubicacion se encuentra el negocio",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1213.5882999999449,
+        "load_ms": 7.0843,
+        "generation_ms": 271.872,
+        "tokens_per_second": 40.460216572504706
+      },
+      "timing": {
+        "total_ms": 1213.6398000000045
+      }
+    },
+    {
+      "user": "Puedo pagar usando efectivo",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo pagar usando efectivo"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "pagar",
+          "efectivo"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo pagar usando efectivo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1802.2646999999415,
+        "load_ms": 8.3957,
+        "generation_ms": 280.062,
+        "tokens_per_second": 67.8421206732795
+      },
+      "timing": {
+        "total_ms": 1802.305999999866
+      }
+    },
+    {
+      "user": "Que documento explica la politica de cancelaciones",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que documento explica la politica de cancelaciones"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "documento",
+          "cancelaciones"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Huellas del Prado de Ensayo: las cancelaciones y cambios se solicitan con 45 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-veterinaria v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que documento explica la politica de cancelaciones",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1863.8858999998774,
+        "load_ms": 8.4002,
+        "generation_ms": 328.06,
+        "tokens_per_second": 67.06090349326342
+      },
+      "timing": {
+        "total_ms": 1863.9269000000786
+      }
+    },
+    {
+      "user": "Quiero reservar consulta preventiva animal con Elena Prado 10 el 2027-01-05",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Te derivo a una persona del equipo para ayudarte. No se ha confirmado ninguna operacion.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2027-01-05"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quiero reservar consulta preventiva animal con Elena Prado 10 el 2027-01-05",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id",
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1966.0124000001233,
+        "load_ms": 6.257,
+        "generation_ms": 193.044,
+        "tokens_per_second": 62.16199415677255
+      },
+      "timing": {
+        "total_ms": 1966.0476999999955
+      }
+    }
+  ]
+}

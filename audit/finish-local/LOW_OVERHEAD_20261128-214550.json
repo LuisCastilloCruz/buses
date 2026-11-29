@@ -1,0 +1,37 @@
+{
+  "attempt": "quality-20261128-214540",
+  "started": "20261128-214550",
+  "native_database": {
+    "port": 13329,
+    "database": "mf_finish_system",
+    "max_connections": 20,
+    "status": {
+      "Connections": 1785,
+      "Innodb_row_lock_time": 26585,
+      "Innodb_row_lock_waits": 40,
+      "Max_used_connections": 50,
+      "Threads_connected": 1,
+      "Threads_running": 2
+    },
+    "queue_depth": 510,
+    "failed_jobs": 0
+  },
+  "before_resources": {
+    "timestamp": 1795920350.3143888,
+    "memory_free_mb": 5188.1,
+    "memory_total_mb": 16225.2,
+    "disk_free_gb": 21.73,
+    "cpu_percent": null
+  },
+  "guard_policy": "unchanged cold3.25GiB/warm2.3GiB",
+  "state": "resumed",
+  "paused_resources": {
+    "timestamp": 1795920352.3657966,
+    "memory_free_mb": 5469.4,
+    "memory_total_mb": 16225.2,
+    "disk_free_gb": 21.74,
+    "cpu_percent": null
+  },
+  "evaluation_exit_code": 0,
+  "database_resumed": true
+}

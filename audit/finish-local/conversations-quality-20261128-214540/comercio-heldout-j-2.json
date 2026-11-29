@@ -1,0 +1,1314 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "comercio",
+    "Bazar Horizonte de Ensayo",
+    "termo de acero",
+    79,
+    "profesional"
+  ],
+  "id": "comercio-heldout-j-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenas tardes, estoy revisando Bazar Horizonte de Ensayo",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Bazar Horizonte de Ensayo. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Buenas tardes, estoy revisando Bazar Horizonte de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 6479.649600000004,
+        "load_ms": 4943.6874,
+        "generation_ms": 225.782,
+        "tokens_per_second": 70.86481650441576
+      },
+      "timing": {
+        "total_ms": 6479.681699999957
+      }
+    },
+    {
+      "user": "Quisiera conocer los servicios de Bazar Horizonte de Ensayo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "termo de acero: S/ 79. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quisiera conocer los servicios de Bazar Horizonte de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1313.8088999999454,
+        "load_ms": 8.0975,
+        "generation_ms": 171.988,
+        "tokens_per_second": 63.95795055468986
+      },
+      "timing": {
+        "total_ms": 1313.84169999999
+      }
+    },
+    {
+      "user": "Cuanto vale termo de acero actualmente",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "termo de acero: S/ 79. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Cuanto vale termo de acero actualmente",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 606.093200000003,
+        "load_ms": 5.8673,
+        "generation_ms": 170.151,
+        "tokens_per_second": 64.64845930967199
+      },
+      "timing": {
+        "total_ms": 606.1212999999989
+      }
+    },
+    {
+      "user": "En que horario atienden en dias habituales",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Bazar Horizonte de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1252.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "En que horario atienden en dias habituales",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1503.6508000000613,
+        "load_ms": 8.1593,
+        "generation_ms": 205.853,
+        "tokens_per_second": 53.43618990250324
+      },
+      "timing": {
+        "total_ms": 1503.7173000000184
+      }
+    },
+    {
+      "user": "Me puedes compartir la direccion registrada",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Bazar Horizonte de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1252.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me puedes compartir la direccion registrada",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 839.5388999999268,
+        "load_ms": 9.113,
+        "generation_ms": 173.681,
+        "tokens_per_second": 63.33450406204478
+      },
+      "timing": {
+        "total_ms": 839.5749000000069
+      }
+    },
+    {
+      "user": "Que especialistas hay en el equipo",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Elena Prado 9 o Mateo Rios 9.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que especialistas hay en el equipo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1714.607100000023,
+        "load_ms": 8.3259,
+        "generation_ms": 208.626,
+        "tokens_per_second": 62.312463451343554
+      },
+      "timing": {
+        "total_ms": 1714.6424000000115
+      }
+    },
+    {
+      "user": "Aceptan tarjeta para pagar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Aceptan tarjeta para pagar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "tarjeta",
+          "pagar"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Aceptan tarjeta para pagar",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2020.5475999999326,
+        "load_ms": 7.7614,
+        "generation_ms": 276.727,
+        "tokens_per_second": 68.65972601155651
+      },
+      "timing": {
+        "total_ms": 2021.0238000000827
+      }
+    },
+    {
+      "user": "Las politicas indican algun plazo para cambios",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Las politicas indican algun plazo para cambios"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "politicas",
+          "plazo"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Bazar Horizonte de Ensayo: las cancelaciones y cambios se solicitan con 42 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-comercio v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Las politicas indican algun plazo para cambios",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1894.232100000023,
+        "load_ms": 7.0155,
+        "generation_ms": 321.16,
+        "tokens_per_second": 68.50168140490722
+      },
+      "timing": {
+        "total_ms": 1894.268299999996
+      }
+    },
+    {
+      "user": "Donde estan escritos los requisitos administrativos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde estan escritos los requisitos administrativos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "requisitos"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde estan escritos los requisitos administrativos",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1975.9505000000354,
+        "load_ms": 8.3862,
+        "generation_ms": 332.536,
+        "tokens_per_second": 69.1654437414295
+      },
+      "timing": {
+        "total_ms": 1975.999700000044
+      }
+    },
+    {
+      "user": "Que condiciones aplican a clientes con acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que condiciones aplican a clientes con acompanante"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "acompanante",
+          "condiciones"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que condiciones aplican a clientes con acompanante",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1961.2068000000436,
+        "load_ms": 6.5272,
+        "generation_ms": 334.142,
+        "tokens_per_second": 62.847531887640585
+      },
+      "timing": {
+        "total_ms": 1961.2387999999337
+      }
+    },
+    {
+      "user": "Todavia no decido; quiero revisar el catalogo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "termo de acero: S/ 79. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Todavia no decido; quiero revisar el catalogo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1876.607500000042,
+        "load_ms": 8.3355,
+        "generation_ms": 200.353,
+        "tokens_per_second": 54.90309603549735
+      },
+      "timing": {
+        "total_ms": 1876.644100000034
+      }
+    },
+    {
+      "user": "Puedo llevar a una persona de mi familia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo llevar a una persona de mi familia"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "familia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo llevar a una persona de mi familia",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1971.5516999999527,
+        "load_ms": 5.027,
+        "generation_ms": 324.91,
+        "tokens_per_second": 67.71105844695455
+      },
+      "timing": {
+        "total_ms": 1971.5847000000067
+      }
+    },
+    {
+      "user": "Donde puedo leer la politica de devoluciones",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde puedo leer la politica de devoluciones"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "devoluciones",
+          "politica"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Bazar Horizonte de Ensayo: las cancelaciones y cambios se solicitan con 42 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-comercio v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde puedo leer la politica de devoluciones",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1945.0171000000555,
+        "load_ms": 6.5334,
+        "generation_ms": 344.046,
+        "tokens_per_second": 66.85152566807926
+      },
+      "timing": {
+        "total_ms": 1945.0564999999478
+      }
+    },
+    {
+      "user": "Existe algun beneficio de fidelidad para clientes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Existe algun beneficio de fidelidad para clientes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "fidelidad",
+          "beneficio"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Existe algun beneficio de fidelidad para clientes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1985.9414999999572,
+        "load_ms": 7.4144,
+        "generation_ms": 338.569,
+        "tokens_per_second": 67.93297673443227
+      },
+      "timing": {
+        "total_ms": 1985.980099999928
+      }
+    },
+    {
+      "user": "El establecimiento cuenta con accesibilidad para silla de ruedas",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "El establecimiento cuenta con accesibilidad para silla de ruedas"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "accesibilidad",
+          "ruedas"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "El establecimiento cuenta con accesibilidad para silla de ruedas",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2022.9414999999572,
+        "load_ms": 7.3981,
+        "generation_ms": 388.508,
+        "tokens_per_second": 66.92268885068003
+      },
+      "timing": {
+        "total_ms": 2022.9747999999672
+      }
+    },
+    {
+      "user": "Me repites el precio de termo de acero",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "termo de acero: S/ 79. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me repites el precio de termo de acero",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1249.2280999999493,
+        "load_ms": 6.7529,
+        "generation_ms": 178.828,
+        "tokens_per_second": 61.51162010423424
+      },
+      "timing": {
+        "total_ms": 1249.2652000000235
+      }
+    },
+    {
+      "user": "Que garantia corresponde al servicio contratado",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que garantia corresponde al servicio contratado"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "garantia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que garantia corresponde al servicio contratado",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1925.673300000024,
+        "load_ms": 9.0179,
+        "generation_ms": 309.755,
+        "tokens_per_second": 67.79551581088279
+      },
+      "timing": {
+        "total_ms": 1925.7112999999663
+      }
+    },
+    {
+      "user": "Hay ofertas autorizadas durante este mes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Hay ofertas autorizadas durante este mes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "ofertas"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Hay ofertas autorizadas durante este mes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1886.9505000000354,
+        "load_ms": 5.9403,
+        "generation_ms": 309.549,
+        "tokens_per_second": 67.84063266235717
+      },
+      "timing": {
+        "total_ms": 1886.9909000000916
+      }
+    },
+    {
+      "user": "Ofrecen instalacion de motores espaciales",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Ofrecen instalacion de motores espaciales"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "motores",
+          "espaciales"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Ofrecen instalacion de motores espaciales",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1976.4459999999963,
+        "load_ms": 15.2925,
+        "generation_ms": 341.841,
+        "tokens_per_second": 67.28274256160027
+      },
+      "timing": {
+        "total_ms": 1976.5185000000056
+      }
+    },
+    {
+      "user": "Tengo una duda general",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "¿En qué puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Tengo una duda general",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1069.956600000034,
+        "load_ms": 5.4251,
+        "generation_ms": 151.93,
+        "tokens_per_second": 72.40176397024945
+      },
+      "timing": {
+        "total_ms": 1069.9902999999467
+      }
+    },
+    {
+      "user": "Necesito informacion de termo de acero, no una reserva",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "termo de acero: S/ 79. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Necesito informacion de termo de acero, no una reserva",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1194.4450999998953,
+        "load_ms": 4.2893,
+        "generation_ms": 205.134,
+        "tokens_per_second": 53.62348513654489
+      },
+      "timing": {
+        "total_ms": 1194.4755000000587
+      }
+    },
+    {
+      "user": "En que ubicacion se encuentra el negocio",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Bazar Horizonte de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1252.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "En que ubicacion se encuentra el negocio",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1177.8505000000587,
+        "load_ms": 6.1252,
+        "generation_ms": 220.345,
+        "tokens_per_second": 49.921713676280376
+      },
+      "timing": {
+        "total_ms": 1177.887299999944
+      }
+    },
+    {
+      "user": "Puedo pagar usando efectivo",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo pagar usando efectivo"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "pagar",
+          "efectivo"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo pagar usando efectivo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1822.6289000000106,
+        "load_ms": 6.1656,
+        "generation_ms": 277.365,
+        "tokens_per_second": 68.50179366538677
+      },
+      "timing": {
+        "total_ms": 1822.6635999999708
+      }
+    },
+    {
+      "user": "Que documento explica la politica de cancelaciones",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que documento explica la politica de cancelaciones"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "documento",
+          "cancelaciones"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Bazar Horizonte de Ensayo: las cancelaciones y cambios se solicitan con 42 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-comercio v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que documento explica la politica de cancelaciones",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1831.6533000000054,
+        "load_ms": 6.3829,
+        "generation_ms": 320.546,
+        "tokens_per_second": 68.6328951226969
+      },
+      "timing": {
+        "total_ms": 1831.6896000000415
+      }
+    },
+    {
+      "user": "Quiero reservar termo de acero con Elena Prado 9 el 2027-01-05",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Te derivo a una persona del equipo para ayudarte. No se ha confirmado ninguna operacion.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2027-01-05"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quiero reservar termo de acero con Elena Prado 9 el 2027-01-05",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id",
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2200.3285000000615,
+        "load_ms": 8.8189,
+        "generation_ms": 445.023,
+        "tokens_per_second": 49.43564714632727
+      },
+      "timing": {
+        "total_ms": 2200.368299999973
+      }
+    }
+  ]
+}

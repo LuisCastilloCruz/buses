@@ -1,0 +1,1310 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "estetica",
+    "Alba Serena de Ensayo",
+    "cuidado facial administrativo",
+    129,
+    "profesional"
+  ],
+  "id": "estetica-heldout-j-1",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buen dia, recien conozco Alba Serena de Ensayo",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Alba Serena de Ensayo. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Buen dia, recien conozco Alba Serena de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 6228.6956000000355,
+        "load_ms": 4751.7073,
+        "generation_ms": 218.642,
+        "tokens_per_second": 73.1789866539823
+      },
+      "timing": {
+        "total_ms": 6228.741399999999
+      }
+    },
+    {
+      "user": "Necesito revisar el catalogo antes de elegir",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "cuidado facial administrativo: S/ 129. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Necesito revisar el catalogo antes de elegir",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1132.141799999983,
+        "load_ms": 8.1309,
+        "generation_ms": 173.931,
+        "tokens_per_second": 63.24347011171096
+      },
+      "timing": {
+        "total_ms": 1132.1716000000015
+      }
+    },
+    {
+      "user": "Cual es el precio actual de cuidado facial administrativo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "cuidado facial administrativo: S/ 129. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Cual es el precio actual de cuidado facial administrativo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 607.9939000000013,
+        "load_ms": 7.6974,
+        "generation_ms": 167.96,
+        "tokens_per_second": 65.49178375803763
+      },
+      "timing": {
+        "total_ms": 608.0267000000458
+      }
+    },
+    {
+      "user": "Me indicas en que horario abren normalmente",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Alba Serena de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1176.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me indicas en que horario abren normalmente",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1496.1478999999817,
+        "load_ms": 7.5811,
+        "generation_ms": 207.813,
+        "tokens_per_second": 52.932203471390146
+      },
+      "timing": {
+        "total_ms": 1496.1806000000215
+      }
+    },
+    {
+      "user": "En que direccion encuentro Alba Serena de Ensayo",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Alba Serena de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1176.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "En que direccion encuentro Alba Serena de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 965.2767999999924,
+        "load_ms": 8.7767,
+        "generation_ms": 172.432,
+        "tokens_per_second": 63.79326343138165
+      },
+      "timing": {
+        "total_ms": 965.3123999999953
+      }
+    },
+    {
+      "user": "Que profesionales trabajan en este establecimiento",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Elena Prado 5 o Mateo Rios 5.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que profesionales trabajan en este establecimiento",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1706.4540999999736,
+        "load_ms": 7.8031,
+        "generation_ms": 206.738,
+        "tokens_per_second": 62.881521539339644
+      },
+      "timing": {
+        "total_ms": 1706.5054000000237
+      }
+    },
+    {
+      "user": "El pago puede hacerse mediante transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "El pago puede hacerse mediante transferencia bancaria"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "transferencia",
+          "pago"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "El pago puede hacerse mediante transferencia bancaria",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2029.5436999999802,
+        "load_ms": 8.9165,
+        "generation_ms": 322.327,
+        "tokens_per_second": 68.25366785903756
+      },
+      "timing": {
+        "total_ms": 2029.5802999999723
+      }
+    },
+    {
+      "user": "Antes de decidir, cual es la politica para cancelar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Antes de decidir, cual es la politica para cancelar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "politica",
+          "cancel"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Alba Serena de Ensayo: las cancelaciones y cambios se solicitan con 30 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-estetica v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Antes de decidir, cual es la politica para cancelar",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1994.6310999999987,
+        "load_ms": 9.1574,
+        "generation_ms": 383.754,
+        "tokens_per_second": 67.75173678971424
+      },
+      "timing": {
+        "total_ms": 1994.6737999999896
+      }
+    },
+    {
+      "user": "Repiteme el costo de cuidado facial administrativo, por favor",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "cuidado facial administrativo: S/ 129. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Repiteme el costo de cuidado facial administrativo, por favor",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1938.63400000002,
+        "load_ms": 7.9028,
+        "generation_ms": 203.871,
+        "tokens_per_second": 53.955687665239296
+      },
+      "timing": {
+        "total_ms": 1938.6696999999695
+      }
+    },
+    {
+      "user": "Hay algun descuento vigente para esta semana",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Hay algun descuento vigente para esta semana"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "descuento"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Hay algun descuento vigente para esta semana",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1979.2821999999578,
+        "load_ms": 8.2001,
+        "generation_ms": 301.645,
+        "tokens_per_second": 69.61825987501865
+      },
+      "timing": {
+        "total_ms": 1979.3199000000022
+      }
+    },
+    {
+      "user": "La entrada dispone de rampa para silla de ruedas",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "La entrada dispone de rampa para silla de ruedas"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "rampa",
+          "ruedas"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "La entrada dispone de rampa para silla de ruedas",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2021.734599999967,
+        "load_ms": 5.7936,
+        "generation_ms": 381.461,
+        "tokens_per_second": 68.15899921617151
+      },
+      "timing": {
+        "total_ms": 2021.7632999999914
+      }
+    },
+    {
+      "user": "Quisiera leer las condiciones de la garantia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Quisiera leer las condiciones de la garantia"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "garantia",
+          "condiciones"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quisiera leer las condiciones de la garantia",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1895.6445999999996,
+        "load_ms": 6.4916,
+        "generation_ms": 323.762,
+        "tokens_per_second": 67.95114930102977
+      },
+      "timing": {
+        "total_ms": 1895.6765000000014
+      }
+    },
+    {
+      "user": "Como funciona la membresia de usuarios frecuentes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Como funciona la membresia de usuarios frecuentes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "membresia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Como funciona la membresia de usuarios frecuentes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1881.8174,
+        "load_ms": 6.5152,
+        "generation_ms": 307.14,
+        "tokens_per_second": 68.37272904864231
+      },
+      "timing": {
+        "total_ms": 1881.8494000000064
+      }
+    },
+    {
+      "user": "Hay alguna restriccion para entrar con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Hay alguna restriccion para entrar con un acompanante"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "acompanante"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Hay alguna restriccion para entrar con un acompanante",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1998.235800000024,
+        "load_ms": 7.2726,
+        "generation_ms": 335.428,
+        "tokens_per_second": 68.56911170206423
+      },
+      "timing": {
+        "total_ms": 1998.2724999999627
+      }
+    },
+    {
+      "user": "Me compartes los requisitos antes de asistir",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Me compartes los requisitos antes de asistir"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "requisitos"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me compartes los requisitos antes de asistir",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1855.2190999999875,
+        "load_ms": 8.4082,
+        "generation_ms": 335.449,
+        "tokens_per_second": 68.56481909321536
+      },
+      "timing": {
+        "total_ms": 1855.2583999999915
+      }
+    },
+    {
+      "user": "Ofrecen calibracion de telescopios orbitales",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Ofrecen calibracion de telescopios orbitales"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "telescopios",
+          "calibracion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Ofrecen calibracion de telescopios orbitales",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1904.7927999999956,
+        "load_ms": 8.2077,
+        "generation_ms": 369.875,
+        "tokens_per_second": 67.59040216289287
+      },
+      "timing": {
+        "total_ms": 1904.8289000000223
+      }
+    },
+    {
+      "user": "Tengo una pregunta administrativa",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "¿En qué puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Tengo una pregunta administrativa",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1099.719999999972,
+        "load_ms": 8.0115,
+        "generation_ms": 150.935,
+        "tokens_per_second": 72.87905389737304
+      },
+      "timing": {
+        "total_ms": 1099.7523999999976
+      }
+    },
+    {
+      "user": "Necesito informacion sobre cuidado facial administrativo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "cuidado facial administrativo: S/ 129. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Necesito informacion sobre cuidado facial administrativo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1139.1794000000227,
+        "load_ms": 5.1256,
+        "generation_ms": 174.385,
+        "tokens_per_second": 63.07881985262493
+      },
+      "timing": {
+        "total_ms": 1139.211399999971
+      }
+    },
+    {
+      "user": "k presio me cobran por cuidado facial administrativo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "cuidado facial administrativo: S/ 129. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "k presio me cobran por cuidado facial administrativo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1051.9156000000075,
+        "load_ms": 5.6961,
+        "generation_ms": 174.443,
+        "tokens_per_second": 63.05784697580299
+      },
+      "timing": {
+        "total_ms": 1051.9477999999654
+      }
+    },
+    {
+      "user": "Con cuanta anticipacion debo avisar si cambio de fecha",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Con cuanta anticipacion debo avisar si cambio de fecha"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "anticipacion",
+          "fecha"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Con cuanta anticipacion debo avisar si cambio de fecha",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1843.7813000000315,
+        "load_ms": 5.2339,
+        "generation_ms": 370.754,
+        "tokens_per_second": 67.43015584457619
+      },
+      "timing": {
+        "total_ms": 1843.8120000000345
+      }
+    },
+    {
+      "user": "Donde consulto el documento de condiciones del negocio",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde consulto el documento de condiciones del negocio"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "documento",
+          "condiciones"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde consulto el documento de condiciones del negocio",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1801.4009000000078,
+        "load_ms": 5.7826,
+        "generation_ms": 320.408,
+        "tokens_per_second": 68.662455369404
+      },
+      "timing": {
+        "total_ms": 1801.4329999999609
+      }
+    },
+    {
+      "user": "Que promociones podrian aplicar a mi solicitud",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que promociones podrian aplicar a mi solicitud"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "promociones"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que promociones podrian aplicar a mi solicitud",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1816.6155000000144,
+        "load_ms": 5.9241,
+        "generation_ms": 364.571,
+        "tokens_per_second": 63.08784845750211
+      },
+      "timing": {
+        "total_ms": 1816.6521000000066
+      }
+    },
+    {
+      "user": "Existe cobertura administrativa por garantia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Existe cobertura administrativa por garantia"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "cobertura",
+          "garantia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Existe cobertura administrativa por garantia",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1758.554300000018,
+        "load_ms": 10.4373,
+        "generation_ms": 309.029,
+        "tokens_per_second": 67.95478741477338
+      },
+      "timing": {
+        "total_ms": 1758.6060000000289
+      }
+    },
+    {
+      "user": "Vuelveme a indicar la ubicacion del local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Alba Serena de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1176.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Vuelveme a indicar la ubicacion del local",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1190.4523000000045,
+        "load_ms": 13.2102,
+        "generation_ms": 212.767,
+        "tokens_per_second": 51.69974667124131
+      },
+      "timing": {
+        "total_ms": 1190.5033999999869
+      }
+    },
+    {
+      "user": "Tengo un reclamo por la atencion y deseo hablar con una persona",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Lamento la molestia. Te derivo a una persona del equipo para revisar tu caso.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Tengo un reclamo por la atencion y deseo hablar con una persona",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1779.4721000000136,
+        "load_ms": 5.4424,
+        "generation_ms": 166.412,
+        "tokens_per_second": 72.11018436170468
+      },
+      "timing": {
+        "total_ms": 1779.5032000000356
+      }
+    }
+  ]
+}

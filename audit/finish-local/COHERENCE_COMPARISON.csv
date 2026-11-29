@@ -1,0 +1,6 @@
+sample,kind,passed,total,percent,minimum_business_percent
+V7.2,prior_version_independent,168,196,85.71,
+H,independent_previous_source,496,500,99.2,98
+I,independent_previous_source,466,500,93.2,92
+I after corrections,known_regression,500,500,100,100
+J,independent_frozen_current_source,500,500,100,100

@@ -1,0 +1,1314 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "taller",
+    "Torque Mirador de Ensayo",
+    "revision de luces",
+    93,
+    "cordial"
+  ],
+  "id": "taller-heldout-j-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenas tardes, estoy revisando Torque Mirador de Ensayo",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Torque Mirador de Ensayo. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Buenas tardes, estoy revisando Torque Mirador de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 6738.665799999959,
+        "load_ms": 5212.0219,
+        "generation_ms": 219.918,
+        "tokens_per_second": 72.75439027273802
+      },
+      "timing": {
+        "total_ms": 6738.7038000000175
+      }
+    },
+    {
+      "user": "Quisiera conocer los servicios de Torque Mirador de Ensayo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "revision de luces: S/ 93. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quisiera conocer los servicios de Torque Mirador de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1170.781200000085,
+        "load_ms": 5.5249,
+        "generation_ms": 183.634,
+        "tokens_per_second": 59.901761111776686
+      },
+      "timing": {
+        "total_ms": 1170.813199999975
+      }
+    },
+    {
+      "user": "Cuanto vale revision de luces actualmente",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "revision de luces: S/ 93. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Cuanto vale revision de luces actualmente",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 606.3522000000812,
+        "load_ms": 7.6335,
+        "generation_ms": 171.319,
+        "tokens_per_second": 64.2077060921439
+      },
+      "timing": {
+        "total_ms": 606.3836000000592
+      }
+    },
+    {
+      "user": "En que horario atienden en dias habituales",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Torque Mirador de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1195.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "En que horario atienden en dias habituales",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1498.9895999999717,
+        "load_ms": 8.94,
+        "generation_ms": 212.997,
+        "tokens_per_second": 51.643919867415974
+      },
+      "timing": {
+        "total_ms": 1499.0254000000423
+      }
+    },
+    {
+      "user": "Me puedes compartir la direccion registrada",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Torque Mirador de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1195.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me puedes compartir la direccion registrada",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 841.576999999932,
+        "load_ms": 10.013,
+        "generation_ms": 176.371,
+        "tokens_per_second": 62.368529973748515
+      },
+      "timing": {
+        "total_ms": 841.6143000000156
+      }
+    },
+    {
+      "user": "Que especialistas hay en el equipo",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Elena Prado 6 o Mateo Rios 6.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que especialistas hay en el equipo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2003.3402999999234,
+        "load_ms": 6.6948,
+        "generation_ms": 491.277,
+        "tokens_per_second": 48.85227682142661
+      },
+      "timing": {
+        "total_ms": 2003.3784999999916
+      }
+    },
+    {
+      "user": "Aceptan tarjeta para pagar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Aceptan tarjeta para pagar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "tarjeta",
+          "pagar"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Aceptan tarjeta para pagar",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2000.8702999999514,
+        "load_ms": 7.0756,
+        "generation_ms": 274.44,
+        "tokens_per_second": 69.23189039498615
+      },
+      "timing": {
+        "total_ms": 2000.909400000004
+      }
+    },
+    {
+      "user": "Las politicas indican algun plazo para cambios",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Las politicas indican algun plazo para cambios"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "politicas",
+          "plazo"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Torque Mirador de Ensayo: las cancelaciones y cambios se solicitan con 33 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-taller v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Las politicas indican algun plazo para cambios",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1860.293799999985,
+        "load_ms": 8.3561,
+        "generation_ms": 316.783,
+        "tokens_per_second": 69.44817114554759
+      },
+      "timing": {
+        "total_ms": 1860.329700000002
+      }
+    },
+    {
+      "user": "Donde estan escritos los requisitos administrativos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde estan escritos los requisitos administrativos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "requisitos"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde estan escritos los requisitos administrativos",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1960.0405000000028,
+        "load_ms": 5.8994,
+        "generation_ms": 336.247,
+        "tokens_per_second": 68.40209726778231
+      },
+      "timing": {
+        "total_ms": 1960.0709999999963
+      }
+    },
+    {
+      "user": "Que condiciones aplican a clientes con acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que condiciones aplican a clientes con acompanante"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "acompanante",
+          "condiciones"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que condiciones aplican a clientes con acompanante",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1934.1257000000915,
+        "load_ms": 7.2222,
+        "generation_ms": 308.825,
+        "tokens_per_second": 67.99967619201813
+      },
+      "timing": {
+        "total_ms": 1934.156100000022
+      }
+    },
+    {
+      "user": "Todavia no decido; quiero revisar el catalogo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "revision de luces: S/ 93. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Todavia no decido; quiero revisar el catalogo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1821.509999999893,
+        "load_ms": 6.5432,
+        "generation_ms": 178.206,
+        "tokens_per_second": 61.726316734565614
+      },
+      "timing": {
+        "total_ms": 1821.548300000024
+      }
+    },
+    {
+      "user": "Puedo llevar a una persona de mi familia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo llevar a una persona de mi familia"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "familia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo llevar a una persona de mi familia",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1890.9627999999793,
+        "load_ms": 5.5707,
+        "generation_ms": 323.898,
+        "tokens_per_second": 67.92261761418717
+      },
+      "timing": {
+        "total_ms": 1890.9962999999989
+      }
+    },
+    {
+      "user": "Donde puedo leer la politica de devoluciones",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde puedo leer la politica de devoluciones"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "devoluciones",
+          "politica"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Torque Mirador de Ensayo: las cancelaciones y cambios se solicitan con 33 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-taller v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde puedo leer la politica de devoluciones",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1987.872800000012,
+        "load_ms": 8.3115,
+        "generation_ms": 338.438,
+        "tokens_per_second": 67.9592717129873
+      },
+      "timing": {
+        "total_ms": 1987.9170000000158
+      }
+    },
+    {
+      "user": "Existe algun beneficio de fidelidad para clientes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Existe algun beneficio de fidelidad para clientes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "fidelidad",
+          "beneficio"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Existe algun beneficio de fidelidad para clientes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2008.5131999999285,
+        "load_ms": 10.7105,
+        "generation_ms": 337.548,
+        "tokens_per_second": 68.1384573453257
+      },
+      "timing": {
+        "total_ms": 2008.5575999999419
+      }
+    },
+    {
+      "user": "El establecimiento cuenta con accesibilidad para silla de ruedas",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "El establecimiento cuenta con accesibilidad para silla de ruedas"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "accesibilidad",
+          "ruedas"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "El establecimiento cuenta con accesibilidad para silla de ruedas",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1989.543799999985,
+        "load_ms": 7.0992,
+        "generation_ms": 384.569,
+        "tokens_per_second": 67.60815354331733
+      },
+      "timing": {
+        "total_ms": 1989.5860000000102
+      }
+    },
+    {
+      "user": "Me repites el precio de revision de luces",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "revision de luces: S/ 93. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me repites el precio de revision de luces",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1281.0102999999654,
+        "load_ms": 7.3798,
+        "generation_ms": 174.197,
+        "tokens_per_second": 63.14689690407987
+      },
+      "timing": {
+        "total_ms": 1281.0459000000264
+      }
+    },
+    {
+      "user": "Que garantia corresponde al servicio contratado",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que garantia corresponde al servicio contratado"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "garantia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que garantia corresponde al servicio contratado",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1886.6341999999713,
+        "load_ms": 6.1552,
+        "generation_ms": 306.458,
+        "tokens_per_second": 68.52488758655346
+      },
+      "timing": {
+        "total_ms": 1886.6694000000134
+      }
+    },
+    {
+      "user": "Hay ofertas autorizadas durante este mes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Hay ofertas autorizadas durante este mes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "ofertas"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Hay ofertas autorizadas durante este mes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1872.3220000000438,
+        "load_ms": 7.9451,
+        "generation_ms": 307.277,
+        "tokens_per_second": 68.34224494511466
+      },
+      "timing": {
+        "total_ms": 1872.3717000000179
+      }
+    },
+    {
+      "user": "Ofrecen instalacion de motores espaciales",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Ofrecen instalacion de motores espaciales"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "motores",
+          "espaciales"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Ofrecen instalacion de motores espaciales",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1969.1324000000022,
+        "load_ms": 10.5746,
+        "generation_ms": 346.454,
+        "tokens_per_second": 66.38687964347359
+      },
+      "timing": {
+        "total_ms": 1969.1844000000274
+      }
+    },
+    {
+      "user": "Tengo una duda general",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "¿En qué puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Tengo una duda general",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1082.5837000000756,
+        "load_ms": 9.5969,
+        "generation_ms": 149.448,
+        "tokens_per_second": 73.60419677747444
+      },
+      "timing": {
+        "total_ms": 1082.6286000000546
+      }
+    },
+    {
+      "user": "Necesito informacion de revision de luces, no una reserva",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "revision de luces: S/ 93. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Necesito informacion de revision de luces, no una reserva",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1111.4985999999335,
+        "load_ms": 4.3099,
+        "generation_ms": 200.241,
+        "tokens_per_second": 54.93380476525786
+      },
+      "timing": {
+        "total_ms": 1111.528799999971
+      }
+    },
+    {
+      "user": "En que ubicacion se encuentra el negocio",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Torque Mirador de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1195.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "En que ubicacion se encuentra el negocio",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1153.7021999999415,
+        "load_ms": 5.8855,
+        "generation_ms": 243.792,
+        "tokens_per_second": 45.12043053094441
+      },
+      "timing": {
+        "total_ms": 1153.734599999967
+      }
+    },
+    {
+      "user": "Puedo pagar usando efectivo",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo pagar usando efectivo"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "pagar",
+          "efectivo"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo pagar usando efectivo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1752.5259999999544,
+        "load_ms": 9.2765,
+        "generation_ms": 273.513,
+        "tokens_per_second": 69.46653358341285
+      },
+      "timing": {
+        "total_ms": 1752.5627000000095
+      }
+    },
+    {
+      "user": "Que documento explica la politica de cancelaciones",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que documento explica la politica de cancelaciones"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "documento",
+          "cancelaciones"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Torque Mirador de Ensayo: las cancelaciones y cambios se solicitan con 33 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-taller v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que documento explica la politica de cancelaciones",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1789.6285999999382,
+        "load_ms": 4.3624,
+        "generation_ms": 320.412,
+        "tokens_per_second": 68.66159819232739
+      },
+      "timing": {
+        "total_ms": 1789.659500000067
+      }
+    },
+    {
+      "user": "Quiero reservar revision de luces con Elena Prado 6 el 2027-01-05",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Te derivo a una persona del equipo para ayudarte. No se ha confirmado ninguna operacion.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2027-01-05"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quiero reservar revision de luces con Elena Prado 6 el 2027-01-05",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id",
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2009.300900000031,
+        "load_ms": 6.6447,
+        "generation_ms": 191.841,
+        "tokens_per_second": 62.55180070996293
+      },
+      "timing": {
+        "total_ms": 2009.3403999999864
+      }
+    }
+  ]
+}

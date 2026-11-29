@@ -77,3 +77,11 @@ Dental passed 42 checks; Tattoo passed 25 then offered availability instead of p
 
 ## 2026-11-28 21:45: native/Chrome repetition completed
 Source fa898532: real E2E42/42 each Dental/Tattoo/generic plus real lost-ack recovery passed. Native queue102turns levels1/2/3 passed all SLOs; evidence NATIVE_QUEUE_20261128-212558.json. Chrome full native profiles, loaded dashboards9checks, generic5checks, realOllamaUI7checks passed. Integration13master stages passed; nested persistence/Tattoo/Dental passed, concurrency2/5/10/25passed;50notexecuted due unchanged64connection ceiling, restored20. This is a blocked optional level, not a test success. Next: commit runners/evidence, seal J, run500 independent turns without modifying product/expectations. No active inference/load.
+
+
+## 2026-11-28 21:45: J independent running
+Published seal ec03188d, effective source12b8d269,190hashes verified. Master `.native-runtime/finish-validation-20261128-214540`, offline wrapper `.native-runtime/quality-offline-20261128-214550`, attempt quality-20261128-214540. Only owned MySQL13329 is paused; wrapper finally resumes it. Do not run native tests/backups/Chrome concurrently. No product/evaluator changes until all500turns finish; preserve any failures. After interruption inspect wrapper checkpoint and exact evaluator PID before resuming, never migrate or recreate. Next: inspect quality summary, verify seal again, restore/verify final backups once DB is online.
+
+
+## J independiente ejecutado, MySQL reanudado
+quality-20261128-214540:500/500,50/50cada giro,190hashes verificados sin cambios. p50/p95/p99=1877,51/2906,25/7052,13ms. Wrapper termino0 y reanudo13329; max_connections20. Sin inferencia/carga activa. Siguiente: respaldo/restore5bases y bundleGit privado, reportes de aceptacion y publicacion final. Revision humana pendiente; no aptitud productiva.

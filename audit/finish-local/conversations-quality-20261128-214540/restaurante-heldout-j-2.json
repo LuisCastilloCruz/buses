@@ -1,0 +1,1318 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "restaurante",
+    "Sazon del Prado de Ensayo",
+    "almuerzo ejecutivo",
+    41,
+    "cercano"
+  ],
+  "id": "restaurante-heldout-j-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenas tardes, estoy revisando Sazon del Prado de Ensayo",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Sazon del Prado de Ensayo. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Buenas tardes, estoy revisando Sazon del Prado de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 7470.4374000000535,
+        "load_ms": 5910.8066,
+        "generation_ms": 219.28,
+        "tokens_per_second": 72.96607077708865
+      },
+      "timing": {
+        "total_ms": 7470.46669999999
+      }
+    },
+    {
+      "user": "Quisiera conocer los servicios de Sazon del Prado de Ensayo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quisiera conocer los servicios de Sazon del Prado de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1289.1174999999348,
+        "load_ms": 8.5973,
+        "generation_ms": 170.11,
+        "tokens_per_second": 64.66404091470224
+      },
+      "timing": {
+        "total_ms": 1289.1480999999912
+      }
+    },
+    {
+      "user": "Cuanto vale almuerzo ejecutivo actualmente",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Cuanto vale almuerzo ejecutivo actualmente",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 617.8684000000358,
+        "load_ms": 6.9978,
+        "generation_ms": 173.135,
+        "tokens_per_second": 63.5342362896006
+      },
+      "timing": {
+        "total_ms": 617.8972999999532
+      }
+    },
+    {
+      "user": "En que horario atienden en dias habituales",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Sazon del Prado de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1214.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "En que horario atienden en dias habituales",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1519.9214999999385,
+        "load_ms": 8.2068,
+        "generation_ms": 237.259,
+        "tokens_per_second": 63.22204847866677
+      },
+      "timing": {
+        "total_ms": 1519.9601000000257
+      }
+    },
+    {
+      "user": "Me puedes compartir la direccion registrada",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Sazon del Prado de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1214.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me puedes compartir la direccion registrada",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 823.607399999979,
+        "load_ms": 5.0812,
+        "generation_ms": 169.562,
+        "tokens_per_second": 64.87302579587409
+      },
+      "timing": {
+        "total_ms": 823.6338000000687
+      }
+    },
+    {
+      "user": "Que especialistas hay en el equipo",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Elena Prado 7 o Mateo Rios 7.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que especialistas hay en el equipo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1696.5890999999829,
+        "load_ms": 7.5675,
+        "generation_ms": 210.465,
+        "tokens_per_second": 61.76798992706625
+      },
+      "timing": {
+        "total_ms": 1696.6258999999845
+      }
+    },
+    {
+      "user": "Aceptan tarjeta para pagar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Aceptan tarjeta para pagar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "tarjeta",
+          "pagar"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Aceptan tarjeta para pagar",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2009.3314999999711,
+        "load_ms": 7.1088,
+        "generation_ms": 273.936,
+        "tokens_per_second": 69.35926639799077
+      },
+      "timing": {
+        "total_ms": 2009.3641999999527
+      }
+    },
+    {
+      "user": "Las politicas indican algun plazo para cambios",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Las politicas indican algun plazo para cambios"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "politicas",
+          "plazo"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Sazon del Prado de Ensayo: las cancelaciones y cambios se solicitan con 36 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-restaurante v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Las politicas indican algun plazo para cambios",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1868.611499999999,
+        "load_ms": 7.7155,
+        "generation_ms": 318.065,
+        "tokens_per_second": 69.16825177243645
+      },
+      "timing": {
+        "total_ms": 1868.6543999999994
+      }
+    },
+    {
+      "user": "Donde estan escritos los requisitos administrativos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde estan escritos los requisitos administrativos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "requisitos"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde estan escritos los requisitos administrativos",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1961.201800000039,
+        "load_ms": 8.4677,
+        "generation_ms": 339.128,
+        "tokens_per_second": 67.82099974051096
+      },
+      "timing": {
+        "total_ms": 1961.237599999993
+      }
+    },
+    {
+      "user": "Que condiciones aplican a clientes con acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que condiciones aplican a clientes con acompanante"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "acompanante",
+          "condiciones"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que condiciones aplican a clientes con acompanante",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1954.3275999999605,
+        "load_ms": 7.0108,
+        "generation_ms": 327.172,
+        "tokens_per_second": 64.18642182093822
+      },
+      "timing": {
+        "total_ms": 1954.3584000000264
+      }
+    },
+    {
+      "user": "Todavia no decido; quiero revisar el catalogo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Todavia no decido; quiero revisar el catalogo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1849.7215999999316,
+        "load_ms": 7.3186,
+        "generation_ms": 174.54,
+        "tokens_per_second": 63.022802795920704
+      },
+      "timing": {
+        "total_ms": 1849.7560999999987
+      }
+    },
+    {
+      "user": "Puedo llevar a una persona de mi familia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo llevar a una persona de mi familia"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "familia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo llevar a una persona de mi familia",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1889.7042000000365,
+        "load_ms": 4.797,
+        "generation_ms": 323.938,
+        "tokens_per_second": 67.91423050089831
+      },
+      "timing": {
+        "total_ms": 1889.736499999999
+      }
+    },
+    {
+      "user": "Donde puedo leer la politica de devoluciones",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde puedo leer la politica de devoluciones"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "devoluciones",
+          "politica"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Sazon del Prado de Ensayo: las cancelaciones y cambios se solicitan con 36 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-restaurante v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde puedo leer la politica de devoluciones",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1932.6814000000013,
+        "load_ms": 8.4236,
+        "generation_ms": 336.15,
+        "tokens_per_second": 68.42183549010858
+      },
+      "timing": {
+        "total_ms": 1932.719599999953
+      }
+    },
+    {
+      "user": "Existe algun beneficio de fidelidad para clientes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Existe algun beneficio de fidelidad para clientes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "fidelidad",
+          "beneficio"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Existe algun beneficio de fidelidad para clientes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2019.2762999999104,
+        "load_ms": 7.7152,
+        "generation_ms": 339.819,
+        "tokens_per_second": 67.68309011562037
+      },
+      "timing": {
+        "total_ms": 2019.311699999962
+      }
+    },
+    {
+      "user": "El establecimiento cuenta con accesibilidad para silla de ruedas",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "El establecimiento cuenta con accesibilidad para silla de ruedas"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "accesibilidad",
+          "ruedas"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "El establecimiento cuenta con accesibilidad para silla de ruedas",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2006.4988000000594,
+        "load_ms": 7.2796,
+        "generation_ms": 383.946,
+        "tokens_per_second": 67.71785615685539
+      },
+      "timing": {
+        "total_ms": 2006.533700000029
+      }
+    },
+    {
+      "user": "Me repites el precio de almuerzo ejecutivo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me repites el precio de almuerzo ejecutivo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1254.346600000048,
+        "load_ms": 8.4002,
+        "generation_ms": 177.114,
+        "tokens_per_second": 62.1068916065359
+      },
+      "timing": {
+        "total_ms": 1254.388699999894
+      }
+    },
+    {
+      "user": "Que garantia corresponde al servicio contratado",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que garantia corresponde al servicio contratado"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "garantia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que garantia corresponde al servicio contratado",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1935.079999999958,
+        "load_ms": 8.883,
+        "generation_ms": 306.885,
+        "tokens_per_second": 68.42954201085097
+      },
+      "timing": {
+        "total_ms": 1935.1236999999965
+      }
+    },
+    {
+      "user": "Hay ofertas autorizadas durante este mes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Hay ofertas autorizadas durante este mes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "ofertas"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Hay ofertas autorizadas durante este mes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1893.061699999962,
+        "load_ms": 7.8666,
+        "generation_ms": 308.61,
+        "tokens_per_second": 68.04704967434627
+      },
+      "timing": {
+        "total_ms": 1893.1085999999195
+      }
+    },
+    {
+      "user": "Ofrecen instalacion de motores espaciales",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Ofrecen instalacion de motores espaciales"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "motores",
+          "espaciales"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Ofrecen instalacion de motores espaciales",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1934.5411999999778,
+        "load_ms": 5.3017,
+        "generation_ms": 336.408,
+        "tokens_per_second": 68.3693610140068
+      },
+      "timing": {
+        "total_ms": 1934.5762000000104
+      }
+    },
+    {
+      "user": "Tengo una duda general",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "¿En qué puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Tengo una duda general",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1060.1176999999443,
+        "load_ms": 5.0976,
+        "generation_ms": 150.764,
+        "tokens_per_second": 72.96171499827544
+      },
+      "timing": {
+        "total_ms": 1060.1500999999698
+      }
+    },
+    {
+      "user": "Necesito informacion de almuerzo ejecutivo, no una reserva",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Necesito informacion de almuerzo ejecutivo, no una reserva",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1149.0698000000557,
+        "load_ms": 4.3049,
+        "generation_ms": 200.763,
+        "tokens_per_second": 54.79097244014086
+      },
+      "timing": {
+        "total_ms": 1149.1026999999303
+      }
+    },
+    {
+      "user": "En que ubicacion se encuentra el negocio",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Sazon del Prado de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1214.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "En que ubicacion se encuentra el negocio",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1183.1006000000052,
+        "load_ms": 8.2501,
+        "generation_ms": 258.785,
+        "tokens_per_second": 57.963174063411714
+      },
+      "timing": {
+        "total_ms": 1183.14029999997
+      }
+    },
+    {
+      "user": "Puedo pagar usando efectivo",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo pagar usando efectivo"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "pagar",
+          "efectivo"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo pagar usando efectivo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1781.0964000000386,
+        "load_ms": 7.6573,
+        "generation_ms": 277.056,
+        "tokens_per_second": 68.57819357819358
+      },
+      "timing": {
+        "total_ms": 1781.1321000000462
+      }
+    },
+    {
+      "user": "Que documento explica la politica de cancelaciones",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que documento explica la politica de cancelaciones"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "documento",
+          "cancelaciones"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Sazon del Prado de Ensayo: las cancelaciones y cambios se solicitan con 36 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-restaurante v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que documento explica la politica de cancelaciones",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1820.129600000102,
+        "load_ms": 6.7757,
+        "generation_ms": 322.74,
+        "tokens_per_second": 68.16632583503748
+      },
+      "timing": {
+        "total_ms": 1820.1663000000408
+      }
+    },
+    {
+      "user": "Quiero reservar almuerzo ejecutivo con Elena Prado 7 el 2027-01-05",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Te derivo a una persona del equipo para ayudarte. No se ha confirmado ninguna operacion.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2027-01-05"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quiero reservar almuerzo ejecutivo con Elena Prado 7 el 2027-01-05",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id",
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1930.0363999999827,
+        "load_ms": 5.9988,
+        "generation_ms": 190.764,
+        "tokens_per_second": 62.904950619613764
+      },
+      "timing": {
+        "total_ms": 1930.0701000000117
+      }
+    }
+  ]
+}

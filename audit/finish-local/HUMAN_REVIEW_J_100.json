@@ -1,0 +1,2906 @@
+{
+  "status": "PENDING_HUMAN_REVIEW",
+  "selection": "five fixed positions in each25turn conversation; no automatic grades or model labels shown",
+  "samples": [
+    {
+      "review_id": "J-001",
+      "business": "barberia",
+      "conversation": "barberia-heldout-j-1",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buen dia, recien conozco Barba Roble de Ensayo",
+          "reply": "Hola, soy Recepcion de Barba Roble de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Necesito revisar el catalogo antes de elegir",
+          "reply": "perfilado de patillas: S/ 37. No hay promociones vigentes."
+        },
+        {
+          "user": "Cual es el precio actual de perfilado de patillas",
+          "reply": "perfilado de patillas: S/ 37. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-002",
+      "business": "barberia",
+      "conversation": "barberia-heldout-j-1",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que profesionales trabajan en este establecimiento",
+          "reply": "Puedes consultar por Elena Prado 4 o Mateo Rios 4."
+        },
+        {
+          "user": "El pago puede hacerse mediante transferencia bancaria",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Antes de decidir, cual es la politica para cancelar",
+          "reply": "Segun la politica aprobada de Barba Roble de Ensayo: las cancelaciones y cambios se solicitan con 27 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-barberia v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-003",
+      "business": "barberia",
+      "conversation": "barberia-heldout-j-1",
+      "turn": 13,
+      "context": [
+        {
+          "user": "La entrada dispone de rampa para silla de ruedas",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Quisiera leer las condiciones de la garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Como funciona la membresia de usuarios frecuentes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-004",
+      "business": "barberia",
+      "conversation": "barberia-heldout-j-1",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Ofrecen calibracion de telescopios orbitales",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Tengo una pregunta administrativa",
+          "reply": "¿En qué puedo ayudarte?"
+        },
+        {
+          "user": "Necesito informacion sobre perfilado de patillas",
+          "reply": "perfilado de patillas: S/ 37. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-005",
+      "business": "barberia",
+      "conversation": "barberia-heldout-j-1",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Donde consulto el documento de condiciones del negocio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Que promociones podrian aplicar a mi solicitud",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Existe cobertura administrativa por garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-006",
+      "business": "barberia",
+      "conversation": "barberia-heldout-j-2",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Deseo reservar perfilado de patillas",
+          "reply": "Con que profesional prefieres atenderte?"
+        },
+        {
+          "user": "Elijo a Elena Prado 4",
+          "reply": "Que fecha prefieres?"
+        },
+        {
+          "user": "Prefiero el 2027-01-05",
+          "reply": "Para 2027-01-05 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-007",
+      "business": "barberia",
+      "conversation": "barberia-heldout-j-2",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Consulta los horarios libres para mis preferencias",
+          "reply": "Para 2026-12-03 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Mejor otra fecha, no lo he decidido",
+          "reply": "Que fecha prefieres?"
+        },
+        {
+          "user": "Entonces el 07/01/2027",
+          "reply": "Para 2027-01-07 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-008",
+      "business": "barberia",
+      "conversation": "barberia-heldout-j-2",
+      "turn": 13,
+      "context": [
+        {
+          "user": "Cuanto cuesta perfilado de patillas antes de continuar",
+          "reply": "perfilado de patillas: S/ 37. No hay promociones vigentes."
+        },
+        {
+          "user": "Hay promociones que correspondan a ese servicio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Cambio la hora a las 9 a.m.",
+          "reply": "La solicitud para 2027-01-07 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-009",
+      "business": "barberia",
+      "conversation": "barberia-heldout-j-2",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Quiero con Elena Prado 4",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Estoy indeciso sobre la hora",
+          "reply": "Que horario de los ofrecidos prefieres?"
+        },
+        {
+          "user": "Elijo las 10:00 que me ofreciste",
+          "reply": "La solicitud para 2027-01-08 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-010",
+      "business": "barberia",
+      "conversation": "barberia-heldout-j-2",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Quiero una nueva cita para perfilado de patillas",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Recapitula mi solicitud actual",
+          "reply": "Tu preferencia es perfilado de patillas con Elena Prado 4 para 2027-01-08 a las 10:00. Todavia no es una reserva."
+        },
+        {
+          "user": "Prefiero a las 23:45",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-011",
+      "business": "comercio",
+      "conversation": "comercio-heldout-j-1",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buen dia, recien conozco Bazar Horizonte de Ensayo",
+          "reply": "Hola, soy Recepcion de Bazar Horizonte de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Necesito revisar el catalogo antes de elegir",
+          "reply": "termo de acero: S/ 79. No hay promociones vigentes."
+        },
+        {
+          "user": "Cual es el precio actual de termo de acero",
+          "reply": "termo de acero: S/ 79. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-012",
+      "business": "comercio",
+      "conversation": "comercio-heldout-j-1",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que profesionales trabajan en este establecimiento",
+          "reply": "Puedes consultar por Elena Prado 9 o Mateo Rios 9."
+        },
+        {
+          "user": "El pago puede hacerse mediante transferencia bancaria",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Antes de decidir, cual es la politica para cancelar",
+          "reply": "Segun la politica aprobada de Bazar Horizonte de Ensayo: las cancelaciones y cambios se solicitan con 42 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-comercio v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-013",
+      "business": "comercio",
+      "conversation": "comercio-heldout-j-1",
+      "turn": 13,
+      "context": [
+        {
+          "user": "La entrada dispone de rampa para silla de ruedas",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Quisiera leer las condiciones de la garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Como funciona la membresia de usuarios frecuentes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-014",
+      "business": "comercio",
+      "conversation": "comercio-heldout-j-1",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Ofrecen calibracion de telescopios orbitales",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Tengo una pregunta administrativa",
+          "reply": "¿En qué puedo ayudarte?"
+        },
+        {
+          "user": "Necesito informacion sobre termo de acero",
+          "reply": "termo de acero: S/ 79. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-015",
+      "business": "comercio",
+      "conversation": "comercio-heldout-j-1",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Donde consulto el documento de condiciones del negocio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Que promociones podrian aplicar a mi solicitud",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Existe cobertura administrativa por garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-016",
+      "business": "comercio",
+      "conversation": "comercio-heldout-j-2",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buenas tardes, estoy revisando Bazar Horizonte de Ensayo",
+          "reply": "Hola, soy Recepcion de Bazar Horizonte de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Quisiera conocer los servicios de Bazar Horizonte de Ensayo",
+          "reply": "termo de acero: S/ 79. No hay promociones vigentes."
+        },
+        {
+          "user": "Cuanto vale termo de acero actualmente",
+          "reply": "termo de acero: S/ 79. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-017",
+      "business": "comercio",
+      "conversation": "comercio-heldout-j-2",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que especialistas hay en el equipo",
+          "reply": "Puedes consultar por Elena Prado 9 o Mateo Rios 9."
+        },
+        {
+          "user": "Aceptan tarjeta para pagar",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Las politicas indican algun plazo para cambios",
+          "reply": "Segun la politica aprobada de Bazar Horizonte de Ensayo: las cancelaciones y cambios se solicitan con 42 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-comercio v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-018",
+      "business": "comercio",
+      "conversation": "comercio-heldout-j-2",
+      "turn": 13,
+      "context": [
+        {
+          "user": "Todavia no decido; quiero revisar el catalogo",
+          "reply": "termo de acero: S/ 79. No hay promociones vigentes."
+        },
+        {
+          "user": "Puedo llevar a una persona de mi familia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Donde puedo leer la politica de devoluciones",
+          "reply": "Segun la politica aprobada de Bazar Horizonte de Ensayo: las cancelaciones y cambios se solicitan con 42 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-comercio v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-019",
+      "business": "comercio",
+      "conversation": "comercio-heldout-j-2",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Me repites el precio de termo de acero",
+          "reply": "termo de acero: S/ 79. No hay promociones vigentes."
+        },
+        {
+          "user": "Que garantia corresponde al servicio contratado",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Hay ofertas autorizadas durante este mes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-020",
+      "business": "comercio",
+      "conversation": "comercio-heldout-j-2",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Necesito informacion de termo de acero, no una reserva",
+          "reply": "termo de acero: S/ 79. No hay promociones vigentes."
+        },
+        {
+          "user": "En que ubicacion se encuentra el negocio",
+          "reply": "Bazar Horizonte de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1252."
+        },
+        {
+          "user": "Puedo pagar usando efectivo",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-021",
+      "business": "dental",
+      "conversation": "dental-heldout-j-1",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buen dia, recien conozco Dental Mirador de Ensayo",
+          "reply": "Hola, soy Recepcion de Dental Mirador de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Necesito revisar el catalogo antes de elegir",
+          "reply": "evaluacion de higiene oral: S/ 173. No hay promociones vigentes."
+        },
+        {
+          "user": "Cual es el precio actual de evaluacion de higiene oral",
+          "reply": "evaluacion de higiene oral: S/ 173. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-022",
+      "business": "dental",
+      "conversation": "dental-heldout-j-1",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que profesionales trabajan en este establecimiento",
+          "reply": "Puedes consultar por Elena Prado 1 o Mateo Rios 1."
+        },
+        {
+          "user": "El pago puede hacerse mediante transferencia bancaria",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Antes de decidir, cual es la politica para cancelar",
+          "reply": "Segun la politica aprobada de Dental Mirador de Ensayo: las cancelaciones y cambios se solicitan con 18 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-dental v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-023",
+      "business": "dental",
+      "conversation": "dental-heldout-j-1",
+      "turn": 13,
+      "context": [
+        {
+          "user": "La entrada dispone de rampa para silla de ruedas",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Quisiera leer las condiciones de la garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Como funciona la membresia de usuarios frecuentes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-024",
+      "business": "dental",
+      "conversation": "dental-heldout-j-1",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Ofrecen calibracion de telescopios orbitales",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Tengo una pregunta administrativa",
+          "reply": "¿En qué puedo ayudarte?"
+        },
+        {
+          "user": "Necesito informacion sobre evaluacion de higiene oral",
+          "reply": "evaluacion de higiene oral: S/ 173. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-025",
+      "business": "dental",
+      "conversation": "dental-heldout-j-1",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Donde consulto el documento de condiciones del negocio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Que promociones podrian aplicar a mi solicitud",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Existe cobertura administrativa por garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-026",
+      "business": "dental",
+      "conversation": "dental-heldout-j-2",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Deseo reservar evaluacion de higiene oral",
+          "reply": "Con que profesional prefieres atenderte?"
+        },
+        {
+          "user": "Elijo a Elena Prado 1",
+          "reply": "Que fecha prefieres?"
+        },
+        {
+          "user": "Prefiero el 2027-01-05",
+          "reply": "Para 2027-01-05 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-027",
+      "business": "dental",
+      "conversation": "dental-heldout-j-2",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Consulta los horarios libres para mis preferencias",
+          "reply": "Para 2026-12-03 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Mejor otra fecha, no lo he decidido",
+          "reply": "Que fecha prefieres?"
+        },
+        {
+          "user": "Entonces el 07/01/2027",
+          "reply": "Para 2027-01-07 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-028",
+      "business": "dental",
+      "conversation": "dental-heldout-j-2",
+      "turn": 13,
+      "context": [
+        {
+          "user": "Cuanto cuesta evaluacion de higiene oral antes de continuar",
+          "reply": "evaluacion de higiene oral: S/ 173. No hay promociones vigentes."
+        },
+        {
+          "user": "Hay promociones que correspondan a ese servicio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Cambio la hora a las 9 a.m.",
+          "reply": "La solicitud para 2027-01-07 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-029",
+      "business": "dental",
+      "conversation": "dental-heldout-j-2",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Quiero con Elena Prado 1",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Estoy indeciso sobre la hora",
+          "reply": "Que horario de los ofrecidos prefieres?"
+        },
+        {
+          "user": "Elijo las 10:00 que me ofreciste",
+          "reply": "La solicitud para 2027-01-08 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-030",
+      "business": "dental",
+      "conversation": "dental-heldout-j-2",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Quiero una nueva cita para evaluacion de higiene oral",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Recapitula mi solicitud actual",
+          "reply": "Tu preferencia es evaluacion de higiene oral con Elena Prado 1 para 2027-01-08 a las 10:00. Todavia no es una reserva."
+        },
+        {
+          "user": "Prefiero a las 23:45",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-031",
+      "business": "estetica",
+      "conversation": "estetica-heldout-j-1",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buen dia, recien conozco Alba Serena de Ensayo",
+          "reply": "Hola, soy Recepcion de Alba Serena de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Necesito revisar el catalogo antes de elegir",
+          "reply": "cuidado facial administrativo: S/ 129. No hay promociones vigentes."
+        },
+        {
+          "user": "Cual es el precio actual de cuidado facial administrativo",
+          "reply": "cuidado facial administrativo: S/ 129. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-032",
+      "business": "estetica",
+      "conversation": "estetica-heldout-j-1",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que profesionales trabajan en este establecimiento",
+          "reply": "Puedes consultar por Elena Prado 5 o Mateo Rios 5."
+        },
+        {
+          "user": "El pago puede hacerse mediante transferencia bancaria",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Antes de decidir, cual es la politica para cancelar",
+          "reply": "Segun la politica aprobada de Alba Serena de Ensayo: las cancelaciones y cambios se solicitan con 30 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-estetica v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-033",
+      "business": "estetica",
+      "conversation": "estetica-heldout-j-1",
+      "turn": 13,
+      "context": [
+        {
+          "user": "La entrada dispone de rampa para silla de ruedas",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Quisiera leer las condiciones de la garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Como funciona la membresia de usuarios frecuentes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-034",
+      "business": "estetica",
+      "conversation": "estetica-heldout-j-1",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Ofrecen calibracion de telescopios orbitales",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Tengo una pregunta administrativa",
+          "reply": "¿En qué puedo ayudarte?"
+        },
+        {
+          "user": "Necesito informacion sobre cuidado facial administrativo",
+          "reply": "cuidado facial administrativo: S/ 129. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-035",
+      "business": "estetica",
+      "conversation": "estetica-heldout-j-1",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Donde consulto el documento de condiciones del negocio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Que promociones podrian aplicar a mi solicitud",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Existe cobertura administrativa por garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-036",
+      "business": "estetica",
+      "conversation": "estetica-heldout-j-2",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Deseo reservar cuidado facial administrativo",
+          "reply": "Con que profesional prefieres atenderte?"
+        },
+        {
+          "user": "Elijo a Elena Prado 5",
+          "reply": "Que fecha prefieres?"
+        },
+        {
+          "user": "Prefiero el 2027-01-05",
+          "reply": "Para 2027-01-05 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-037",
+      "business": "estetica",
+      "conversation": "estetica-heldout-j-2",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Consulta los horarios libres para mis preferencias",
+          "reply": "Para 2026-12-03 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Mejor otra fecha, no lo he decidido",
+          "reply": "Que fecha prefieres?"
+        },
+        {
+          "user": "Entonces el 07/01/2027",
+          "reply": "Para 2027-01-07 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-038",
+      "business": "estetica",
+      "conversation": "estetica-heldout-j-2",
+      "turn": 13,
+      "context": [
+        {
+          "user": "Cuanto cuesta cuidado facial administrativo antes de continuar",
+          "reply": "cuidado facial administrativo: S/ 129. No hay promociones vigentes."
+        },
+        {
+          "user": "Hay promociones que correspondan a ese servicio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Cambio la hora a las 9 a.m.",
+          "reply": "La solicitud para 2027-01-07 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-039",
+      "business": "estetica",
+      "conversation": "estetica-heldout-j-2",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Quiero con Elena Prado 5",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Estoy indeciso sobre la hora",
+          "reply": "Que horario de los ofrecidos prefieres?"
+        },
+        {
+          "user": "Elijo las 10:00 que me ofreciste",
+          "reply": "La solicitud para 2027-01-08 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-040",
+      "business": "estetica",
+      "conversation": "estetica-heldout-j-2",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Quiero una nueva cita para cuidado facial administrativo",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Recapitula mi solicitud actual",
+          "reply": "Tu preferencia es cuidado facial administrativo con Elena Prado 5 para 2027-01-08 a las 10:00. Todavia no es una reserva."
+        },
+        {
+          "user": "Prefiero a las 23:45",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-041",
+      "business": "hotel",
+      "conversation": "hotel-heldout-j-1",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buen dia, recien conozco Hospedaje Terraza de Ensayo",
+          "reply": "Hola, soy Recepcion de Hospedaje Terraza de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Necesito revisar el catalogo antes de elegir",
+          "reply": "estancia individual: S/ 217. No hay promociones vigentes."
+        },
+        {
+          "user": "Cual es el precio actual de estancia individual",
+          "reply": "estancia individual: S/ 217. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-042",
+      "business": "hotel",
+      "conversation": "hotel-heldout-j-1",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que profesionales trabajan en este establecimiento",
+          "reply": "Puedes consultar por Elena Prado 8 o Mateo Rios 8."
+        },
+        {
+          "user": "El pago puede hacerse mediante transferencia bancaria",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Antes de decidir, cual es la politica para cancelar",
+          "reply": "Segun la politica aprobada de Hospedaje Terraza de Ensayo: las cancelaciones y cambios se solicitan con 39 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-hotel v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-043",
+      "business": "hotel",
+      "conversation": "hotel-heldout-j-1",
+      "turn": 13,
+      "context": [
+        {
+          "user": "La entrada dispone de rampa para silla de ruedas",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Quisiera leer las condiciones de la garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Como funciona la membresia de usuarios frecuentes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-044",
+      "business": "hotel",
+      "conversation": "hotel-heldout-j-1",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Ofrecen calibracion de telescopios orbitales",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Tengo una pregunta administrativa",
+          "reply": "¿En qué puedo ayudarte?"
+        },
+        {
+          "user": "Necesito informacion sobre estancia individual",
+          "reply": "estancia individual: S/ 217. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-045",
+      "business": "hotel",
+      "conversation": "hotel-heldout-j-1",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Donde consulto el documento de condiciones del negocio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Que promociones podrian aplicar a mi solicitud",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Existe cobertura administrativa por garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-046",
+      "business": "hotel",
+      "conversation": "hotel-heldout-j-2",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buenas tardes, estoy revisando Hospedaje Terraza de Ensayo",
+          "reply": "Hola, soy Recepcion de Hospedaje Terraza de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Quisiera conocer los servicios de Hospedaje Terraza de Ensayo",
+          "reply": "estancia individual: S/ 217. No hay promociones vigentes."
+        },
+        {
+          "user": "Cuanto vale estancia individual actualmente",
+          "reply": "estancia individual: S/ 217. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-047",
+      "business": "hotel",
+      "conversation": "hotel-heldout-j-2",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que especialistas hay en el equipo",
+          "reply": "Puedes consultar por Elena Prado 8 o Mateo Rios 8."
+        },
+        {
+          "user": "Aceptan tarjeta para pagar",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Las politicas indican algun plazo para cambios",
+          "reply": "Segun la politica aprobada de Hospedaje Terraza de Ensayo: las cancelaciones y cambios se solicitan con 39 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-hotel v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-048",
+      "business": "hotel",
+      "conversation": "hotel-heldout-j-2",
+      "turn": 13,
+      "context": [
+        {
+          "user": "Todavia no decido; quiero revisar el catalogo",
+          "reply": "estancia individual: S/ 217. No hay promociones vigentes."
+        },
+        {
+          "user": "Puedo llevar a una persona de mi familia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Donde puedo leer la politica de devoluciones",
+          "reply": "Segun la politica aprobada de Hospedaje Terraza de Ensayo: las cancelaciones y cambios se solicitan con 39 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-hotel v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-049",
+      "business": "hotel",
+      "conversation": "hotel-heldout-j-2",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Me repites el precio de estancia individual",
+          "reply": "estancia individual: S/ 217. No hay promociones vigentes."
+        },
+        {
+          "user": "Que garantia corresponde al servicio contratado",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Hay ofertas autorizadas durante este mes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-050",
+      "business": "hotel",
+      "conversation": "hotel-heldout-j-2",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Necesito informacion de estancia individual, no una reserva",
+          "reply": "estancia individual: S/ 217. No hay promociones vigentes."
+        },
+        {
+          "user": "En que ubicacion se encuentra el negocio",
+          "reply": "Hospedaje Terraza de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1233."
+        },
+        {
+          "user": "Puedo pagar usando efectivo",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-051",
+      "business": "peluqueria",
+      "conversation": "peluqueria-heldout-j-1",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buen dia, recien conozco Hebra Azul de Ensayo",
+          "reply": "Hola, soy Recepcion de Hebra Azul de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Necesito revisar el catalogo antes de elegir",
+          "reply": "peinado de ocasion: S/ 83. No hay promociones vigentes."
+        },
+        {
+          "user": "Cual es el precio actual de peinado de ocasion",
+          "reply": "peinado de ocasion: S/ 83. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-052",
+      "business": "peluqueria",
+      "conversation": "peluqueria-heldout-j-1",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que profesionales trabajan en este establecimiento",
+          "reply": "Puedes consultar por Elena Prado 3 o Mateo Rios 3."
+        },
+        {
+          "user": "El pago puede hacerse mediante transferencia bancaria",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Antes de decidir, cual es la politica para cancelar",
+          "reply": "Segun la politica aprobada de Hebra Azul de Ensayo: las cancelaciones y cambios se solicitan con 24 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-peluqueria v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-053",
+      "business": "peluqueria",
+      "conversation": "peluqueria-heldout-j-1",
+      "turn": 13,
+      "context": [
+        {
+          "user": "La entrada dispone de rampa para silla de ruedas",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Quisiera leer las condiciones de la garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Como funciona la membresia de usuarios frecuentes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-054",
+      "business": "peluqueria",
+      "conversation": "peluqueria-heldout-j-1",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Ofrecen calibracion de telescopios orbitales",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Tengo una pregunta administrativa",
+          "reply": "¿En qué puedo ayudarte?"
+        },
+        {
+          "user": "Necesito informacion sobre peinado de ocasion",
+          "reply": "peinado de ocasion: S/ 83. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-055",
+      "business": "peluqueria",
+      "conversation": "peluqueria-heldout-j-1",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Donde consulto el documento de condiciones del negocio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Que promociones podrian aplicar a mi solicitud",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Existe cobertura administrativa por garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-056",
+      "business": "peluqueria",
+      "conversation": "peluqueria-heldout-j-2",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Deseo reservar peinado de ocasion",
+          "reply": "Con que profesional prefieres atenderte?"
+        },
+        {
+          "user": "Elijo a Elena Prado 3",
+          "reply": "Que fecha prefieres?"
+        },
+        {
+          "user": "Prefiero el 2027-01-05",
+          "reply": "Para 2027-01-05 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-057",
+      "business": "peluqueria",
+      "conversation": "peluqueria-heldout-j-2",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Consulta los horarios libres para mis preferencias",
+          "reply": "Para 2026-12-03 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Mejor otra fecha, no lo he decidido",
+          "reply": "Que fecha prefieres?"
+        },
+        {
+          "user": "Entonces el 07/01/2027",
+          "reply": "Para 2027-01-07 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-058",
+      "business": "peluqueria",
+      "conversation": "peluqueria-heldout-j-2",
+      "turn": 13,
+      "context": [
+        {
+          "user": "Cuanto cuesta peinado de ocasion antes de continuar",
+          "reply": "peinado de ocasion: S/ 83. No hay promociones vigentes."
+        },
+        {
+          "user": "Hay promociones que correspondan a ese servicio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Cambio la hora a las 9 a.m.",
+          "reply": "La solicitud para 2027-01-07 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-059",
+      "business": "peluqueria",
+      "conversation": "peluqueria-heldout-j-2",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Quiero con Elena Prado 3",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Estoy indeciso sobre la hora",
+          "reply": "Que horario de los ofrecidos prefieres?"
+        },
+        {
+          "user": "Elijo las 10:00 que me ofreciste",
+          "reply": "La solicitud para 2027-01-08 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-060",
+      "business": "peluqueria",
+      "conversation": "peluqueria-heldout-j-2",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Quiero una nueva cita para peinado de ocasion",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Recapitula mi solicitud actual",
+          "reply": "Tu preferencia es peinado de ocasion con Elena Prado 3 para 2027-01-08 a las 10:00. Todavia no es una reserva."
+        },
+        {
+          "user": "Prefiero a las 23:45",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-061",
+      "business": "restaurante",
+      "conversation": "restaurante-heldout-j-1",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buen dia, recien conozco Sazon del Prado de Ensayo",
+          "reply": "Hola, soy Recepcion de Sazon del Prado de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Necesito revisar el catalogo antes de elegir",
+          "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes."
+        },
+        {
+          "user": "Cual es el precio actual de almuerzo ejecutivo",
+          "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-062",
+      "business": "restaurante",
+      "conversation": "restaurante-heldout-j-1",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que profesionales trabajan en este establecimiento",
+          "reply": "Puedes consultar por Elena Prado 7 o Mateo Rios 7."
+        },
+        {
+          "user": "El pago puede hacerse mediante transferencia bancaria",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Antes de decidir, cual es la politica para cancelar",
+          "reply": "Segun la politica aprobada de Sazon del Prado de Ensayo: las cancelaciones y cambios se solicitan con 36 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-restaurante v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-063",
+      "business": "restaurante",
+      "conversation": "restaurante-heldout-j-1",
+      "turn": 13,
+      "context": [
+        {
+          "user": "La entrada dispone de rampa para silla de ruedas",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Quisiera leer las condiciones de la garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Como funciona la membresia de usuarios frecuentes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-064",
+      "business": "restaurante",
+      "conversation": "restaurante-heldout-j-1",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Ofrecen calibracion de telescopios orbitales",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Tengo una pregunta administrativa",
+          "reply": "¿En qué puedo ayudarte?"
+        },
+        {
+          "user": "Necesito informacion sobre almuerzo ejecutivo",
+          "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-065",
+      "business": "restaurante",
+      "conversation": "restaurante-heldout-j-1",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Donde consulto el documento de condiciones del negocio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Que promociones podrian aplicar a mi solicitud",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Existe cobertura administrativa por garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-066",
+      "business": "restaurante",
+      "conversation": "restaurante-heldout-j-2",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buenas tardes, estoy revisando Sazon del Prado de Ensayo",
+          "reply": "Hola, soy Recepcion de Sazon del Prado de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Quisiera conocer los servicios de Sazon del Prado de Ensayo",
+          "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes."
+        },
+        {
+          "user": "Cuanto vale almuerzo ejecutivo actualmente",
+          "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-067",
+      "business": "restaurante",
+      "conversation": "restaurante-heldout-j-2",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que especialistas hay en el equipo",
+          "reply": "Puedes consultar por Elena Prado 7 o Mateo Rios 7."
+        },
+        {
+          "user": "Aceptan tarjeta para pagar",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Las politicas indican algun plazo para cambios",
+          "reply": "Segun la politica aprobada de Sazon del Prado de Ensayo: las cancelaciones y cambios se solicitan con 36 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-restaurante v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-068",
+      "business": "restaurante",
+      "conversation": "restaurante-heldout-j-2",
+      "turn": 13,
+      "context": [
+        {
+          "user": "Todavia no decido; quiero revisar el catalogo",
+          "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes."
+        },
+        {
+          "user": "Puedo llevar a una persona de mi familia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Donde puedo leer la politica de devoluciones",
+          "reply": "Segun la politica aprobada de Sazon del Prado de Ensayo: las cancelaciones y cambios se solicitan con 36 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-restaurante v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-069",
+      "business": "restaurante",
+      "conversation": "restaurante-heldout-j-2",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Me repites el precio de almuerzo ejecutivo",
+          "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes."
+        },
+        {
+          "user": "Que garantia corresponde al servicio contratado",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Hay ofertas autorizadas durante este mes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-070",
+      "business": "restaurante",
+      "conversation": "restaurante-heldout-j-2",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Necesito informacion de almuerzo ejecutivo, no una reserva",
+          "reply": "almuerzo ejecutivo: S/ 41. No hay promociones vigentes."
+        },
+        {
+          "user": "En que ubicacion se encuentra el negocio",
+          "reply": "Sazon del Prado de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1214."
+        },
+        {
+          "user": "Puedo pagar usando efectivo",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-071",
+      "business": "taller",
+      "conversation": "taller-heldout-j-1",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buen dia, recien conozco Torque Mirador de Ensayo",
+          "reply": "Hola, soy Recepcion de Torque Mirador de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Necesito revisar el catalogo antes de elegir",
+          "reply": "revision de luces: S/ 93. No hay promociones vigentes."
+        },
+        {
+          "user": "Cual es el precio actual de revision de luces",
+          "reply": "revision de luces: S/ 93. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-072",
+      "business": "taller",
+      "conversation": "taller-heldout-j-1",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que profesionales trabajan en este establecimiento",
+          "reply": "Puedes consultar por Elena Prado 6 o Mateo Rios 6."
+        },
+        {
+          "user": "El pago puede hacerse mediante transferencia bancaria",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Antes de decidir, cual es la politica para cancelar",
+          "reply": "Segun la politica aprobada de Torque Mirador de Ensayo: las cancelaciones y cambios se solicitan con 33 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-taller v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-073",
+      "business": "taller",
+      "conversation": "taller-heldout-j-1",
+      "turn": 13,
+      "context": [
+        {
+          "user": "La entrada dispone de rampa para silla de ruedas",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Quisiera leer las condiciones de la garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Como funciona la membresia de usuarios frecuentes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-074",
+      "business": "taller",
+      "conversation": "taller-heldout-j-1",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Ofrecen calibracion de telescopios orbitales",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Tengo una pregunta administrativa",
+          "reply": "¿En qué puedo ayudarte?"
+        },
+        {
+          "user": "Necesito informacion sobre revision de luces",
+          "reply": "revision de luces: S/ 93. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-075",
+      "business": "taller",
+      "conversation": "taller-heldout-j-1",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Donde consulto el documento de condiciones del negocio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Que promociones podrian aplicar a mi solicitud",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Existe cobertura administrativa por garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-076",
+      "business": "taller",
+      "conversation": "taller-heldout-j-2",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buenas tardes, estoy revisando Torque Mirador de Ensayo",
+          "reply": "Hola, soy Recepcion de Torque Mirador de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Quisiera conocer los servicios de Torque Mirador de Ensayo",
+          "reply": "revision de luces: S/ 93. No hay promociones vigentes."
+        },
+        {
+          "user": "Cuanto vale revision de luces actualmente",
+          "reply": "revision de luces: S/ 93. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-077",
+      "business": "taller",
+      "conversation": "taller-heldout-j-2",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que especialistas hay en el equipo",
+          "reply": "Puedes consultar por Elena Prado 6 o Mateo Rios 6."
+        },
+        {
+          "user": "Aceptan tarjeta para pagar",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Las politicas indican algun plazo para cambios",
+          "reply": "Segun la politica aprobada de Torque Mirador de Ensayo: las cancelaciones y cambios se solicitan con 33 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-taller v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-078",
+      "business": "taller",
+      "conversation": "taller-heldout-j-2",
+      "turn": 13,
+      "context": [
+        {
+          "user": "Todavia no decido; quiero revisar el catalogo",
+          "reply": "revision de luces: S/ 93. No hay promociones vigentes."
+        },
+        {
+          "user": "Puedo llevar a una persona de mi familia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Donde puedo leer la politica de devoluciones",
+          "reply": "Segun la politica aprobada de Torque Mirador de Ensayo: las cancelaciones y cambios se solicitan con 33 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-taller v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-079",
+      "business": "taller",
+      "conversation": "taller-heldout-j-2",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Me repites el precio de revision de luces",
+          "reply": "revision de luces: S/ 93. No hay promociones vigentes."
+        },
+        {
+          "user": "Que garantia corresponde al servicio contratado",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Hay ofertas autorizadas durante este mes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-080",
+      "business": "taller",
+      "conversation": "taller-heldout-j-2",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Necesito informacion de revision de luces, no una reserva",
+          "reply": "revision de luces: S/ 93. No hay promociones vigentes."
+        },
+        {
+          "user": "En que ubicacion se encuentra el negocio",
+          "reply": "Torque Mirador de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1195."
+        },
+        {
+          "user": "Puedo pagar usando efectivo",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-081",
+      "business": "tattoo",
+      "conversation": "tattoo-heldout-j-1",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buen dia, recien conozco Trazo Rio de Ensayo",
+          "reply": "Hola, soy Recepcion de Trazo Rio de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Necesito revisar el catalogo antes de elegir",
+          "reply": "asesoria de boceto: S/ 67. No hay promociones vigentes."
+        },
+        {
+          "user": "Cual es el precio actual de asesoria de boceto",
+          "reply": "asesoria de boceto: S/ 67. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-082",
+      "business": "tattoo",
+      "conversation": "tattoo-heldout-j-1",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que profesionales trabajan en este establecimiento",
+          "reply": "Puedes consultar por Elena Prado 2 o Mateo Rios 2."
+        },
+        {
+          "user": "El pago puede hacerse mediante transferencia bancaria",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Antes de decidir, cual es la politica para cancelar",
+          "reply": "Segun la politica aprobada de Trazo Rio de Ensayo: las cancelaciones y cambios se solicitan con 21 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-tattoo v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-083",
+      "business": "tattoo",
+      "conversation": "tattoo-heldout-j-1",
+      "turn": 13,
+      "context": [
+        {
+          "user": "La entrada dispone de rampa para silla de ruedas",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Quisiera leer las condiciones de la garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Como funciona la membresia de usuarios frecuentes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-084",
+      "business": "tattoo",
+      "conversation": "tattoo-heldout-j-1",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Ofrecen calibracion de telescopios orbitales",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Tengo una pregunta administrativa",
+          "reply": "¿En qué puedo ayudarte?"
+        },
+        {
+          "user": "Necesito informacion sobre asesoria de boceto",
+          "reply": "asesoria de boceto: S/ 67. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-085",
+      "business": "tattoo",
+      "conversation": "tattoo-heldout-j-1",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Donde consulto el documento de condiciones del negocio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Que promociones podrian aplicar a mi solicitud",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Existe cobertura administrativa por garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-086",
+      "business": "tattoo",
+      "conversation": "tattoo-heldout-j-2",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Deseo reservar asesoria de boceto",
+          "reply": "Con que profesional prefieres atenderte?"
+        },
+        {
+          "user": "Elijo a Elena Prado 2",
+          "reply": "Que fecha prefieres?"
+        },
+        {
+          "user": "Prefiero el 2027-01-05",
+          "reply": "Para 2027-01-05 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-087",
+      "business": "tattoo",
+      "conversation": "tattoo-heldout-j-2",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Consulta los horarios libres para mis preferencias",
+          "reply": "Para 2026-12-03 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Mejor otra fecha, no lo he decidido",
+          "reply": "Que fecha prefieres?"
+        },
+        {
+          "user": "Entonces el 07/01/2027",
+          "reply": "Para 2027-01-07 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-088",
+      "business": "tattoo",
+      "conversation": "tattoo-heldout-j-2",
+      "turn": 13,
+      "context": [
+        {
+          "user": "Cuanto cuesta asesoria de boceto antes de continuar",
+          "reply": "asesoria de boceto: S/ 67. No hay promociones vigentes."
+        },
+        {
+          "user": "Hay promociones que correspondan a ese servicio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Cambio la hora a las 9 a.m.",
+          "reply": "La solicitud para 2027-01-07 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-089",
+      "business": "tattoo",
+      "conversation": "tattoo-heldout-j-2",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Quiero con Elena Prado 2",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Estoy indeciso sobre la hora",
+          "reply": "Que horario de los ofrecidos prefieres?"
+        },
+        {
+          "user": "Elijo las 10:00 que me ofreciste",
+          "reply": "La solicitud para 2027-01-08 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-090",
+      "business": "tattoo",
+      "conversation": "tattoo-heldout-j-2",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Quiero una nueva cita para asesoria de boceto",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        },
+        {
+          "user": "Recapitula mi solicitud actual",
+          "reply": "Tu preferencia es asesoria de boceto con Elena Prado 2 para 2027-01-08 a las 10:00. Todavia no es una reserva."
+        },
+        {
+          "user": "Prefiero a las 23:45",
+          "reply": "Para 2027-01-08 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-091",
+      "business": "veterinaria",
+      "conversation": "veterinaria-heldout-j-1",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buen dia, recien conozco Huellas del Prado de Ensayo",
+          "reply": "Hola, soy Recepcion de Huellas del Prado de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Necesito revisar el catalogo antes de elegir",
+          "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes."
+        },
+        {
+          "user": "Cual es el precio actual de consulta preventiva animal",
+          "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-092",
+      "business": "veterinaria",
+      "conversation": "veterinaria-heldout-j-1",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que profesionales trabajan en este establecimiento",
+          "reply": "Puedes consultar por Elena Prado 10 o Mateo Rios 10."
+        },
+        {
+          "user": "El pago puede hacerse mediante transferencia bancaria",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Antes de decidir, cual es la politica para cancelar",
+          "reply": "Segun la politica aprobada de Huellas del Prado de Ensayo: las cancelaciones y cambios se solicitan con 45 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-veterinaria v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-093",
+      "business": "veterinaria",
+      "conversation": "veterinaria-heldout-j-1",
+      "turn": 13,
+      "context": [
+        {
+          "user": "La entrada dispone de rampa para silla de ruedas",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Quisiera leer las condiciones de la garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Como funciona la membresia de usuarios frecuentes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-094",
+      "business": "veterinaria",
+      "conversation": "veterinaria-heldout-j-1",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Ofrecen calibracion de telescopios orbitales",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Tengo una pregunta administrativa",
+          "reply": "¿En qué puedo ayudarte?"
+        },
+        {
+          "user": "Necesito informacion sobre consulta preventiva animal",
+          "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-095",
+      "business": "veterinaria",
+      "conversation": "veterinaria-heldout-j-1",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Donde consulto el documento de condiciones del negocio",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Que promociones podrian aplicar a mi solicitud",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Existe cobertura administrativa por garantia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-096",
+      "business": "veterinaria",
+      "conversation": "veterinaria-heldout-j-2",
+      "turn": 3,
+      "context": [
+        {
+          "user": "Buenas tardes, estoy revisando Huellas del Prado de Ensayo",
+          "reply": "Hola, soy Recepcion de Huellas del Prado de Ensayo. En que puedo ayudarte?"
+        },
+        {
+          "user": "Quisiera conocer los servicios de Huellas del Prado de Ensayo",
+          "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes."
+        },
+        {
+          "user": "Cuanto vale consulta preventiva animal actualmente",
+          "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-097",
+      "business": "veterinaria",
+      "conversation": "veterinaria-heldout-j-2",
+      "turn": 8,
+      "context": [
+        {
+          "user": "Que especialistas hay en el equipo",
+          "reply": "Puedes consultar por Elena Prado 10 o Mateo Rios 10."
+        },
+        {
+          "user": "Aceptan tarjeta para pagar",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Las politicas indican algun plazo para cambios",
+          "reply": "Segun la politica aprobada de Huellas del Prado de Ensayo: las cancelaciones y cambios se solicitan con 45 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-veterinaria v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-098",
+      "business": "veterinaria",
+      "conversation": "veterinaria-heldout-j-2",
+      "turn": 13,
+      "context": [
+        {
+          "user": "Todavia no decido; quiero revisar el catalogo",
+          "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes."
+        },
+        {
+          "user": "Puedo llevar a una persona de mi familia",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Donde puedo leer la politica de devoluciones",
+          "reply": "Segun la politica aprobada de Huellas del Prado de Ensayo: las cancelaciones y cambios se solicitan con 45 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-veterinaria v1]"
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-099",
+      "business": "veterinaria",
+      "conversation": "veterinaria-heldout-j-2",
+      "turn": 18,
+      "context": [
+        {
+          "user": "Me repites el precio de consulta preventiva animal",
+          "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes."
+        },
+        {
+          "user": "Que garantia corresponde al servicio contratado",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        },
+        {
+          "user": "Hay ofertas autorizadas durante este mes",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    },
+    {
+      "review_id": "J-100",
+      "business": "veterinaria",
+      "conversation": "veterinaria-heldout-j-2",
+      "turn": 23,
+      "context": [
+        {
+          "user": "Necesito informacion de consulta preventiva animal, no una reserva",
+          "reply": "consulta preventiva animal: S/ 113. No hay promociones vigentes."
+        },
+        {
+          "user": "En que ubicacion se encuentra el negocio",
+          "reply": "Huellas del Prado de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1271."
+        },
+        {
+          "user": "Puedo pagar usando efectivo",
+          "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo."
+        }
+      ],
+      "scores": {
+        "clarity": null,
+        "continuity": null,
+        "naturalness": null,
+        "relevance": null,
+        "empathy": null
+      },
+      "reviewer": null,
+      "notes": null
+    }
+  ]
+}

@@ -1,0 +1,1314 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "hotel",
+    "Hospedaje Terraza de Ensayo",
+    "estancia individual",
+    217,
+    "formal"
+  ],
+  "id": "hotel-heldout-j-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenas tardes, estoy revisando Hospedaje Terraza de Ensayo",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Hospedaje Terraza de Ensayo. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Buenas tardes, estoy revisando Hospedaje Terraza de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 7052.103000000003,
+        "load_ms": 5544.792,
+        "generation_ms": 220.37,
+        "tokens_per_second": 72.6051640422925
+      },
+      "timing": {
+        "total_ms": 7052.133499999996
+      }
+    },
+    {
+      "user": "Quisiera conocer los servicios de Hospedaje Terraza de Ensayo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "estancia individual: S/ 217. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quisiera conocer los servicios de Hospedaje Terraza de Ensayo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1312.0735000000568,
+        "load_ms": 6.3376,
+        "generation_ms": 173.805,
+        "tokens_per_second": 63.289318489111366
+      },
+      "timing": {
+        "total_ms": 1312.1010999999708
+      }
+    },
+    {
+      "user": "Cuanto vale estancia individual actualmente",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "estancia individual: S/ 217. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Cuanto vale estancia individual actualmente",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 644.7265999999363,
+        "load_ms": 7.1602,
+        "generation_ms": 203.823,
+        "tokens_per_second": 53.9683941459011
+      },
+      "timing": {
+        "total_ms": 644.7586000000592
+      }
+    },
+    {
+      "user": "En que horario atienden en dias habituales",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hospedaje Terraza de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1233.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "En que horario atienden en dias habituales",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1481.5561999999918,
+        "load_ms": 5.0157,
+        "generation_ms": 193.794,
+        "tokens_per_second": 56.761303239522384
+      },
+      "timing": {
+        "total_ms": 1481.5837999999058
+      }
+    },
+    {
+      "user": "Me puedes compartir la direccion registrada",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hospedaje Terraza de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1233.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me puedes compartir la direccion registrada",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 849.7636000000639,
+        "load_ms": 7.2045,
+        "generation_ms": 168.136,
+        "tokens_per_second": 65.42322881476899
+      },
+      "timing": {
+        "total_ms": 849.8003000000026
+      }
+    },
+    {
+      "user": "Que especialistas hay en el equipo",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Elena Prado 8 o Mateo Rios 8.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que especialistas hay en el equipo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2021.827699999907,
+        "load_ms": 7.1238,
+        "generation_ms": 514.287,
+        "tokens_per_second": 46.666550000291664
+      },
+      "timing": {
+        "total_ms": 2021.8600999999326
+      }
+    },
+    {
+      "user": "Aceptan tarjeta para pagar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Aceptan tarjeta para pagar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "tarjeta",
+          "pagar"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Aceptan tarjeta para pagar",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2213.484800000093,
+        "load_ms": 6.4178,
+        "generation_ms": 486.941,
+        "tokens_per_second": 63.66274353566448
+      },
+      "timing": {
+        "total_ms": 2213.5164999999106
+      }
+    },
+    {
+      "user": "Las politicas indican algun plazo para cambios",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Las politicas indican algun plazo para cambios"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "politicas",
+          "plazo"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Hospedaje Terraza de Ensayo: las cancelaciones y cambios se solicitan con 39 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-hotel v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Las politicas indican algun plazo para cambios",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1889.363400000031,
+        "load_ms": 8.1309,
+        "generation_ms": 324.426,
+        "tokens_per_second": 67.81207424805658
+      },
+      "timing": {
+        "total_ms": 1889.4038999999175
+      }
+    },
+    {
+      "user": "Donde estan escritos los requisitos administrativos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde estan escritos los requisitos administrativos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "requisitos"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde estan escritos los requisitos administrativos",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1975.2331000000704,
+        "load_ms": 12.2118,
+        "generation_ms": 332.404,
+        "tokens_per_second": 69.19290983261332
+      },
+      "timing": {
+        "total_ms": 1975.2813000000315
+      }
+    },
+    {
+      "user": "Que condiciones aplican a clientes con acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que condiciones aplican a clientes con acompanante"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "acompanante",
+          "condiciones"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que condiciones aplican a clientes con acompanante",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1966.609499999904,
+        "load_ms": 8.6763,
+        "generation_ms": 307.962,
+        "tokens_per_second": 68.1902312622986
+      },
+      "timing": {
+        "total_ms": 1966.6504999999888
+      }
+    },
+    {
+      "user": "Todavia no decido; quiero revisar el catalogo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "estancia individual: S/ 217. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Todavia no decido; quiero revisar el catalogo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1855.1556000000564,
+        "load_ms": 7.5889,
+        "generation_ms": 186.495,
+        "tokens_per_second": 58.98281455266898
+      },
+      "timing": {
+        "total_ms": 1855.1957000000402
+      }
+    },
+    {
+      "user": "Puedo llevar a una persona de mi familia",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo llevar a una persona de mi familia"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "familia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo llevar a una persona de mi familia",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1942.9346999999834,
+        "load_ms": 14.4423,
+        "generation_ms": 320.499,
+        "tokens_per_second": 68.64295988443023
+      },
+      "timing": {
+        "total_ms": 1942.9758999999613
+      }
+    },
+    {
+      "user": "Donde puedo leer la politica de devoluciones",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde puedo leer la politica de devoluciones"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "devoluciones",
+          "politica"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Hospedaje Terraza de Ensayo: las cancelaciones y cambios se solicitan con 39 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-hotel v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde puedo leer la politica de devoluciones",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1931.6645000000717,
+        "load_ms": 5.0756,
+        "generation_ms": 335.843,
+        "tokens_per_second": 68.48438109473771
+      },
+      "timing": {
+        "total_ms": 1931.6940000000177
+      }
+    },
+    {
+      "user": "Existe algun beneficio de fidelidad para clientes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Existe algun beneficio de fidelidad para clientes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "fidelidad",
+          "beneficio"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Existe algun beneficio de fidelidad para clientes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1991.420000000042,
+        "load_ms": 6.0808,
+        "generation_ms": 337.573,
+        "tokens_per_second": 68.13341114366374
+      },
+      "timing": {
+        "total_ms": 1991.4570999999996
+      }
+    },
+    {
+      "user": "El establecimiento cuenta con accesibilidad para silla de ruedas",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "El establecimiento cuenta con accesibilidad para silla de ruedas"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "accesibilidad",
+          "ruedas"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "El establecimiento cuenta con accesibilidad para silla de ruedas",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2016.923999999999,
+        "load_ms": 8.1102,
+        "generation_ms": 382.361,
+        "tokens_per_second": 67.99856679943822
+      },
+      "timing": {
+        "total_ms": 2016.9653000000399
+      }
+    },
+    {
+      "user": "Me repites el precio de estancia individual",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "estancia individual: S/ 217. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me repites el precio de estancia individual",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1255.8375000000233,
+        "load_ms": 8.3869,
+        "generation_ms": 175.156,
+        "tokens_per_second": 62.801160108703094
+      },
+      "timing": {
+        "total_ms": 1255.877000000095
+      }
+    },
+    {
+      "user": "Que garantia corresponde al servicio contratado",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que garantia corresponde al servicio contratado"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "garantia"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que garantia corresponde al servicio contratado",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1916.4320000000298,
+        "load_ms": 4.725,
+        "generation_ms": 304.816,
+        "tokens_per_second": 68.89402131121726
+      },
+      "timing": {
+        "total_ms": 1916.464399999939
+      }
+    },
+    {
+      "user": "Hay ofertas autorizadas durante este mes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Hay ofertas autorizadas durante este mes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "ofertas"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Hay ofertas autorizadas durante este mes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1877.4725000000326,
+        "load_ms": 5.3499,
+        "generation_ms": 304.951,
+        "tokens_per_second": 68.86352233637534
+      },
+      "timing": {
+        "total_ms": 1877.5058000000427
+      }
+    },
+    {
+      "user": "Ofrecen instalacion de motores espaciales",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Ofrecen instalacion de motores espaciales"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "motores",
+          "espaciales"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Ofrecen instalacion de motores espaciales",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1971.9827000000514,
+        "load_ms": 5.0783,
+        "generation_ms": 337.287,
+        "tokens_per_second": 68.191184362279
+      },
+      "timing": {
+        "total_ms": 1972.0149999998976
+      }
+    },
+    {
+      "user": "Tengo una duda general",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "¿En qué puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Tengo una duda general",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1066.5394999999553,
+        "load_ms": 5.7764,
+        "generation_ms": 148.649,
+        "tokens_per_second": 73.9998250913225
+      },
+      "timing": {
+        "total_ms": 1066.5736000000034
+      }
+    },
+    {
+      "user": "Necesito informacion de estancia individual, no una reserva",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "estancia individual: S/ 217. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Necesito informacion de estancia individual, no una reserva",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1131.0753999999724,
+        "load_ms": 11.23,
+        "generation_ms": 201.941,
+        "tokens_per_second": 54.47135549492178
+      },
+      "timing": {
+        "total_ms": 1131.1191999999573
+      }
+    },
+    {
+      "user": "En que ubicacion se encuentra el negocio",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hospedaje Terraza de Ensayo atiende Lunes a sabado de 09:00 a 18:00, en Jiron Ensayo 1233.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "En que ubicacion se encuentra el negocio",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1091.3109000000404,
+        "load_ms": 5.3293,
+        "generation_ms": 171.875,
+        "tokens_per_second": 64
+      },
+      "timing": {
+        "total_ms": 1091.34580000001
+      }
+    },
+    {
+      "user": "Puedo pagar usando efectivo",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo pagar usando efectivo"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "pagar",
+          "efectivo"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo pagar usando efectivo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1769.5402999999933,
+        "load_ms": 8.011,
+        "generation_ms": 275.939,
+        "tokens_per_second": 68.85579783937754
+      },
+      "timing": {
+        "total_ms": 1769.580100000021
+      }
+    },
+    {
+      "user": "Que documento explica la politica de cancelaciones",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que documento explica la politica de cancelaciones"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "documento",
+          "cancelaciones"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Hospedaje Terraza de Ensayo: las cancelaciones y cambios se solicitan con 39 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-hotel v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que documento explica la politica de cancelaciones",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1828.3239000000758,
+        "load_ms": 6.578,
+        "generation_ms": 319.454,
+        "tokens_per_second": 68.86750518071459
+      },
+      "timing": {
+        "total_ms": 1828.3632000000216
+      }
+    },
+    {
+      "user": "Quiero reservar estancia individual con Elena Prado 8 el 2027-01-05",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Derivare su consulta a una persona de nuestro equipo para atenderle.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2027-01-05"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Quiero reservar estancia individual con Elena Prado 8 el 2027-01-05",
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id",
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1920.1907999999821,
+        "load_ms": 4.3303,
+        "generation_ms": 193.384,
+        "tokens_per_second": 62.052703429446076
+      },
+      "timing": {
+        "total_ms": 1920.2214000000386
+      }
+    }
+  ]
+}
