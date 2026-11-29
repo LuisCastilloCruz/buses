@@ -46,3 +46,16 @@ Actualizacion posterior a H:regresion temporal27/27, invalidacion de fecha y tok
 
 
 Regresion I final i-after-topic-safety:500/500,50/50 por giro,p50=1846,46ms,p95=2727,22ms,p99=7234,97ms. Es conjunto conocido, no acredita nueva generalizacion. Wrapper reanudoMySQLcorrectamente. Limite clinico nativo:12/12 conproveedor espia yMySQLreal,fixtures revertidos;presentacionUTF8/repeticion de saludo6/6. Helper de expectativas:14tests relacionados,1000veredictosH/I anteriores sin cambios. J aun noejecutada.
+
+
+## Repeticion posterior a la correccion de cambios de cita
+
+- E2E real: Dental, Tattoo y generico 42/42 cada uno; recuperacion con Ollama real aprobada.
+- Smoke: 20 etapas aprobadas; regresion nueva 7/7 tras reproducir 3 fallos.
+- Chrome: paneles originales y etapas posteriores aprobadas; 9 controles de dashboards cargados, 5 genericos y 7 del agente real.
+- Integracion: 13 etapas directas aprobadas; persistencia y flujos anidados aprobados. Concurrencia 2/5/10/25 aprobada; 50 bloqueado por techo de conexiones. El perfil conserva exit2.
+- Cola: 102 turnos, niveles 1/2/3, objetivos de latencia aprobados; ninguna duplicacion observada.
+- J independiente: 500/500; 50/50 por giro; 190 hashes intactos. Revision humana pendiente.
+- Restauracion: cinco bases, 1.425 tablas, diez bundles y 10.224 archivos; hashes exactos y prueba PHP recuperada 7/7.
+
+Ver INFORME_RESULTADOS.md, VALIDATION_AFTER_CHANGE.json, NATIVE_QUEUE_REPEAT.json, MATRIZ_COHERENCIA.md y RECOVERY_FINAL.json. Ninguna prueba externa se atribuye como aprobada.

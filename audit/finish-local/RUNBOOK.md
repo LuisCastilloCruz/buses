@@ -47,7 +47,7 @@ Tras suspension, comprobar Git, CHECKPOINT.md, puertos, propietarios y logs priv
 
 ## Recuperacion
 
-Existe restauracion comprobada de cinco bases ficticias y 1425 tablas, con igualdad de conteos y digests. Los respaldos privados estan fuera del repositorio en `C:\Users\luis castillo\MultiFactura-private-backups`. Cada respaldo incluye manifiesto y hashes. Un bundle incremental requiere el commit base indicado en su manifiesto; verificarlo antes de recuperar. No restaurar sobre bases existentes: crear destino nuevo, comprobar puertos y nombres y comparar los digests.
+Existe restauracion comprobada de cinco bases ficticias y 1425 tablas, con igualdad de conteos y digests. Los respaldos privados estan fuera del repositorio; consultar sus ubicaciones exclusivamente en el manifiesto privado local. Cada respaldo incluye manifiesto y hashes. Un bundle incremental requiere el commit base indicado en su manifiesto; verificarlo antes de recuperar. No restaurar sobre bases existentes: crear destino nuevo, comprobar puertos y nombres y comparar los digests.
 
 ## Limites
 

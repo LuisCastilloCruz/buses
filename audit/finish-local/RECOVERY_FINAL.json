@@ -1,0 +1,17 @@
+{
+  "database_count": 5,
+  "table_count": 1425,
+  "row_counts_and_digests_match": true,
+  "recovered_public_commit": "975a5f17d2439d36180ad148358a88d0f041a92e",
+  "git_files": 10224,
+  "fsck_passed": true,
+  "checkout_verified": true,
+  "no_alternates": true,
+  "bundle_chain_count": 10,
+  "restored_frozen_hashes_verified": 190,
+  "restored_php_checks": 7,
+  "restored_php_failures": 0,
+  "source_services_resumed": true,
+  "private_details": "Retained locally, excluded from publication",
+  "limitation": "Code and fictional databases restored independently; not a new Windows installation or a second500turn run."
+}

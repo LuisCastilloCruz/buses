@@ -51,6 +51,6 @@ Desde el worktree: `powershell -NoProfile -File native-lab/start-finish-local.ps
 
 Las credenciales permanecen en `.native-runtime/ACCESS.txt` y en el archivo privado de la cuarta empresa. RUNBOOK.md explica configuracion, perfiles de prueba y recuperacion. ACCEPTANCE.md separa estados por funcion. MATRIZ_COHERENCIA.md, VALIDATION_AFTER_CHANGE.json, NATIVE_QUEUE_REPEAT.json y SECURITY_TARGETED.md delimitan las pruebas. CHECKPOINT.md indica el siguiente paso seguro.
 
-Los respaldos privados permanecen fuera del repositorio. El resumen de su comprobacion posterior a J se registra en RECOVERY_FINAL.json cuando concluya la recuperacion Git. No se publican dumps, claves ni configuracion privada.
+Los respaldos privados permanecen fuera del repositorio. RECOVERY_FINAL.json acredita cinco bases y 1.425 tablas restauradas, mas 10.224 archivos Git desde diez bundles sin alternates. Los 190 hashes de J coinciden y la regresion PHP recuperada paso 7/7. No equivale a instalar desde cero otro Windows ni a repetir 500 turnos en la copia. Las ubicaciones y los manifiestos privados no se publican. No se publican dumps, claves ni configuracion privada.
 
 Rama: https://github.com/LuisCastilloCruz/buses/tree/feature/multifactura-aireception-finish-local . No se hizo merge ni despliegue.

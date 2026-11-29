@@ -85,3 +85,7 @@ Published seal ec03188d, effective source12b8d269,190hashes verified. Master `.n
 
 ## J independiente ejecutado, MySQL reanudado
 quality-20261128-214540:500/500,50/50cada giro,190hashes verificados sin cambios. p50/p95/p99=1877,51/2906,25/7052,13ms. Wrapper termino0 y reanudo13329; max_connections20. Sin inferencia/carga activa. Siguiente: respaldo/restore5bases y bundleGit privado, reportes de aceptacion y publicacion final. Revision humana pendiente; no aptitud productiva.
+
+
+## Verificacion posterior a J
+Restauracion comprobada: cinco bases, 1.425 tablas y 10.224 archivos Git desde diez bundles; fsck y checkout correctos, sin alternates. Los 190 hashes de J coinciden exactamente y la prueba PHP recuperada pasa 7/7. Detalles y ubicaciones permanecen solo en el manifiesto privado local. Servicios existentes reanudados; proveedores externos desactivados. No evaluador ni generador de carga activo. Quedan 510 jobs historicos de fixtures en la cola general y cero failed_jobs; no fueron drenados. La carga uso una cola exclusiva y verifico su vaciado. Revision humana, modernizacion del legado y proveedores externos siguen pendientes. No reconstruir ni borrar evidencia al retomar.

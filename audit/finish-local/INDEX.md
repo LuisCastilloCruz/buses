@@ -10,6 +10,7 @@ Trabajo en curso. Ningun documento de esta carpeta certifica aptitud productiva,
 - [Resultados](TEST_RESULTS.md): cada suite acredita solo su alcance.
 - [Errores y correcciones](ERRORS_FIXED.md): incluye intentos fallidos.
 - [Checkpoint](CHECKPOINT.md): leer antes de reanudar tras una interrupcion.
+- [Recuperacion comprobada](RECOVERY_FINAL.json): resultados agregados; ubicaciones y manifiestos privados no publicados.
 - [Runbook de esta HP](RUNBOOK.md): comandos, servicios, credenciales privadas y recuperacion.
 
 ## Calidad, persistencia y rendimiento
