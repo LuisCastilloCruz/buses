@@ -1,0 +1,16 @@
+$loader = require $root . '/vendor/autoload.php';
+// Shared dependencies are read-only; application classes belong to THIS worktree.
+$loader->setPsr4('App\\', $root.'/app');
+$loader->setPsr4('Modules\\', $root.'/modules');
+$loader->setPsr4('Tests\\', $root.'/tests');
+$localMap=[];
+foreach($loader->getClassMap() as $class=>$file){
+ $normalized=str_replace('\\','/',$file);
+ foreach(['app','modules','database','tests'] as $dir){
+  $marker='/'.$dir.'/';$pos=strpos($normalized,$marker);
+  if($pos!==false && strpos(substr($normalized,0,$pos),'/vendor/')===false){
+   $candidate=$root.substr($normalized,$pos);if(is_file($candidate))$localMap[$class]=$candidate;
+  }
+ }
+}
+$loader->addClassMap($localMap);

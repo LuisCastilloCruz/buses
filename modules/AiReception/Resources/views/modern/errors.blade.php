@@ -1,0 +1,1 @@
+@if(isset($errors) && $errors->any())<div class="ar-note ar-note-error" role="alert"><strong>Revisa los campos antes de guardar</strong><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>@endif

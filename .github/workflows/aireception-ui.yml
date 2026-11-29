@@ -1,0 +1,23 @@
+name: AiReception UI isolation checks
+on:
+  push:
+    branches: [feature/aireception-ui-modern]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  presentation-static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+      - run: python ui-lab/static.py
+      - run: node --check public/js/aireception-modern.js
+      - run: node --check public/js/aireception-modern-agenda.js
+      - run: python ui-lab/scan.py
+      - run: echo 'Static presentation checks only. Chrome, MySQL and real Ollama run in the isolated HP laboratory.'
