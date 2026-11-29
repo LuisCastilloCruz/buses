@@ -1,0 +1,532 @@
+{
+  "implementation_commit": "6e480cd4681d81cc6c91bdd151988a37a1537d22",
+  "render": [
+    {
+      "host": "dental",
+      "route": "/aireception/overview",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 0,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Recepción y consumo",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "screenshots": [
+        "screenshots/overview.png",
+        "screenshots/overview-768.png",
+        "screenshots/overview-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/aireception/calendar",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 3,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Agenda de citas",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "screenshots": [
+        "screenshots/calendar.png",
+        "screenshots/calendar-768.png",
+        "screenshots/calendar-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/aireception/professionals",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 3,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Agenda de citas",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "page_header_identical": true,
+      "screenshots": [
+        "screenshots/professionals.png",
+        "screenshots/professionals-768.png",
+        "screenshots/professionals-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/aireception/services",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 3,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Agenda de citas",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "page_header_identical": true,
+      "screenshots": [
+        "screenshots/services.png",
+        "screenshots/services-768.png",
+        "screenshots/services-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/aireception/settings",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 3,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Agenda de citas",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "page_header_identical": true,
+      "screenshots": [
+        "screenshots/settings.png",
+        "screenshots/settings-768.png",
+        "screenshots/settings-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/aireception/inbox",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 1,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Bandeja de mensajes",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "screenshots": [
+        "screenshots/inbox.png",
+        "screenshots/inbox-768.png",
+        "screenshots/inbox-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/aireception/conversations",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 286,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Conversaciones",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "screenshots": [
+        "screenshots/conversations.png",
+        "screenshots/conversations-768.png",
+        "screenshots/conversations-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/aireception/agent-settings",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 1,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Tu recepcionista IA",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "screenshots": [
+        "screenshots/agent-settings.png",
+        "screenshots/agent-settings-768.png",
+        "screenshots/agent-settings-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/aireception/knowledge",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 4,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Base de conocimiento",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "screenshots": [
+        "screenshots/knowledge.png",
+        "screenshots/knowledge-768.png",
+        "screenshots/knowledge-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/aireception/channels",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 1,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "WhatsApp sandbox",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "screenshots": [
+        "screenshots/channels.png",
+        "screenshots/channels-768.png",
+        "screenshots/channels-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/aireception/automations",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 102,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Automatizaciones",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "screenshots": [
+        "screenshots/automations.png",
+        "screenshots/automations-768.png",
+        "screenshots/automations-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/aireception/agent",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 3,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Agenda de citas",
+        "scrollWidth": 1145,
+        "width": 1145,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "screenshots": [
+        "screenshots/agent.png",
+        "screenshots/agent-768.png",
+        "screenshots/agent-390.png"
+      ]
+    },
+    {
+      "host": "dental",
+      "route": "/odontologia/calendar",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": null
+    },
+    {
+      "host": "dental",
+      "route": "/dashboard",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": null
+    },
+    {
+      "host": "system",
+      "route": "/aireception-management",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": {
+        "forms": 6,
+        "csrf": true,
+        "secretsEmpty": true,
+        "title": "Planes y suscripciones",
+        "scrollWidth": 1293,
+        "width": 1293,
+        "overflow768": false,
+        "overflow390": false
+      },
+      "screenshots": [
+        "screenshots/management.png",
+        "screenshots/management-768.png",
+        "screenshots/management-390.png"
+      ]
+    },
+    {
+      "host": "system",
+      "route": "/clients",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": null
+    },
+    {
+      "host": "comercio",
+      "route": "/dashboard",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": null
+    },
+    {
+      "host": "comercio",
+      "route": "/pos",
+      "navbar_identical": true,
+      "sidebar_identical": true,
+      "checks": null
+    }
+  ],
+  "functional": [
+    {
+      "suite": "functional-1795991385014",
+      "checks": [
+        {
+          "label": "Services is its own catalogue",
+          "passed": true
+        },
+        {
+          "label": "Service edit saved with existing catalogue contract",
+          "passed": true
+        },
+        {
+          "label": "Professional created from real form",
+          "passed": true
+        },
+        {
+          "label": "Agenda policies section visible",
+          "passed": true
+        },
+        {
+          "label": "Closed dialogs are invisible",
+          "passed": true
+        },
+        {
+          "label": "Calendar creates persisted confirmed booking",
+          "passed": true
+        },
+        {
+          "label": "Booking rescheduled through existing UI",
+          "passed": true
+        },
+        {
+          "label": "Booking cancelled and retained in calendar",
+          "passed": true
+        },
+        {
+          "label": "Day week month controls use real calendar",
+          "passed": true
+        },
+        {
+          "label": "Knowledge search filters sources",
+          "passed": true
+        },
+        {
+          "label": "Source update requires full content and renewed approval",
+          "passed": true
+        },
+        {
+          "label": "Knowledge version update saved",
+          "passed": true
+        },
+        {
+          "label": "Agent preview reflects authorized text only",
+          "passed": true
+        },
+        {
+          "label": "Agent save never preloads secrets",
+          "passed": true
+        },
+        {
+          "label": "Conversation action preserves selected thread",
+          "passed": true
+        },
+        {
+          "label": "Human reply saved and rendered",
+          "passed": true
+        },
+        {
+          "label": "Automation policy saved with unchanged controls",
+          "passed": true
+        },
+        {
+          "label": "Reception chat receives authorized backend reply",
+          "passed": true
+        },
+        {
+          "label": "Inbox search available",
+          "passed": true
+        },
+        {
+          "label": "Superadmin plan form saved",
+          "passed": true
+        },
+        {
+          "label": "Non-subscribed commerce cannot access AiReception",
+          "passed": true
+        }
+      ],
+      "javascript_errors": []
+    },
+    {
+      "suite": "functional-1795991253142",
+      "checks": [
+        {
+          "label": "Channel saved disabled; no invented Meta connection",
+          "passed": true
+        },
+        {
+          "label": "Channel secrets not preloaded",
+          "passed": true
+        },
+        {
+          "label": "Inbox identity verification form submitted",
+          "passed": true
+        },
+        {
+          "label": "Consent form saved in fictional tenant",
+          "passed": true
+        },
+        {
+          "label": "Test knowledge source removed through original action",
+          "passed": true
+        },
+        {
+          "label": "Superadmin plan form saved",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied overview",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied calendar",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied professionals",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied services",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied settings",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied inbox",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied conversations",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied agent-settings",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied knowledge",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied channels",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied automations",
+          "passed": true
+        },
+        {
+          "label": "Commerce denied agent",
+          "passed": true
+        }
+      ],
+      "javascript_errors": []
+    },
+    {
+      "suite": "edit-and-errors",
+      "checks": [
+        {
+          "label": "Professional hours edit saved through original form",
+          "passed": true
+        },
+        {
+          "label": "Rejected reply stays in UI with controlled error",
+          "passed": true
+        }
+      ],
+      "javascript_errors": []
+    }
+  ],
+  "e2e": [
+    {
+      "tenant": "dental",
+      "assertions": 42,
+      "model": "real qwen3:1.7b",
+      "fictional": true,
+      "external_delivery": "simulated"
+    },
+    {
+      "tenant": "tattoo",
+      "assertions": 42,
+      "model": "real qwen3:1.7b",
+      "fictional": true,
+      "external_delivery": "simulated"
+    }
+  ],
+  "static_assertions": 248,
+  "mysql": {
+    "database_port": 13339,
+    "tenant": "dental",
+    "ui_bookings": 4,
+    "all_cancelled": true,
+    "events": {
+      "book": 4,
+      "reschedule": 4,
+      "cancel": 4
+    }
+  },
+  "secret_scan": {
+    "files": 36,
+    "findings": []
+  }
+}

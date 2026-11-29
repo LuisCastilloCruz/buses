@@ -7,4 +7,4 @@ Implementación y pruebas locales finalizadas para el alcance visual; ver `INFOR
 - Capturas finales sin desbordamientos, navbar/sidebar idénticos.
 - Servicios propios: HTTP 8893, MySQL 13339, gateway 8911. PIDs/configuración privados en `.native-runtime`.
 - No reinicializar ni restaurar automáticamente. `ui-lab/start.ps1` conserva los procesos y datos existentes.
-- Próximo paso seguro: verificar bundle, publicación de la rama UI y estado de Actions. La publicación definitiva se registra en `PUBLICACION.md`.
+- Rama UI publicada; CI estático aprobado en la revisión documentada en `PUBLICACION.md`. Próximo uso seguro: abrir el laboratorio o reanudar los runners opt-in; no requiere reconstrucción.
