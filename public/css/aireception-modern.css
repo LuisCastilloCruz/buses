@@ -19,3 +19,4 @@
 .ar-modern .ar-month-heading{padding:12px;text-align:center;background:var(--ar-surface);font-size:12px;font-weight:700}.ar-modern .ar-month-spacer{background:var(--ar-surface);border-bottom:1px solid var(--ar-line)}
 
 .ar-modern [data-form-feedback]{grid-column:1/-1;margin-bottom:14px}.ar-modern .ar-contact [data-form-feedback]{font-size:12px}
+.ar-modern .config-row{flex-wrap:wrap;align-items:flex-start}.ar-modern .config-row>div{flex:1 1 250px;min-width:0;overflow-wrap:anywhere}.ar-modern .config-row>button{flex:0 0 auto}
