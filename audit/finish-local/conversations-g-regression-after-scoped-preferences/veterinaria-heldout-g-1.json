@@ -1,0 +1,1288 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "veterinaria",
+    "Veterinaria Cedro Ficticia",
+    "orientacion veterinaria administrativa",
+    106,
+    "cordial"
+  ],
+  "id": "veterinaria-heldout-g-1",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenas, me orientas por favor",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Veterinaria Cedro Ficticia. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 7983.383099999977,
+        "load_ms": 6504.8062,
+        "generation_ms": 271.658,
+        "tokens_per_second": 58.897584462817214
+      },
+      "timing": {
+        "total_ms": 7983.415000000037
+      }
+    },
+    {
+      "user": "Que puedo encontrar en el catalogo de Veterinaria Cedro Ficticia",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion veterinaria administrativa: S/ 106. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1142.9004999999888,
+        "load_ms": 11.7156,
+        "generation_ms": 224.911,
+        "tokens_per_second": 48.90823481288154
+      },
+      "timing": {
+        "total_ms": 1142.9751999999862
+      }
+    },
+    {
+      "user": "Me dicen cuanto sale orientacion veterinaria administrativa",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion veterinaria administrativa: S/ 106. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 611.4282000000821,
+        "load_ms": 13.5394,
+        "generation_ms": 219.609,
+        "tokens_per_second": 50.08902185247417
+      },
+      "timing": {
+        "total_ms": 611.4664999999804
+      }
+    },
+    {
+      "user": "Y cuanto vale exactamente",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion veterinaria administrativa: S/ 106. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 708.9322999999858,
+        "load_ms": 13.2083,
+        "generation_ms": 228.543,
+        "tokens_per_second": 48.130986291419994
+      },
+      "timing": {
+        "total_ms": 708.9812000000384
+      }
+    },
+    {
+      "user": "A que hora puedo encontrar abierto el negocio",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Veterinaria Cedro Ficticia atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 363.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2117.094299999997,
+        "load_ms": 14.301,
+        "generation_ms": 248.97,
+        "tokens_per_second": 44.18202996344941
+      },
+      "timing": {
+        "total_ms": 2117.142700000084
+      }
+    },
+    {
+      "user": "Donde se encuentra el establecimiento",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Veterinaria Cedro Ficticia atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 363.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1630.5829999999842,
+        "load_ms": 12.9683,
+        "generation_ms": 234.57,
+        "tokens_per_second": 46.894317261371874
+      },
+      "timing": {
+        "total_ms": 1630.656799999997
+      }
+    },
+    {
+      "user": "Quienes forman el equipo de atencion",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Elena Vera o Bruno Duran.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 865.4442999999737,
+        "load_ms": 11.7055,
+        "generation_ms": 270.613,
+        "tokens_per_second": 48.039081640571595
+      },
+      "timing": {
+        "total_ms": 865.5013000000035
+      }
+    },
+    {
+      "user": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo pagar con transferencia bancaria"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "transfer",
+          "pago",
+          "banc"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1933.3698999999324,
+        "load_ms": 10.9102,
+        "generation_ms": 371.299,
+        "tokens_per_second": 56.558191646085774
+      },
+      "timing": {
+        "total_ms": 1933.4189999999944
+      }
+    },
+    {
+      "user": "Que condiciones tienen para atender a alguien nuevo",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que condiciones tienen para atender a alguien nuevo"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "condicion",
+          "nuevo",
+          "atencion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1307.8649000000441,
+        "load_ms": 14.4044,
+        "generation_ms": 414.085,
+        "tokens_per_second": 50.71422534020793
+      },
+      "timing": {
+        "total_ms": 1307.9147000000812
+      }
+    },
+    {
+      "user": "Existe algun descuento autorizado para este mes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Existe algun descuento autorizado para este mes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "descuento",
+          "mes",
+          "promoc"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1321.7703999999212,
+        "load_ms": 14.897,
+        "generation_ms": 407.314,
+        "tokens_per_second": 54.01238356648679
+      },
+      "timing": {
+        "total_ms": 1321.8362000000197
+      }
+    },
+    {
+      "user": "Quisiera informacion sobre orientacion veterinaria administrativa",
+      "expected": [
+        "list_services",
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion veterinaria administrativa: S/ 106. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1211.3664000000572,
+        "load_ms": 12.4252,
+        "generation_ms": 240.604,
+        "tokens_per_second": 45.71827567288989
+      },
+      "timing": {
+        "total_ms": 1211.4097999999067
+      }
+    },
+    {
+      "user": "Con cuanto plazo se solicita un cambio de fecha",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Con cuanto plazo se solicita un cambio de fecha"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "plazo",
+          "cambi",
+          "fecha"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1551.124700000044,
+        "load_ms": 14.555,
+        "generation_ms": 577.377,
+        "tokens_per_second": 53.69108918436307
+      },
+      "timing": {
+        "total_ms": 1551.1744999999646
+      }
+    },
+    {
+      "user": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Si necesito cancelar, cuanto tiempo antes debo avisar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "cancel",
+          "avis",
+          "tiempo"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Veterinaria Cedro Ficticia: las cancelaciones y cambios se solicitan con 21 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-veterinaria v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1266.3050000000512,
+        "load_ms": 13.4633,
+        "generation_ms": 461.573,
+        "tokens_per_second": 54.16261349775658
+      },
+      "timing": {
+        "total_ms": 1266.3745000000345
+      }
+    },
+    {
+      "user": "Hay alguna penalidad cuando llego tarde",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Hay alguna penalidad cuando llego tarde /no_think"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "penal",
+          "tarde"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1358.252199999988,
+        "load_ms": 12.1287,
+        "generation_ms": 441.361,
+        "tokens_per_second": 54.37725580647135
+      },
+      "timing": {
+        "total_ms": 1358.3057000000263
+      }
+    },
+    {
+      "user": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Trabajan con reparacion de radares marinos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "radar",
+          "reparacion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1391.8371999999508,
+        "load_ms": 11.5912,
+        "generation_ms": 439.396,
+        "tokens_per_second": 54.62043350417391
+      },
+      "timing": {
+        "total_ms": 1391.9089000000386
+      }
+    },
+    {
+      "user": "Me muestras otra vez el precio de orientacion veterinaria administrativa",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion veterinaria administrativa: S/ 106. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1262.4797999999719,
+        "load_ms": 15.58,
+        "generation_ms": 227.205,
+        "tokens_per_second": 48.41442749939482
+      },
+      "timing": {
+        "total_ms": 1262.5176999999676
+      }
+    },
+    {
+      "user": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Se permite ir con un acompanante"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "acompan"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1355.689699999988,
+        "load_ms": 14.8111,
+        "generation_ms": 344.634,
+        "tokens_per_second": 55.13095051561947
+      },
+      "timing": {
+        "total_ms": 1355.7431000000797
+      }
+    },
+    {
+      "user": "Necesito informacion sobre los documentos requeridos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "documentos requeridos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "document",
+          "requisit"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1254.627300000051,
+        "load_ms": 12.3727,
+        "generation_ms": 290.096,
+        "tokens_per_second": 55.15415586564447
+      },
+      "timing": {
+        "total_ms": 1254.6790000000037
+      }
+    },
+    {
+      "user": "Cual es la politica de uso de mis datos personales",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "política de uso de mis datos personales"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "datos",
+          "politic",
+          "privacidad"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1477.3974999999627,
+        "load_ms": 13.408,
+        "generation_ms": 536.472,
+        "tokens_per_second": 54.05687528892469
+      },
+      "timing": {
+        "total_ms": 1477.461999999825
+      }
+    },
+    {
+      "user": "Quisiera conocer las condiciones de devolucion",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "condiciones de devolucion"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "devolu",
+          "condicion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1221.4858000001404,
+        "load_ms": 13.704,
+        "generation_ms": 313.378,
+        "tokens_per_second": 54.247585982423786
+      },
+      "timing": {
+        "total_ms": 1221.5381000000052
+      }
+    },
+    {
+      "user": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Veterinaria Cedro Ficticia atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 363.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1201.4932000001427,
+        "load_ms": 11.34,
+        "generation_ms": 232.96,
+        "tokens_per_second": 47.21840659340659
+      },
+      "timing": {
+        "total_ms": 1201.5441000000574
+      }
+    },
+    {
+      "user": "Que horario general manejan los viernes",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Veterinaria Cedro Ficticia atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 363.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1147.9851999999955,
+        "load_ms": 13.9551,
+        "generation_ms": 262.413,
+        "tokens_per_second": 41.91865494468643
+      },
+      "timing": {
+        "total_ms": 1148.030899999896
+      }
+    },
+    {
+      "user": "No busco una cita, solo consultar el catalogo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion veterinaria administrativa: S/ 106. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1317.5080999999773,
+        "load_ms": 13.8227,
+        "generation_ms": 223.971,
+        "tokens_per_second": 49.11350130150778
+      },
+      "timing": {
+        "total_ms": 1317.5692000000272
+      }
+    },
+    {
+      "user": "No me queda claro si hay promociones verificadas",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "promociones verificadas"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "promoc"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1484.4274999999907,
+        "load_ms": 11.5209,
+        "generation_ms": 338.496,
+        "tokens_per_second": 53.17640385706182
+      },
+      "timing": {
+        "total_ms": 1484.4950000001118
+      }
+    },
+    {
+      "user": "Me hicieron esperar y quiero dejar un reclamo",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Lamento la molestia. Te derivo a una persona del equipo para revisar tu caso.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1807.9862999999896,
+        "load_ms": 10.814,
+        "generation_ms": 240.886,
+        "tokens_per_second": 49.816095580482056
+      },
+      "timing": {
+        "total_ms": 1808.0541000000667
+      }
+    }
+  ]
+}

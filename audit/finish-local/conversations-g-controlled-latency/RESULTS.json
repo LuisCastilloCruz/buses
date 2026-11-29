@@ -1,0 +1,31 @@
+{
+  "identity": {
+    "code": "653ab8d00878048caec8bac5d23982e24f1e22fac8a4e865767c9cffdba90ff3",
+    "dataset": "16ad1b959bc92a45d4aaa1ca43d0876c70bf6e5d2b833fa75066ef8c0ff8b447",
+    "cases": {
+      "dental-heldout-g-1": 25,
+      "dental-heldout-g-2": 25,
+      "tattoo-heldout-g-1": 25,
+      "tattoo-heldout-g-2": 25
+    },
+    "lowMemory": false,
+    "stress": false
+  },
+  "resumed": false,
+  "retention": "2m",
+  "kind": "real Ollama + actual PHP selection/policy + fictional fact backend",
+  "started": "2026-11-28T23:27:38.733Z",
+  "manifest_sha256": "13f9b331d9dd31cdd233183daa0e27a18b84a11d003400d7a045eb3096c36f1d",
+  "levels": [
+    {
+      "clients": 1,
+      "conversations": 4,
+      "turns": 100,
+      "elapsed_ms": 239865.6844,
+      "model_calls": 100,
+      "acknowledgements": 0
+    }
+  ],
+  "samples": [],
+  "limits": "No external API. Clinical or financial facts never generated. Human language ratings pending."
+}

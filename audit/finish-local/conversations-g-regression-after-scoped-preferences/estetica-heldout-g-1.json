@@ -1,0 +1,1288 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "estetica",
+    "Estetica Lirio Ficticia",
+    "orientacion estetica administrativa",
+    82,
+    "formal"
+  ],
+  "id": "estetica-heldout-g-1",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenas, me orientas por favor",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Estetica Lirio Ficticia. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 8298.849099999992,
+        "load_ms": 6649.5305,
+        "generation_ms": 291.73,
+        "tokens_per_second": 54.8452336064169
+      },
+      "timing": {
+        "total_ms": 8298.890000000014
+      }
+    },
+    {
+      "user": "Que puedo encontrar en el catalogo de Estetica Lirio Ficticia",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion estetica administrativa: S/ 82. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1177.461500000034,
+        "load_ms": 10.3316,
+        "generation_ms": 225.978,
+        "tokens_per_second": 48.67730487038561
+      },
+      "timing": {
+        "total_ms": 1177.503000000026
+      }
+    },
+    {
+      "user": "Me dicen cuanto sale orientacion estetica administrativa",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion estetica administrativa: S/ 82. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 622.6975999999559,
+        "load_ms": 14.4838,
+        "generation_ms": 218.753,
+        "tokens_per_second": 50.285024662518914
+      },
+      "timing": {
+        "total_ms": 622.7532999999821
+      }
+    },
+    {
+      "user": "Y cuanto vale exactamente",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion estetica administrativa: S/ 82. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 698.369400000025,
+        "load_ms": 10.6637,
+        "generation_ms": 225.796,
+        "tokens_per_second": 48.71654059416465
+      },
+      "timing": {
+        "total_ms": 698.4190000000526
+      }
+    },
+    {
+      "user": "A que hora puedo encontrar abierto el negocio",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Estetica Lirio Ficticia atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 278.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2300.8990999999805,
+        "load_ms": 15.0111,
+        "generation_ms": 282.465,
+        "tokens_per_second": 38.94287787867523
+      },
+      "timing": {
+        "total_ms": 2300.9590000000317
+      }
+    },
+    {
+      "user": "Donde se encuentra el establecimiento",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Estetica Lirio Ficticia atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 278.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1623.8001999999979,
+        "load_ms": 11.3463,
+        "generation_ms": 224.863,
+        "tokens_per_second": 48.91867492651081
+      },
+      "timing": {
+        "total_ms": 1623.8527999999933
+      }
+    },
+    {
+      "user": "Quienes forman el equipo de atencion",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Elena Prado o Bruno Nieto.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 883.5157999999938,
+        "load_ms": 13.0784,
+        "generation_ms": 271.498,
+        "tokens_per_second": 47.882489005443865
+      },
+      "timing": {
+        "total_ms": 883.5819999999949
+      }
+    },
+    {
+      "user": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Pagar con transferencia bancaria"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "transfer",
+          "pago",
+          "banc"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1913.983499999973,
+        "load_ms": 12.8329,
+        "generation_ms": 353.333,
+        "tokens_per_second": 53.773635635505315
+      },
+      "timing": {
+        "total_ms": 1914.0481000000145
+      }
+    },
+    {
+      "user": "Que condiciones tienen para atender a alguien nuevo",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que condiciones tienen para atender a alguien nuevo"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "condicion",
+          "nuevo",
+          "atencion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1371.4944999999716,
+        "load_ms": 12.5916,
+        "generation_ms": 418.468,
+        "tokens_per_second": 50.18304864410182
+      },
+      "timing": {
+        "total_ms": 1371.5484999999753
+      }
+    },
+    {
+      "user": "Existe algun descuento autorizado para este mes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Existe algun descuento autorizado para este mes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "descuento",
+          "mes",
+          "promoc"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1386.7995999999694,
+        "load_ms": 14.0618,
+        "generation_ms": 438.264,
+        "tokens_per_second": 50.19805414088312
+      },
+      "timing": {
+        "total_ms": 1386.8596999999718
+      }
+    },
+    {
+      "user": "Quisiera informacion sobre orientacion estetica administrativa",
+      "expected": [
+        "list_services",
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion estetica administrativa: S/ 82. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1228.505300000019,
+        "load_ms": 13.2828,
+        "generation_ms": 227.228,
+        "tokens_per_second": 48.409526994912596
+      },
+      "timing": {
+        "total_ms": 1228.5849000000162
+      }
+    },
+    {
+      "user": "Con cuanto plazo se solicita un cambio de fecha",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "plazo para cambio de fecha"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "plazo",
+          "cambi",
+          "fecha"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1444.5707999999868,
+        "load_ms": 11.9574,
+        "generation_ms": 469.3,
+        "tokens_per_second": 55.4016620498615
+      },
+      "timing": {
+        "total_ms": 1444.639199999976
+      }
+    },
+    {
+      "user": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Si necesito cancelar, cuanto tiempo antes debo avisar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "cancel",
+          "avis",
+          "tiempo"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Estetica Lirio Ficticia: las cancelaciones y cambios se solicitan con 16 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-estetica v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1255.0752999999677,
+        "load_ms": 15.3434,
+        "generation_ms": 452.677,
+        "tokens_per_second": 55.22701617267942
+      },
+      "timing": {
+        "total_ms": 1255.1261999999988
+      }
+    },
+    {
+      "user": "Hay alguna penalidad cuando llego tarde",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Hay alguna penalidad cuando llego tarde /no_think"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "penal",
+          "tarde"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1436.4530999999843,
+        "load_ms": 14.4566,
+        "generation_ms": 456.725,
+        "tokens_per_second": 52.54803218566971
+      },
+      "timing": {
+        "total_ms": 1436.497800000012
+      }
+    },
+    {
+      "user": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Trabajan con reparacion de radares marinos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "radar",
+          "reparacion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1398.6693000000087,
+        "load_ms": 9.4985,
+        "generation_ms": 445.099,
+        "tokens_per_second": 53.92058845335532
+      },
+      "timing": {
+        "total_ms": 1398.7509000000427
+      }
+    },
+    {
+      "user": "Me muestras otra vez el precio de orientacion estetica administrativa",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion estetica administrativa: S/ 82. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1254.2946999999695,
+        "load_ms": 11.4283,
+        "generation_ms": 216.746,
+        "tokens_per_second": 50.75064822418868
+      },
+      "timing": {
+        "total_ms": 1254.367499999993
+      }
+    },
+    {
+      "user": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Se permite ir con un acompanante"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "acompan"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1377.4923999999883,
+        "load_ms": 16.077,
+        "generation_ms": 346.935,
+        "tokens_per_second": 54.765301857696684
+      },
+      "timing": {
+        "total_ms": 1377.5422000000253
+      }
+    },
+    {
+      "user": "Necesito informacion sobre los documentos requeridos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "documentos requeridos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "document",
+          "requisit"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1255.223799999978,
+        "load_ms": 16.8536,
+        "generation_ms": 305.547,
+        "tokens_per_second": 52.36510258650878
+      },
+      "timing": {
+        "total_ms": 1255.3122999999905
+      }
+    },
+    {
+      "user": "Cual es la politica de uso de mis datos personales",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "politica de uso de mis datos personales"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "datos",
+          "politic",
+          "privacidad"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Estetica Lirio Ficticia: las cancelaciones y cambios se solicitan con 16 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-estetica v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 3869.4122000000207,
+        "load_ms": 12.2357,
+        "generation_ms": 2776.937,
+        "tokens_per_second": 10.443160935952093
+      },
+      "timing": {
+        "total_ms": 3869.4945999999763
+      }
+    },
+    {
+      "user": "Quisiera conocer las condiciones de devolucion",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "condiciones de devolucion"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "devolu",
+          "condicion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2378.070000000007,
+        "load_ms": 8.0248,
+        "generation_ms": 1231.794,
+        "tokens_per_second": 13.801008934935549
+      },
+      "timing": {
+        "total_ms": 2378.1243999999715
+      }
+    },
+    {
+      "user": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Estetica Lirio Ficticia atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 278.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1665.3852000000188,
+        "load_ms": 14.1003,
+        "generation_ms": 475.143,
+        "tokens_per_second": 23.1509250899203
+      },
+      "timing": {
+        "total_ms": 1665.4486000000034
+      }
+    },
+    {
+      "user": "Que horario general manejan los viernes",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Estetica Lirio Ficticia atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 278.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1784.7337999999872,
+        "load_ms": 11.2108,
+        "generation_ms": 436.555,
+        "tokens_per_second": 25.19728327473056
+      },
+      "timing": {
+        "total_ms": 1784.7804999999935
+      }
+    },
+    {
+      "user": "No busco una cita, solo consultar el catalogo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion estetica administrativa: S/ 82. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2314.682199999981,
+        "load_ms": 13.9457,
+        "generation_ms": 689.736,
+        "tokens_per_second": 15.948130879060974
+      },
+      "timing": {
+        "total_ms": 2314.7520999999833
+      }
+    },
+    {
+      "user": "No me queda claro si hay promociones verificadas",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "verificar promociones"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "promoc"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2416.3785999999964,
+        "load_ms": 14.0475,
+        "generation_ms": 748.551,
+        "tokens_per_second": 22.710543436586153
+      },
+      "timing": {
+        "total_ms": 2416.4517999999807
+      }
+    },
+    {
+      "user": "Me hicieron esperar y quiero dejar un reclamo",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Derivare su consulta a una persona de nuestro equipo para atenderle.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2862.3575999999885,
+        "load_ms": 15.0951,
+        "generation_ms": 833.727,
+        "tokens_per_second": 14.39320065201199
+      },
+      "timing": {
+        "total_ms": 2862.435899999982
+      }
+    }
+  ]
+}

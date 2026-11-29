@@ -64,3 +64,10 @@ La negacion global descartaba tambien entidades afirmativas; `sin cambiar la fec
 Las preguntas administrativas sobre pagos/admisiones y condiciones de cancelacion no autorizan cambios. El tema informativo precede a la solicitud de resumen; una preferencia pendiente no oculta una solicitud de cancelar una cita existente. Una primera reordenacion fallo `memory-question.php`; se corrigio y la suite smoke completa paso14etapas.
 
 Consulta de disponibilidad:6 fallos/7 controles por herramientas demasiado amplias; ahora7/7. No se ofrece preparar una cita al preguntar por horarios, ni elegir hora antes de conocer servicio/profesional/fecha. Los giros sin agenda derivan. Las expectativas se mantuvieron. G500 se repite como regresion conocida; aun falta una nueva evaluacion independiente.
+
+
+## Recuperacion de acuse local y cambio de mes (098e46ff)
+Dos reproducciones MySQL fallaban:409 ante una respuesta ya persistida por el gateway, y dos cuotas/llamadas al cambiar el periodo. LocalResponses busca la clave en todos los periodos bajo el bloqueo de empresa, mantiene hash ligado al actor y recupera pending mediante la misma solicitud autenticada. Dos regresiones con rollback aprobadas. Una prueba con Ollama/gateway/MySQL reales perdio deliberadamente el acuse:dos HTTP, una inferencia, una cuota, replay igual y payload cambiado rechazado. No permite reintentar un POST externo incierto. Ver NATIVE_RECOVERY_BEFORE/REAL.json.
+
+## Admisiones rechazadas por memoria (098e46ff)
+Dos E2E se detuvieron en Tattoo tras15comprobaciones. Diagnostico nuevo persistido:resource_guard antes de I/O. La reconstruccion exacta por hash produjo disponibilidad correcta; no se atribuye el fallo al idioma/modelo. La guarda conserva cold3,25GiB y warm2,3GiB. El error tipado anterior a I/O ahora deja local_deferred, libera cuota del gateway y permite misma clave tras recuperarse. Timeouts/respuestas inciertas siguen unknown, sin duplicacion automatica.19pruebas relacionadas aprobadas. Configuracion privada de laboratorio keep_alive=0; repeticion E2E en curso, mayor latencia no ocultada. Ver NATIVE_INFERENCE_TRANSIENT.json.

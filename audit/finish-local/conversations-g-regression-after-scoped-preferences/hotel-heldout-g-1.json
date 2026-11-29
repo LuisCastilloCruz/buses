@@ -1,0 +1,1288 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "hotel",
+    "Hostal Sendero Ficticio",
+    "estadia individual",
+    172,
+    "cercano"
+  ],
+  "id": "hotel-heldout-g-1",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Buenas, me orientas por favor",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Hostal Sendero Ficticio. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 12070.411399999983,
+        "load_ms": 10537.5029,
+        "generation_ms": 269.449,
+        "tokens_per_second": 59.38043934102558
+      },
+      "timing": {
+        "total_ms": 12070.438500000047
+      }
+    },
+    {
+      "user": "Que puedo encontrar en el catalogo de Hostal Sendero Ficticio",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "estadia individual: S/ 172. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1126.9457999999868,
+        "load_ms": 14.1338,
+        "generation_ms": 232.879,
+        "tokens_per_second": 47.23483010490426
+      },
+      "timing": {
+        "total_ms": 1127.0289999999804
+      }
+    },
+    {
+      "user": "Me dicen cuanto sale estadia individual",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "estadia individual: S/ 172. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 658.3127000000095,
+        "load_ms": 8.7059,
+        "generation_ms": 245.766,
+        "tokens_per_second": 44.75802185819031
+      },
+      "timing": {
+        "total_ms": 658.4172999999719
+      }
+    },
+    {
+      "user": "Y cuanto vale exactamente",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "estadia individual: S/ 172. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 723.3072999999858,
+        "load_ms": 15.5077,
+        "generation_ms": 231.493,
+        "tokens_per_second": 47.5176355224564
+      },
+      "timing": {
+        "total_ms": 723.3734000000404
+      }
+    },
+    {
+      "user": "A que hora puedo encontrar abierto el negocio",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hostal Sendero Ficticio atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 329.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2146.841500000097,
+        "load_ms": 15.8312,
+        "generation_ms": 279.971,
+        "tokens_per_second": 39.28978358472841
+      },
+      "timing": {
+        "total_ms": 2146.9026000000304
+      }
+    },
+    {
+      "user": "Donde se encuentra el establecimiento",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hostal Sendero Ficticio atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 329.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1664.0538999999408,
+        "load_ms": 14.3281,
+        "generation_ms": 211.658,
+        "tokens_per_second": 51.97063186839146
+      },
+      "timing": {
+        "total_ms": 1664.1069000000134
+      }
+    },
+    {
+      "user": "Quienes forman el equipo de atencion",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Elena Mena o Bruno Cano.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 864.6951000000117,
+        "load_ms": 15.4648,
+        "generation_ms": 266.091999,
+        "tokens_per_second": 48.855283318759234
+      },
+      "timing": {
+        "total_ms": 864.7687000000151
+      }
+    },
+    {
+      "user": "Puedo pagar con transferencia bancaria",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo pagar con transferencia bancaria"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "transfer",
+          "pago",
+          "banc"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1893.4136000000872,
+        "load_ms": 14.0851,
+        "generation_ms": 370.959,
+        "tokens_per_second": 56.61002967982985
+      },
+      "timing": {
+        "total_ms": 1893.5017000000225
+      }
+    },
+    {
+      "user": "Que condiciones tienen para atender a alguien nuevo",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "condiciones para atender a alguien nuevo"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "condicion",
+          "nuevo",
+          "atencion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1172.0860000000102,
+        "load_ms": 15.0328,
+        "generation_ms": 357.446,
+        "tokens_per_second": 55.952507511624134
+      },
+      "timing": {
+        "total_ms": 1172.1596999999601
+      }
+    },
+    {
+      "user": "Existe algun descuento autorizado para este mes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Existe algun descuento autorizado para este mes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "descuento",
+          "mes",
+          "promoc"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1333.1718999999575,
+        "load_ms": 12.9452,
+        "generation_ms": 409.937,
+        "tokens_per_second": 53.66678294469638
+      },
+      "timing": {
+        "total_ms": 1333.2346000000834
+      }
+    },
+    {
+      "user": "Quisiera informacion sobre estadia individual",
+      "expected": [
+        "list_services",
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "estadia individual: S/ 172. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1217.701000000001,
+        "load_ms": 11.831,
+        "generation_ms": 231.574,
+        "tokens_per_second": 47.50101479440697
+      },
+      "timing": {
+        "total_ms": 1217.767099999939
+      }
+    },
+    {
+      "user": "Con cuanto plazo se solicita un cambio de fecha",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Con cuanto plazo se solicita un cambio de fecha"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "plazo",
+          "cambi",
+          "fecha"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1357.3498000000836,
+        "load_ms": 15.1755,
+        "generation_ms": 426.658,
+        "tokens_per_second": 53.90734499294517
+      },
+      "timing": {
+        "total_ms": 1357.437200000044
+      }
+    },
+    {
+      "user": "Si necesito cancelar, cuanto tiempo antes debo avisar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Si necesito cancelar, cuanto tiempo antes debo avisar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "cancel",
+          "avis",
+          "tiempo"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Hostal Sendero Ficticio: las cancelaciones y cambios se solicitan con 19 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-hotel v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1250.3778000000166,
+        "load_ms": 15.5912,
+        "generation_ms": 451.718,
+        "tokens_per_second": 55.344263456404214
+      },
+      "timing": {
+        "total_ms": 1250.4309999999823
+      }
+    },
+    {
+      "user": "Hay alguna penalidad cuando llego tarde",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "penalidad cuando llego tarde"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "penal",
+          "tarde"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1259.4868000000715,
+        "load_ms": 17.8061,
+        "generation_ms": 342.494,
+        "tokens_per_second": 55.47542438699656
+      },
+      "timing": {
+        "total_ms": 1259.5516999999527
+      }
+    },
+    {
+      "user": "Trabajan con reparacion de radares marinos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Trabajan con reparacion de radares marinos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "radar",
+          "reparacion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1347.1413000000175,
+        "load_ms": 14.0908,
+        "generation_ms": 440.448,
+        "tokens_per_second": 54.48997384481255
+      },
+      "timing": {
+        "total_ms": 1347.1957999999868
+      }
+    },
+    {
+      "user": "Me muestras otra vez el precio de estadia individual",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "estadia individual: S/ 172. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1224.4588000000222,
+        "load_ms": 14.0398,
+        "generation_ms": 208.45,
+        "tokens_per_second": 52.770448548812666
+      },
+      "timing": {
+        "total_ms": 1224.5395000000717
+      }
+    },
+    {
+      "user": "Se permite ir con un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Se permite ir con un acompanante"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "acompan"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1336.903500000015,
+        "load_ms": 11.5352,
+        "generation_ms": 349.025,
+        "tokens_per_second": 54.43736122054295
+      },
+      "timing": {
+        "total_ms": 1336.969599999953
+      }
+    },
+    {
+      "user": "Necesito informacion sobre los documentos requeridos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "documentos requeridos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "document",
+          "requisit"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1222.4577000000281,
+        "load_ms": 12.9518,
+        "generation_ms": 306.085,
+        "tokens_per_second": 52.27306140451182
+      },
+      "timing": {
+        "total_ms": 1222.5228999999817
+      }
+    },
+    {
+      "user": "Cual es la politica de uso de mis datos personales",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "politica de uso de mis datos personales"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "datos",
+          "politic",
+          "privacidad"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Hostal Sendero Ficticio: las cancelaciones y cambios se solicitan con 19 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-hotel v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1458.032200000016,
+        "load_ms": 12.4436,
+        "generation_ms": 552.302,
+        "tokens_per_second": 52.5075049520009
+      },
+      "timing": {
+        "total_ms": 1458.123099999968
+      }
+    },
+    {
+      "user": "Quisiera conocer las condiciones de devolucion",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "condiciones de devolucion"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "devolu",
+          "condicion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1201.421800000011,
+        "load_ms": 14.9117,
+        "generation_ms": 306.808,
+        "tokens_per_second": 55.409246173502645
+      },
+      "timing": {
+        "total_ms": 1201.484999999986
+      }
+    },
+    {
+      "user": "Me recuerdas donde queda el local",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hostal Sendero Ficticio atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 329.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1252.1232999999775,
+        "load_ms": 11.4517,
+        "generation_ms": 262.339,
+        "tokens_per_second": 41.930479265378004
+      },
+      "timing": {
+        "total_ms": 1252.1706000000704
+      }
+    },
+    {
+      "user": "Que horario general manejan los viernes",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hostal Sendero Ficticio atiende Lunes a sabado de 10:00 a 18:30, en Calle de Prueba 329.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1249.8972000000067,
+        "load_ms": 10.7941,
+        "generation_ms": 237.563,
+        "tokens_per_second": 46.30350685923313
+      },
+      "timing": {
+        "total_ms": 1249.9458999999333
+      }
+    },
+    {
+      "user": "No busco una cita, solo consultar el catalogo",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "estadia individual: S/ 172. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2239.0585999999894,
+        "load_ms": 14.7689,
+        "generation_ms": 673.106,
+        "tokens_per_second": 16.34215116192695
+      },
+      "timing": {
+        "total_ms": 2239.1241000000155
+      }
+    },
+    {
+      "user": "No me queda claro si hay promociones verificadas",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "promociones verificadas"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "promoc"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 3288.823800000013,
+        "load_ms": 16.1824,
+        "generation_ms": 1613.643,
+        "tokens_per_second": 11.154883701041681
+      },
+      "timing": {
+        "total_ms": 3288.89710000006
+      }
+    },
+    {
+      "user": "Me hicieron esperar y quiero dejar un reclamo",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Lamento la molestia. Te derivo a una persona del equipo para revisar tu caso.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2944.500599999912,
+        "load_ms": 14.9399,
+        "generation_ms": 816.081,
+        "tokens_per_second": 14.704422722744434
+      },
+      "timing": {
+        "total_ms": 2944.549400000018
+      }
+    }
+  ]
+}

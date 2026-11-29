@@ -1,0 +1,1444 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "estetica",
+    "Estetica Lirio Ficticia",
+    "orientacion estetica administrativa",
+    82,
+    "formal"
+  ],
+  "id": "estetica-heldout-g-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Necesito agendar orientacion estetica administrativa",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "service_id": 1
+        },
+        "intent": "book"
+      },
+      "passed": true,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 8386.201100000006,
+        "load_ms": 6600.0889,
+        "generation_ms": 453.609,
+        "tokens_per_second": 57.318086722265214
+      },
+      "timing": {
+        "total_ms": 8386.253099999973
+      }
+    },
+    {
+      "user": "Me atiendo con Elena Prado el 2028-01-18",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2067.6951999999583,
+        "load_ms": 10.8599,
+        "generation_ms": 900.688,
+        "tokens_per_second": 54.40285648304407
+      },
+      "timing": {
+        "total_ms": 2067.7614000000176
+      }
+    },
+    {
+      "user": "Antes de elegir hora, que precio tiene orientacion estetica administrativa",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion estetica administrativa: S/ 82. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1499.048800000106,
+        "load_ms": 10.5866,
+        "generation_ms": 221.8,
+        "tokens_per_second": 49.59422903516682
+      },
+      "timing": {
+        "total_ms": 1499.1025999999838
+      }
+    },
+    {
+      "user": "Como va mi solicitud de cita",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es orientacion estetica administrativa con Elena Prado para 2028-01-18. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1465.206600000034,
+        "load_ms": 14.5765,
+        "generation_ms": 226.902,
+        "tokens_per_second": 48.47907907378516
+      },
+      "timing": {
+        "total_ms": 1465.267200000002
+      }
+    },
+    {
+      "user": "Todavia estoy viendo los horarios, cuales puedo elegir",
+      "expected": [
+        "availability",
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1852.0600000000559,
+        "load_ms": 13.3001,
+        "generation_ms": 968.623,
+        "tokens_per_second": 50.587276990118966
+      },
+      "timing": {
+        "total_ms": 1852.1160000000382
+      }
+    },
+    {
+      "user": "Selecciono las 10:00",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18",
+          "start": "10:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "10:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-18 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2620.026700000046,
+        "load_ms": 14.2444,
+        "generation_ms": 751.63,
+        "tokens_per_second": 53.21767358939904
+      },
+      "timing": {
+        "total_ms": 2620.1271000000415
+      }
+    },
+    {
+      "user": "Mejor con Bruno Nieto sin cambiar la fecha",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2463.7245999999577,
+        "load_ms": 8.321,
+        "generation_ms": 596.371,
+        "tokens_per_second": 51.98106547769761
+      },
+      "timing": {
+        "total_ms": 2463.77919999999
+      }
+    },
+    {
+      "user": "Me recuerdas que elegi",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es orientacion estetica administrativa con Bruno Nieto para 2028-01-18. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1573.6104999999516,
+        "load_ms": 12.22,
+        "generation_ms": 231.458,
+        "tokens_per_second": 47.52482091783391
+      },
+      "timing": {
+        "total_ms": 1573.6735000000335
+      }
+    },
+    {
+      "user": "No tengo decidida otra fecha, mejor otro dia",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "day"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "field": "day",
+        "absent": [
+          "day",
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Que fecha prefieres?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "clarification",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "day"
+        ],
+        "missing": [
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 4250.010600000038,
+        "load_ms": 7.7451,
+        "generation_ms": 2454.497,
+        "tokens_per_second": 10.592801702344717
+      },
+      "timing": {
+        "total_ms": 4250.053199999966
+      }
+    },
+    {
+      "user": "Prefiero el 2028-01-21",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-21"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2028-01-21 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 9850.781399999978,
+        "load_ms": 16.1126,
+        "generation_ms": 1335.745,
+        "tokens_per_second": 23.20802248932244
+      },
+      "timing": {
+        "total_ms": 9850.844299999997
+      }
+    },
+    {
+      "user": "Necesito saber la politica sobre cambios antes de seguir",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "política sobre cambios"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "cambi",
+          "politic"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2261.238599999924,
+        "load_ms": 12.3477,
+        "generation_ms": 284.266,
+        "tokens_per_second": 56.28531023759436
+      },
+      "timing": {
+        "total_ms": 2261.286300000036
+      }
+    },
+    {
+      "user": "A las 09:00 estaria bien",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "09:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "09:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-21 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2658.1648999999743,
+        "load_ms": 15.899,
+        "generation_ms": 756.351,
+        "tokens_per_second": 52.88549892840758
+      },
+      "timing": {
+        "total_ms": 2658.215599999996
+      }
+    },
+    {
+      "user": "Quiero informacion sobre orientacion estetica administrativa antes de confirmar",
+      "expected": [
+        "list_services",
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion estetica administrativa: S/ 82. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1540.3399000000209,
+        "load_ms": 15.3458,
+        "generation_ms": 230,
+        "tokens_per_second": 47.826086956521735
+      },
+      "timing": {
+        "total_ms": 1540.4048000000184
+      }
+    },
+    {
+      "user": "Otra hora, por favor, todavia no se cual",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "time"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "field": "time",
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Que horario de los ofrecidos prefieres?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "start"
+        ],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1852.6141999999527,
+        "load_ms": 14.8766,
+        "generation_ms": 263.459999,
+        "tokens_per_second": 53.138996633792594
+      },
+      "timing": {
+        "total_ms": 1852.6667000000598
+      }
+    },
+    {
+      "user": "Elijo las 10:00 de las opciones",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "10:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "10:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-21 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2407.135899999994,
+        "load_ms": 15.7975,
+        "generation_ms": 771.313,
+        "tokens_per_second": 51.859621191397004
+      },
+      "timing": {
+        "total_ms": 2407.224200000055
+      }
+    },
+    {
+      "user": "Recuerdame mi seleccion de servicio y profesional",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es orientacion estetica administrativa con Bruno Nieto para 2028-01-21 a las 10:00. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1547.0701999999583,
+        "load_ms": 14.2065,
+        "generation_ms": 268.698,
+        "tokens_per_second": 48.381454272082415
+      },
+      "timing": {
+        "total_ms": 1547.1202999999514
+      }
+    },
+    {
+      "user": "Cual es el plazo para cancelar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "plazo para cancelar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "plazo",
+          "cancel"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Estetica Lirio Ficticia: las cancelaciones y cambios se solicitan con 16 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-estetica v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1588.7423000000417,
+        "load_ms": 7.9337,
+        "generation_ms": 309.383,
+        "tokens_per_second": 54.94807407000384
+      },
+      "timing": {
+        "total_ms": 1588.7841999999946
+      }
+    },
+    {
+      "user": "Necesito cancelar mi reserva",
+      "expected": [
+        "own_bookings"
+      ],
+      "proposal": {
+        "name": "own_bookings",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {
+        "intent": "cancel"
+      },
+      "passed": true,
+      "reply": "No hay citas para el cliente ficticio seleccionado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "cancel",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "booking_id"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2046.1019000000088,
+        "load_ms": 16.3374,
+        "generation_ms": 328.869,
+        "tokens_per_second": 36.488693066236095
+      },
+      "timing": {
+        "total_ms": 2046.1494999999413
+      }
+    },
+    {
+      "user": "Me gustaria reservar otra cita para orientacion estetica administrativa",
+      "expected": [
+        "availability",
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "intent": "book"
+      },
+      "passed": true,
+      "reply": "Para 2028-01-21 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 4366.960199999972,
+        "load_ms": 14.2579,
+        "generation_ms": 2960.104,
+        "tokens_per_second": 10.472605016580498
+      },
+      "timing": {
+        "total_ms": 4367.02899999998
+      }
+    },
+    {
+      "user": "Con Elena Prado para el 2028-01-18",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 3964.2298000000883,
+        "load_ms": 15.9789,
+        "generation_ms": 1579.665,
+        "tokens_per_second": 19.624414037153446
+      },
+      "timing": {
+        "total_ms": 3964.282899999991
+      }
+    },
+    {
+      "user": "Me repites el costo antes de escoger la hora",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "orientacion estetica administrativa: S/ 82. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1651.15830000001,
+        "load_ms": 12.2377,
+        "generation_ms": 234.868,
+        "tokens_per_second": 46.834817855135654
+      },
+      "timing": {
+        "total_ms": 1651.2105000000447
+      }
+    },
+    {
+      "user": "Prefiero las 09:00 entre los horarios ofrecidos",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18",
+          "start": "09:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "09:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-18 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2700.4222999999765,
+        "load_ms": 12.7162,
+        "generation_ms": 756.124,
+        "tokens_per_second": 52.90137596478884
+      },
+      "timing": {
+        "total_ms": 2700.517600000021
+      }
+    },
+    {
+      "user": "Retomo despues de una pausa, puedes recapitular",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es orientacion estetica administrativa con Elena Prado para 2028-01-18 a las 09:00. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1857.261899999925,
+        "load_ms": 11.7172,
+        "generation_ms": 541.935,
+        "tokens_per_second": 38.75003459824518
+      },
+      "timing": {
+        "total_ms": 1857.3341999999247
+      }
+    },
+    {
+      "user": "Prefiero con Bruno Nieto",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2325.791300000041,
+        "load_ms": 11.9834,
+        "generation_ms": 586.405,
+        "tokens_per_second": 52.86448785395759
+      },
+      "timing": {
+        "total_ms": 2325.853699999978
+      }
+    },
+    {
+      "user": "Necesito que un asesor revise mi solicitud",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Derivare su consulta a una persona de nuestro equipo para atenderle.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2924.321600000025,
+        "load_ms": 13.9149,
+        "generation_ms": 839.24,
+        "tokens_per_second": 14.298651160573852
+      },
+      "timing": {
+        "total_ms": 2924.38619999995
+      }
+    }
+  ]
+}

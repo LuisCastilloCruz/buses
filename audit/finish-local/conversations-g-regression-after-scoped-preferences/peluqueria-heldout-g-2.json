@@ -1,0 +1,1444 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "peluqueria",
+    "Peinados del Lago Ficticio",
+    "cepillado de cabello",
+    49,
+    "profesional"
+  ],
+  "id": "peluqueria-heldout-g-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Necesito agendar cepillado de cabello",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "service_id": 1
+        },
+        "intent": "book"
+      },
+      "passed": true,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 8482.154299999995,
+        "load_ms": 6638.7616,
+        "generation_ms": 469.711,
+        "tokens_per_second": 55.35318525646621
+      },
+      "timing": {
+        "total_ms": 8482.185599999997
+      }
+    },
+    {
+      "user": "Me atiendo con Elena Luna el 2028-01-18",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2141.2969999999914,
+        "load_ms": 14.4445,
+        "generation_ms": 927.962,
+        "tokens_per_second": 52.803886366036544
+      },
+      "timing": {
+        "total_ms": 2141.3336999999883
+      }
+    },
+    {
+      "user": "Antes de elegir hora, que precio tiene cepillado de cabello",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "cepillado de cabello: S/ 49. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1564.5391999999993,
+        "load_ms": 16.3497,
+        "generation_ms": 303.212,
+        "tokens_per_second": 36.27824756276137
+      },
+      "timing": {
+        "total_ms": 1564.5843000000168
+      }
+    },
+    {
+      "user": "Como va mi solicitud de cita",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es cepillado de cabello con Elena Luna para 2028-01-18. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1557.9685999999929,
+        "load_ms": 13.092,
+        "generation_ms": 294.764,
+        "tokens_per_second": 47.495623617538094
+      },
+      "timing": {
+        "total_ms": 1558.022399999987
+      }
+    },
+    {
+      "user": "Todavia estoy viendo los horarios, cuales puedo elegir",
+      "expected": [
+        "availability",
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1823.7699000000139,
+        "load_ms": 14.9433,
+        "generation_ms": 946.556,
+        "tokens_per_second": 51.766614970482465
+      },
+      "timing": {
+        "total_ms": 1823.815499999997
+      }
+    },
+    {
+      "user": "Selecciono las 10:00",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18",
+          "start": "10:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "10:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-18 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2654.4032000000298,
+        "load_ms": 12.7307,
+        "generation_ms": 781.439,
+        "tokens_per_second": 51.187616691769925
+      },
+      "timing": {
+        "total_ms": 2654.4505000000063
+      }
+    },
+    {
+      "user": "Mejor con Bruno Ramos sin cambiar la fecha",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2479.662699999986,
+        "load_ms": 15.5681,
+        "generation_ms": 597.297,
+        "tokens_per_second": 51.90047832150505
+      },
+      "timing": {
+        "total_ms": 2479.7157000000007
+      }
+    },
+    {
+      "user": "Me recuerdas que elegi",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es cepillado de cabello con Bruno Ramos para 2028-01-18. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1602.2664999999688,
+        "load_ms": 10.4639,
+        "generation_ms": 243.022,
+        "tokens_per_second": 45.26339179168964
+      },
+      "timing": {
+        "total_ms": 1602.303899999999
+      }
+    },
+    {
+      "user": "No tengo decidida otra fecha, mejor otro dia",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "day"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "field": "day",
+        "absent": [
+          "day",
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Que fecha prefieres?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "clarification",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "day"
+        ],
+        "missing": [
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2179.951800000039,
+        "load_ms": 14.4676,
+        "generation_ms": 514.943,
+        "tokens_per_second": 50.49102522026709
+      },
+      "timing": {
+        "total_ms": 2179.98390000005
+      }
+    },
+    {
+      "user": "Prefiero el 2028-01-21",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-21"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2028-01-21 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2359.0186000000103,
+        "load_ms": 11.1964,
+        "generation_ms": 621.835,
+        "tokens_per_second": 49.852452821085976
+      },
+      "timing": {
+        "total_ms": 2359.060899999982
+      }
+    },
+    {
+      "user": "Necesito saber la politica sobre cambios antes de seguir",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "política sobre cambios"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "cambi",
+          "politic"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2081.574900000007,
+        "load_ms": 16.016,
+        "generation_ms": 313.324,
+        "tokens_per_second": 51.06535088279225
+      },
+      "timing": {
+        "total_ms": 2081.625
+      }
+    },
+    {
+      "user": "A las 09:00 estaria bien",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "09:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "09:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-21 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2782.4216000000015,
+        "load_ms": 12.6389,
+        "generation_ms": 779.527,
+        "tokens_per_second": 51.3131681134842
+      },
+      "timing": {
+        "total_ms": 2782.4626999999746
+      }
+    },
+    {
+      "user": "Quiero informacion sobre cepillado de cabello antes de confirmar",
+      "expected": [
+        "list_services",
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "cepillado de cabello: S/ 49. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1567.9907999999705,
+        "load_ms": 13.0125,
+        "generation_ms": 232.992,
+        "tokens_per_second": 47.211921439362726
+      },
+      "timing": {
+        "total_ms": 1568.0280000000494
+      }
+    },
+    {
+      "user": "Otra hora, por favor, todavia no se cual",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "time"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "field": "time",
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Que horario de los ofrecidos prefieres?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "start"
+        ],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1912.3783999999869,
+        "load_ms": 14.1148,
+        "generation_ms": 260.522,
+        "tokens_per_second": 53.73826394699872
+      },
+      "timing": {
+        "total_ms": 1912.4312999999966
+      }
+    },
+    {
+      "user": "Elijo las 10:00 de las opciones",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "10:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "10:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-21 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2452.2125000000233,
+        "load_ms": 9.797,
+        "generation_ms": 796.622,
+        "tokens_per_second": 50.21202025552897
+      },
+      "timing": {
+        "total_ms": 2452.251500000013
+      }
+    },
+    {
+      "user": "Recuerdame mi seleccion de servicio y profesional",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es cepillado de cabello con Bruno Ramos para 2028-01-21 a las 10:00. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1590.352899999998,
+        "load_ms": 11.3354,
+        "generation_ms": 280.707,
+        "tokens_per_second": 46.31163455132933
+      },
+      "timing": {
+        "total_ms": 1590.4105999999447
+      }
+    },
+    {
+      "user": "Cual es el plazo para cancelar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "plazo para cancelar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "plazo",
+          "cancel"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Peinados del Lago Ficticio: las cancelaciones y cambios se solicitan con 14 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-peluqueria v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1651.1602999999886,
+        "load_ms": 14.2571,
+        "generation_ms": 338.555,
+        "tokens_per_second": 50.213406979663574
+      },
+      "timing": {
+        "total_ms": 1651.2115999999805
+      }
+    },
+    {
+      "user": "Necesito cancelar mi reserva",
+      "expected": [
+        "own_bookings"
+      ],
+      "proposal": {
+        "name": "own_bookings",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {
+        "intent": "cancel"
+      },
+      "passed": true,
+      "reply": "No hay citas para el cliente ficticio seleccionado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "cancel",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "booking_id"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2072.0088000000105,
+        "load_ms": 8.356,
+        "generation_ms": 306.128,
+        "tokens_per_second": 39.19928918622276
+      },
+      "timing": {
+        "total_ms": 2072.045000000042
+      }
+    },
+    {
+      "user": "Me gustaria reservar otra cita para cepillado de cabello",
+      "expected": [
+        "availability",
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "intent": "book"
+      },
+      "passed": true,
+      "reply": "Para 2028-01-21 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1771.0009999999893,
+        "load_ms": 12.7892,
+        "generation_ms": 609.899,
+        "tokens_per_second": 50.828087929312886
+      },
+      "timing": {
+        "total_ms": 1771.0718999999808
+      }
+    },
+    {
+      "user": "Con Elena Luna para el 2028-01-18",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2474.5154999999795,
+        "load_ms": 12.2414,
+        "generation_ms": 602.555,
+        "tokens_per_second": 51.44758569757118
+      },
+      "timing": {
+        "total_ms": 2474.5674
+      }
+    },
+    {
+      "user": "Me repites el costo antes de escoger la hora",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "cepillado de cabello: S/ 49. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1763.025800000003,
+        "load_ms": 10.7449,
+        "generation_ms": 279.982,
+        "tokens_per_second": 39.28823995828303
+      },
+      "timing": {
+        "total_ms": 1763.0654999999679
+      }
+    },
+    {
+      "user": "Prefiero las 09:00 entre los horarios ofrecidos",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18",
+          "start": "09:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "09:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-18 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2806.2163999999757,
+        "load_ms": 11.9045,
+        "generation_ms": 782.343,
+        "tokens_per_second": 51.12846922641348
+      },
+      "timing": {
+        "total_ms": 2806.247399999993
+      }
+    },
+    {
+      "user": "Retomo despues de una pausa, puedes recapitular",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es cepillado de cabello con Elena Luna para 2028-01-18 a las 09:00. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1905.088000000047,
+        "load_ms": 12.0726,
+        "generation_ms": 538.585,
+        "tokens_per_second": 38.99105990697847
+      },
+      "timing": {
+        "total_ms": 1905.1423000000068
+      }
+    },
+    {
+      "user": "Prefiero con Bruno Ramos",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2393.535900000017,
+        "load_ms": 15.1817,
+        "generation_ms": 611.991,
+        "tokens_per_second": 50.654339688001954
+      },
+      "timing": {
+        "total_ms": 2393.5832999999984
+      }
+    },
+    {
+      "user": "Necesito que un asesor revise mi solicitud",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Te derivo a una persona del equipo para ayudarte. No se ha confirmado ninguna operacion.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2202.6175999999978,
+        "load_ms": 9.2348,
+        "generation_ms": 261.887,
+        "tokens_per_second": 45.821289334713065
+      },
+      "timing": {
+        "total_ms": 2202.660499999998
+      }
+    }
+  ]
+}

@@ -16,3 +16,6 @@ Servicios propios:MySQL13329,HTTP8883,gateway8901,Ollama11434. PoolsCGI detenido
 
 
 Actualizacion posterior:185009 reprodujo Tattoo15/42; diagnostico persistido resource_guard antes de inferencia. Se corrigio la clasificacion tipada LocalAdmissionError:estado local_deferred, cuota gateway liberada, misma clave recuperable, ninguna relajacion para timeout incierto.19 pruebas relacionadas aprobadas. GuardasRAM intactas; configuracion privada keep_alive=0 para evitar retencion bajo presion de RAM. Sesion activa11346 repite los tres E2E. Sesion28428 terminada con fallo preservado. No ejecutar H ni otra inferencia hasta terminar.
+
+
+E2E185554 final aprobado:42/42 Dental,Tattoo,generico; recuperacion real perdida de acuse y cuota intermensual aprobada, ledger una inferencia. Comienza H500 independiente con codigo098e46ff y sello186archivos sin cambios. No modificar producto/evaluador/expectativas mientras corre. Modo evaluador retiene2m y descarga al completar cada conversacion25turnos; guardasRAM intactas.

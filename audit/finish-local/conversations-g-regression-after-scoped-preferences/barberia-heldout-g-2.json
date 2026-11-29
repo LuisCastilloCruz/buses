@@ -1,0 +1,1444 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "barberia",
+    "Barba Alameda Ficticia",
+    "corte clasico",
+    36,
+    "cercano"
+  ],
+  "id": "barberia-heldout-g-2",
+  "complete": true,
+  "rows": [
+    {
+      "user": "Necesito agendar corte clasico",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "professional"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "service_id": 1
+        },
+        "intent": "book"
+      },
+      "passed": true,
+      "reply": "Con que profesional prefieres atenderte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 9043.19829999999,
+        "load_ms": 7209.5012,
+        "generation_ms": 469.063,
+        "tokens_per_second": 55.429654438742766
+      },
+      "timing": {
+        "total_ms": 9043.232500000042
+      }
+    },
+    {
+      "user": "Me atiendo con Elena Vidal el 2028-01-18",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1832.7606999999844,
+        "load_ms": 12.7617,
+        "generation_ms": 635.809,
+        "tokens_per_second": 48.756780731320255
+      },
+      "timing": {
+        "total_ms": 1832.8030000000144
+      }
+    },
+    {
+      "user": "Antes de elegir hora, que precio tiene corte clasico",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "corte clasico: S/ 36. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1577.6434000000008,
+        "load_ms": 9.9989,
+        "generation_ms": 271.995,
+        "tokens_per_second": 40.441919888233244
+      },
+      "timing": {
+        "total_ms": 1577.6991999999736
+      }
+    },
+    {
+      "user": "Como va mi solicitud de cita",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es corte clasico con Elena Vidal para 2028-01-18. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1477.664300000004,
+        "load_ms": 9.7894,
+        "generation_ms": 224.598,
+        "tokens_per_second": 48.97639337839162
+      },
+      "timing": {
+        "total_ms": 1477.7134000000078
+      }
+    },
+    {
+      "user": "Todavia estoy viendo los horarios, cuales puedo elegir",
+      "expected": [
+        "availability",
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1828.0703999999678,
+        "load_ms": 10.2764,
+        "generation_ms": 966.294,
+        "tokens_per_second": 50.70920444502398
+      },
+      "timing": {
+        "total_ms": 1828.1094999999623
+      }
+    },
+    {
+      "user": "Selecciono las 10:00",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18",
+          "start": "10:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "10:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-18 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2975.151899999997,
+        "load_ms": 18.6736,
+        "generation_ms": 1165.121,
+        "tokens_per_second": 52.35507728381859
+      },
+      "timing": {
+        "total_ms": 2975.1937000000034
+      }
+    },
+    {
+      "user": "Mejor con Bruno Costa sin cambiar la fecha",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2532.8083000000333,
+        "load_ms": 12.5597,
+        "generation_ms": 593.643,
+        "tokens_per_second": 52.219936898102056
+      },
+      "timing": {
+        "total_ms": 2532.870500000019
+      }
+    },
+    {
+      "user": "Me recuerdas que elegi",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es corte clasico con Bruno Costa para 2028-01-18. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1803.7201999999816,
+        "load_ms": 11.2427,
+        "generation_ms": 372.68,
+        "tokens_per_second": 29.515938606847698
+      },
+      "timing": {
+        "total_ms": 1803.8018000000156
+      }
+    },
+    {
+      "user": "No tengo decidida otra fecha, mejor otro dia",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "day"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "field": "day",
+        "absent": [
+          "day",
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Que fecha prefieres?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "clarification",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "day"
+        ],
+        "missing": [
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 4541.878199999977,
+        "load_ms": 8.6657,
+        "generation_ms": 2571.71,
+        "tokens_per_second": 10.11000462727135
+      },
+      "timing": {
+        "total_ms": 4541.918400000024
+      }
+    },
+    {
+      "user": "Prefiero el 2028-01-21",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-21"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2028-01-21 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 9358.8076,
+        "load_ms": 21.8642,
+        "generation_ms": 3013.918,
+        "tokens_per_second": 10.285614937101807
+      },
+      "timing": {
+        "total_ms": 9358.86950000003
+      }
+    },
+    {
+      "user": "Necesito saber la politica sobre cambios antes de seguir",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "política sobre cambios"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "cambi",
+          "politic"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 3160.4873999999836,
+        "load_ms": 14.337,
+        "generation_ms": 943.224,
+        "tokens_per_second": 16.963096782948696
+      },
+      "timing": {
+        "total_ms": 3160.5438999999897
+      }
+    },
+    {
+      "user": "A las 09:00 estaria bien",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "09:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "09:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-21 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2651.9052000000374,
+        "load_ms": 14.5774,
+        "generation_ms": 751.72,
+        "tokens_per_second": 53.21130208056191
+      },
+      "timing": {
+        "total_ms": 2651.9525999999605
+      }
+    },
+    {
+      "user": "Quiero informacion sobre corte clasico antes de confirmar",
+      "expected": [
+        "list_services",
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "corte clasico: S/ 36. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1580.5142999999807,
+        "load_ms": 18.1152,
+        "generation_ms": 241.769,
+        "tokens_per_second": 45.49797534009736
+      },
+      "timing": {
+        "total_ms": 1580.5776000000187
+      }
+    },
+    {
+      "user": "Otra hora, por favor, todavia no se cual",
+      "expected": [
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "clarify_selection",
+        "arguments": {
+          "field": "time"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "field": "time",
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Que horario de los ofrecidos prefieres?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [
+          "start"
+        ],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1920.2057000000495,
+        "load_ms": 14.8394,
+        "generation_ms": 287.732,
+        "tokens_per_second": 48.656388583821055
+      },
+      "timing": {
+        "total_ms": 1920.2656000000425
+      }
+    },
+    {
+      "user": "Elijo las 10:00 de las opciones",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21",
+          "start": "10:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "10:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-21 a las 10:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2795.0290000000386,
+        "load_ms": 15.5712,
+        "generation_ms": 1158.383,
+        "tokens_per_second": 52.65961258064043
+      },
+      "timing": {
+        "total_ms": 2795.1001000000397
+      }
+    },
+    {
+      "user": "Recuerdame mi seleccion de servicio y profesional",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es corte clasico con Bruno Costa para 2028-01-21 a las 10:00. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1553.345100000035,
+        "load_ms": 12.1716,
+        "generation_ms": 247.253,
+        "tokens_per_second": 44.48884341140451
+      },
+      "timing": {
+        "total_ms": 1553.408999999985
+      }
+    },
+    {
+      "user": "Cual es el plazo para cancelar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "plazo para cancelar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "plazo",
+          "cancel"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Barba Alameda Ficticia: las cancelaciones y cambios se solicitan con 15 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-barberia v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1541.5505999999586,
+        "load_ms": 13.3538,
+        "generation_ms": 351.146,
+        "tokens_per_second": 48.41291086898327
+      },
+      "timing": {
+        "total_ms": 1541.6112999999896
+      }
+    },
+    {
+      "user": "Necesito cancelar mi reserva",
+      "expected": [
+        "own_bookings"
+      ],
+      "proposal": {
+        "name": "own_bookings",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {
+        "intent": "cancel"
+      },
+      "passed": true,
+      "reply": "No hay citas para el cliente ficticio seleccionado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "cancel",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "booking_id"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1985.5578999999561,
+        "load_ms": 8.7861,
+        "generation_ms": 298.518,
+        "tokens_per_second": 40.19858099009105
+      },
+      "timing": {
+        "total_ms": 1985.594599999953
+      }
+    },
+    {
+      "user": "Me gustaria reservar otra cita para corte clasico",
+      "expected": [
+        "availability",
+        "clarify_selection"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-21"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "intent": "book"
+      },
+      "passed": true,
+      "reply": "Para 2028-01-21 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-21",
+          "start": "10:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1707.7374999999884,
+        "load_ms": 7.5961,
+        "generation_ms": 597.053,
+        "tokens_per_second": 51.921688694303526
+      },
+      "timing": {
+        "total_ms": 1707.7733000000007
+      }
+    },
+    {
+      "user": "Con Elena Vidal para el 2028-01-18",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id",
+          "day"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 2403.988400000031,
+        "load_ms": 9.2817,
+        "generation_ms": 591.206,
+        "tokens_per_second": 52.43519179439992
+      },
+      "timing": {
+        "total_ms": 2404.027000000002
+      }
+    },
+    {
+      "user": "Me repites el costo antes de escoger la hora",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "corte clasico: S/ 36. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2205.2302999999956,
+        "load_ms": 11.9154,
+        "generation_ms": 742.47,
+        "tokens_per_second": 14.815413417377133
+      },
+      "timing": {
+        "total_ms": 2205.2927999999956
+      }
+    },
+    {
+      "user": "Prefiero las 09:00 entre los horarios ofrecidos",
+      "expected": [
+        "prepare_booking"
+      ],
+      "proposal": {
+        "name": "prepare_booking",
+        "arguments": {
+          "professional_id": 1,
+          "service_id": 1,
+          "day": "2028-01-18",
+          "start": "09:00"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "start": "09:00"
+        }
+      },
+      "passed": true,
+      "reply": "La solicitud para 2028-01-18 a las 09:00 requiere confirmacion explicita. En esta evaluacion no se guarda una cita.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": [
+          "start"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 6402.760000000009,
+        "load_ms": 14.9275,
+        "generation_ms": 3824.927,
+        "tokens_per_second": 10.457715925035954
+      },
+      "timing": {
+        "total_ms": 6402.815299999958
+      }
+    },
+    {
+      "user": "Retomo despues de una pausa, puedes recapitular",
+      "expected": [
+        "request_summary"
+      ],
+      "proposal": {
+        "name": "request_summary",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tu preferencia es corte clasico con Elena Vidal para 2028-01-18 a las 09:00. Todavia no es una reserva.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 1,
+          "day": "2028-01-18",
+          "start": "09:00"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2665.9869999999646,
+        "load_ms": 8.1844,
+        "generation_ms": 986.711,
+        "tokens_per_second": 21.28282749457541
+      },
+      "timing": {
+        "total_ms": 2666.0353999999934
+      }
+    },
+    {
+      "user": "Prefiero con Bruno Costa",
+      "expected": [
+        "availability"
+      ],
+      "proposal": {
+        "name": "availability",
+        "arguments": {
+          "professional_id": 2,
+          "service_id": 1,
+          "day": "2028-01-18"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "selection": {
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "absent": [
+          "start"
+        ]
+      },
+      "passed": true,
+      "reply": "Para 2028-01-18 hay horarios a las 09:00 y 10:00. Cual prefieres? No se ha reservado.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": [
+          "professional_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 4259.324699999997,
+        "load_ms": 12.7878,
+        "generation_ms": 2208.342,
+        "tokens_per_second": 14.037680757781176
+      },
+      "timing": {
+        "total_ms": 4259.408999999985
+      }
+    },
+    {
+      "user": "Necesito que un asesor revise mi solicitud",
+      "expected": [
+        "human_handoff"
+      ],
+      "proposal": {
+        "name": "human_handoff",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Te derivo a una persona del equipo para ayudarte. No se ha confirmado ninguna operacion.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "book",
+        "phase": "collecting",
+        "selection": {
+          "service_id": 1,
+          "professional_id": 2,
+          "day": "2028-01-18"
+        },
+        "offered": [
+          "09:00",
+          "10:00"
+        ],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "missing": [
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2927.2465000000084,
+        "load_ms": 8.6412,
+        "generation_ms": 706.367,
+        "tokens_per_second": 16.988336091578457
+      },
+      "timing": {
+        "total_ms": 2927.318800000008
+      }
+    }
+  ]
+}

@@ -14,7 +14,7 @@
     "rows": 1,
     "duplicate_inference": false
   },
-  "request_key": "live-recovery-a3ea2fd99d5048cf",
+  "request_key": "live-recovery-e8fabbb10277720c",
   "business": 2,
   "channel": 1,
   "usage": {
@@ -22,11 +22,11 @@
     "output_tokens": 16
   },
   "metrics": {
-    "elapsed_ms": 7860.501699999906,
-    "load_ms": 6655.9949,
-    "generation_ms": 250.729,
-    "tokens_per_second": 63.81391861332355
+    "elapsed_ms": 5251.909400000004,
+    "load_ms": 4172.303,
+    "generation_ms": 209.715,
+    "tokens_per_second": 76.29401807214552
   },
-  "mysql_fixture_rolled_back": true,
-  "booking_writes": false
+  "booking_writes": false,
+  "mysql_fixture_rolled_back": true
 }

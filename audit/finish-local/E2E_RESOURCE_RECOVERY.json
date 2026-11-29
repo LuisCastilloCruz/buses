@@ -1,0 +1,38 @@
+{
+  "commit": "098e46ffe4386473a9c44e4e19f0561f9b32866d",
+  "suite": "finish-validation-20261128-185554",
+  "real_ollama": true,
+  "real_mysql": true,
+  "outbox": "simulated_sent",
+  "external_services": false,
+  "keep_alive": 0,
+  "businesses": [
+    {
+      "host": "dental",
+      "assertions": 42,
+      "passed": true,
+      "public_evidence": "public-e2e\\E2E_dental_20261128_190032.json",
+      "source_sha256": "f561b016ab04c48e77e6a6e4504605101cc946d2a43253df4f544e7da5177e81"
+    },
+    {
+      "host": "tattoo",
+      "assertions": 42,
+      "passed": true,
+      "public_evidence": "public-e2e\\E2E_tattoo_20261128_190406.json",
+      "source_sha256": "37e32017f1c4ccb26625f21ec0e74f2202ebc91141e72a89c07d1010feb57b64"
+    },
+    {
+      "host": "cuarta",
+      "assertions": 42,
+      "passed": true,
+      "public_evidence": "public-e2e\\E2E_cuarta_20261128_190629.json",
+      "source_sha256": "62572ff343250fec68df6e82984fb161b40dc51990972027016257a06016670c"
+    }
+  ],
+  "recovery": "NATIVE_RECOVERY_REAL.json",
+  "minimum_observed_free_MiB": 4051.5,
+  "prior_failures_preserved": [
+    "finish-validation-20261128-183707",
+    "finish-validation-20261128-185009"
+  ]
+}

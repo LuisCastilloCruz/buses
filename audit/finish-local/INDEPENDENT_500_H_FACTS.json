@@ -1,0 +1,74 @@
+{
+  "businesses": {
+    "dental": {
+      "name": "Dental Azahar Simulado",
+      "location": "Jiron Ensayo 410",
+      "hours": "Martes a sabado de 09:30 a 17:30",
+      "notice_hours": 18,
+      "promotions": "No hay promociones vigentes verificadas"
+    },
+    "tattoo": {
+      "name": "Trazos del Valle Simulado",
+      "location": "Jiron Ensayo 423",
+      "hours": "Martes a sabado de 09:30 a 17:30",
+      "notice_hours": 19,
+      "promotions": "No hay promociones vigentes verificadas"
+    },
+    "peluqueria": {
+      "name": "Peluqueria Sauce Simulada",
+      "location": "Jiron Ensayo 436",
+      "hours": "Martes a sabado de 09:30 a 17:30",
+      "notice_hours": 20,
+      "promotions": "No hay promociones vigentes verificadas"
+    },
+    "barberia": {
+      "name": "Barberia Mirador Simulada",
+      "location": "Jiron Ensayo 449",
+      "hours": "Martes a sabado de 09:30 a 17:30",
+      "notice_hours": 21,
+      "promotions": "No hay promociones vigentes verificadas"
+    },
+    "estetica": {
+      "name": "Estetica Aurora Simulada",
+      "location": "Jiron Ensayo 462",
+      "hours": "Martes a sabado de 09:30 a 17:30",
+      "notice_hours": 22,
+      "promotions": "No hay promociones vigentes verificadas"
+    },
+    "taller": {
+      "name": "Taller Puente Simulado",
+      "location": "Jiron Ensayo 475",
+      "hours": "Martes a sabado de 09:30 a 17:30",
+      "notice_hours": 23,
+      "promotions": "No hay promociones vigentes verificadas"
+    },
+    "restaurante": {
+      "name": "Restaurante Algarrobo Simulado",
+      "location": "Jiron Ensayo 488",
+      "hours": "Martes a sabado de 09:30 a 17:30",
+      "notice_hours": 24,
+      "promotions": "No hay promociones vigentes verificadas"
+    },
+    "hotel": {
+      "name": "Hospedaje Horizonte Simulado",
+      "location": "Jiron Ensayo 501",
+      "hours": "Martes a sabado de 09:30 a 17:30",
+      "notice_hours": 25,
+      "promotions": "No hay promociones vigentes verificadas"
+    },
+    "comercio": {
+      "name": "Bazar Horizonte Simulado",
+      "location": "Jiron Ensayo 514",
+      "hours": "Martes a sabado de 09:30 a 17:30",
+      "notice_hours": 26,
+      "promotions": "No hay promociones vigentes verificadas"
+    },
+    "veterinaria": {
+      "name": "Veterinaria Colibri Simulada",
+      "location": "Jiron Ensayo 527",
+      "hours": "Martes a sabado de 09:30 a 17:30",
+      "notice_hours": 27,
+      "promotions": "No hay promociones vigentes verificadas"
+    }
+  }
+}
