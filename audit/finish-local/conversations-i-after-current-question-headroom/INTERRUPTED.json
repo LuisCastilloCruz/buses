@@ -1,0 +1,6 @@
+{
+  "reason": "Known regression interrupted after new documentary-tool side effects: clinical request and business name. Owned evaluator stopped, database resumed successfully.",
+  "persisted_turns": 72,
+  "passed": 69,
+  "not_approved": true
+}

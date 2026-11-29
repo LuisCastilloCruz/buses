@@ -1,0 +1,6 @@
+{
+  "reason": "Resource guard before request after12successful turns; not model quality failure.",
+  "persisted_turns": 12,
+  "passed": 12,
+  "not_approved": true
+}

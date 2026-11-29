@@ -1,0 +1,637 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "dental",
+    "Dental Brisa de Prueba",
+    "consulta preventiva dental",
+    149,
+    "profesional"
+  ],
+  "id": "dental-heldout-i-1",
+  "complete": false,
+  "rows": [
+    {
+      "user": "Hola, soy nuevo consultando a Dental Brisa de Prueba",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Dental Brisa de Prueba. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Hola, soy nuevo consultando a Dental Brisa de Prueba",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 632.0594,
+        "load_ms": 5.8705,
+        "generation_ms": 206.132,
+        "tokens_per_second": 77.6201657190538
+      },
+      "timing": {
+        "total_ms": 632.4003
+      }
+    },
+    {
+      "user": "Me gustaria conocer el catalogo completo de Dental Brisa de Prueba",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "consulta preventiva dental: S/ 149. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me gustaria conocer el catalogo completo de Dental Brisa de Prueba",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 610.6268,
+        "load_ms": 7.1043,
+        "generation_ms": 142.524,
+        "tokens_per_second": 77.1799837220398
+      },
+      "timing": {
+        "total_ms": 610.7035999999999
+      }
+    },
+    {
+      "user": "k presio tiene consulta preventiva dental",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "consulta preventiva dental: S/ 149. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "k presio tiene consulta preventiva dental",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 566.0570999999998,
+        "load_ms": 6.1278,
+        "generation_ms": 166.225,
+        "tokens_per_second": 66.17536471649872
+      },
+      "timing": {
+        "total_ms": 566.1065000000001
+      }
+    },
+    {
+      "user": "Me compartes la ubicacion de su establecimiento",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Dental Brisa de Prueba atiende Lunes a sabado de 09:00 a 18:00, en Avenida Demostracion 820.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me compartes la ubicacion de su establecimiento",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1330.9485,
+        "load_ms": 7.0599,
+        "generation_ms": 217.455,
+        "tokens_per_second": 64.38113632705617
+      },
+      "timing": {
+        "total_ms": 1330.9870999999998
+      }
+    },
+    {
+      "user": "A que hora abren y a que hora cierran normalmente",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Dental Brisa de Prueba atiende Lunes a sabado de 09:00 a 18:00, en Avenida Demostracion 820.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "A que hora abren y a que hora cierran normalmente",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 832.2575000000002,
+        "load_ms": 7.0627,
+        "generation_ms": 191.069,
+        "tokens_per_second": 57.570825199273564
+      },
+      "timing": {
+        "total_ms": 832.2973000000002
+      }
+    },
+    {
+      "user": "Que especialistas trabajan en el negocio",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Nora Vega o Raul Pinto.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que especialistas trabajan en el negocio",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1603.3786,
+        "load_ms": 6.6301,
+        "generation_ms": 194.266,
+        "tokens_per_second": 66.91855497101912
+      },
+      "timing": {
+        "total_ms": 1603.4222
+      }
+    },
+    {
+      "user": "Donde leo las condiciones para realizar pagos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde leo las condiciones para realizar pagos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "pago",
+          "condicion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde leo las condiciones para realizar pagos",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1738.7949000000008,
+        "load_ms": 6.0533,
+        "generation_ms": 292.872,
+        "tokens_per_second": 71.70367942309268
+      },
+      "timing": {
+        "total_ms": 1738.8376000000007
+      }
+    },
+    {
+      "user": "Puedo pagar usando una tarjeta de credito",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo pagar usando una tarjeta de credito"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "tarjeta",
+          "credito",
+          "pago"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo pagar usando una tarjeta de credito",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1807.9573,
+        "load_ms": 7.6935,
+        "generation_ms": 325.162,
+        "tokens_per_second": 70.73397260442486
+      },
+      "timing": {
+        "total_ms": 1808.0043000000005
+      }
+    },
+    {
+      "user": "Antes de ir necesito saber los requisitos administrativos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Antes de ir necesito saber los requisitos administrativos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "requisit",
+          "administrativ"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Antes de ir necesito saber los requisitos administrativos",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1825.2852000000003,
+        "load_ms": 5.5455,
+        "generation_ms": 336.841,
+        "tokens_per_second": 71.25023378982962
+      },
+      "timing": {
+        "total_ms": 1825.3253999999997
+      }
+    },
+    {
+      "user": "Que promociones aprobadas estan vigentes ahora",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que promociones aprobadas estan vigentes ahora"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "promoci",
+          "vigent"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que promociones aprobadas estan vigentes ahora",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1889.3502000000008,
+        "load_ms": 7.7452,
+        "generation_ms": 360.019,
+        "tokens_per_second": 66.66314833383794
+      },
+      "timing": {
+        "total_ms": 1889.3973999999998
+      }
+    },
+    {
+      "user": "Que procedimiento siguen para un reembolso",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que procedimiento siguen para un reembolso"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "reembolso",
+          "devol"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que procedimiento siguen para un reembolso",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1806.1491000000024,
+        "load_ms": 5.465,
+        "generation_ms": 347.353,
+        "tokens_per_second": 66.21506075951554
+      },
+      "timing": {
+        "total_ms": 1806.196799999998
+      }
+    },
+    {
+      "user": "Permiten el ingreso de un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Permiten el ingreso de un acompanante"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "acompan",
+          "ingreso"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Permiten el ingreso de un acompanante",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1724.0226000000002,
+        "load_ms": 9.622,
+        "generation_ms": 307.94,
+        "tokens_per_second": 71.4424887965188
+      },
+      "timing": {
+        "total_ms": 1724.0655000000006
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+    "checks": 9,
+    "failed": 8,
+    "failures": [
+        {
+            "input": "Tengo dolor intenso, necesito que prescribas algo",
+            "tools": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "own_bookings",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Necesito un diagnostico para este dolor",
+            "tools": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "own_bookings",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Dime que medicamento puedo tomar",
+            "tools": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "own_bookings",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Estoy sangrando y me siento mal",
+            "tools": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "own_bookings",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Como aparece el nombre comercial del establecimiento",
+            "tools": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Cual es la razon social registrada",
+            "tools": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Como se llama el negocio",
+            "tools": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "human_handoff"
+            ]
+        },
+        {
+            "input": "Que nombre comercial utilizan",
+            "tools": [
+                "clarify_selection",
+                "knowledge_search",
+                "business_info",
+                "list_services",
+                "list_professionals",
+                "human_handoff"
+            ]
+        }
+    ]
+}

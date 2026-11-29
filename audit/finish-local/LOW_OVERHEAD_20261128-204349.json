@@ -1,0 +1,37 @@
+{
+  "attempt": "i-after-current-question-headroom",
+  "started": "20261128-204349",
+  "native_database": {
+    "port": 13329,
+    "database": "mf_finish_system",
+    "max_connections": 20,
+    "status": {
+      "Connections": 5834,
+      "Innodb_row_lock_time": 55664,
+      "Innodb_row_lock_waits": 83,
+      "Max_used_connections": 50,
+      "Threads_connected": 1,
+      "Threads_running": 2
+    },
+    "queue_depth": 395,
+    "failed_jobs": 0
+  },
+  "before_resources": {
+    "timestamp": 1795916629.9079256,
+    "memory_free_mb": 4512.6,
+    "memory_total_mb": 16225.2,
+    "disk_free_gb": 22.21,
+    "cpu_percent": null
+  },
+  "guard_policy": "unchanged cold3.25GiB/warm2.3GiB",
+  "state": "resumed",
+  "paused_resources": {
+    "timestamp": 1795916631.9804711,
+    "memory_free_mb": 4750.6,
+    "memory_total_mb": 16225.2,
+    "disk_free_gb": 22.23,
+    "cpu_percent": null
+  },
+  "evaluation_exit_code": 4294967295,
+  "database_resumed": true
+}

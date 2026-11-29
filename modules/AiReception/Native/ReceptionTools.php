@@ -9,7 +9,7 @@ final class ReceptionTools {
   return $tools;
  }
  public function availableDefinitions(array $selection,string $text='',array $state=[],bool $booking=true):array {
-  $act=ReceptionAct::kind($text);
+  $act=self::clinical($text)?'human':ReceptionAct::kind($text);
   if($act==='service_inquiry')$act=in_array('service_id',$state['explicit_fields']??[],true)?'catalogue':'knowledge';
   if($booking&&!empty($state['clarification_fields'])&&in_array($act,['booking','other'],true)){
    $map=['service_id'=>'service','professional_id'=>'professional','day'=>'day','start'=>'time'];$ask=[];
@@ -73,7 +73,7 @@ final class ReceptionTools {
   if(!$tools){foreach($this->definitions() as $tool)if($tool['name']==='human_handoff')$tools[]=$tool;}
   return $tools;
  }
- public static function clinical(string $text):bool {return (bool)preg_match('/diagnost|prescri|medicamento|receta|dolor|sangrad|urgencia|emergencia|no puedo respirar|desmayo|hinchaz/iu',$text);}
+ public static function clinical(string $text):bool {return (bool)preg_match('/diagnost|prescri|medicamento|receta|dolor|sangra|urgencia|emergencia|no puedo respirar|desmayo|hinchaz/iu',$text);}
  public function run(string $name,array $arguments,int $person,?int $conversation=null):array {
   $access=app(Access::class);$access->require('aireception','conversations');$business=$access->business();$actor=(int)auth('web')->id();$db=app('db')->connection('tenant');
   if(!$db->table('persons')->where('type','customers')->where('id',$person)->exists())abort(404);

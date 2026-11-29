@@ -2,7 +2,7 @@
 export function response(c,call){
  const p=c.profile,s=c.state.selection||{},facts=c.facts||{},professionals=c.professionals||[{id:1,name:'Ana'},{id:2,name:'Luis'}];
  switch(call?.name){
- case 'greeting':return `Hola, soy Recepcion de ${p[1]}. En que puedo ayudarte?`;
+ case 'greeting':return c.index>0?'\u00bfEn qu\u00e9 puedo ayudarte?':`Hola, soy Recepcion de ${p[1]}. En que puedo ayudarte?`;
  case 'list_services':return `${p[2]}: S/ ${p[3]}. No hay promociones vigentes.`;
  case 'business_info':return `${p[1]} atiende ${facts.hours||'de lunes a viernes de 09:00 a 18:00'}, en ${facts.location||'Avenida Ficticia 100'}.`;
  case 'list_professionals':return 'Puedes consultar por '+professionals.map(x=>x.name).join(' o ')+'.';

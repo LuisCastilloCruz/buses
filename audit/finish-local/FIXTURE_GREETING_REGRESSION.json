@@ -1,0 +1,16 @@
+{
+  "before": {
+    "tests": 4,
+    "passed": 3,
+    "failed": 1,
+    "actual_later_reply": "Hola, soy Recepcion de Ficticio. En que puedo ayudarte?",
+    "expected": "¿En qué puedo ayudarte?"
+  },
+  "cause": "Synthetic response fixture always greeted; native ReceptionTools checks incoming message count. Product expectations not weakened.",
+  "status": "fixture unit checks passed; native equivalence test added",
+  "after": {
+    "tests": 4,
+    "passed": 4,
+    "failed": 0
+  }
+}

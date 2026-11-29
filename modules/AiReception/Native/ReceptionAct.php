@@ -50,7 +50,7 @@ final class ReceptionAct {
   if(preg_match('/garantia|cobertura|accesibilidad|movilidad reducida|silla de ruedas|\brampa\b|acompanante/',$t))return 'knowledge';
   // Document subjects override interrogatives such as where/how and action nouns.
   if(preg_match('/politic|requisit|estacionamiento|documento|condiciones|reglamento|promoci|descuento|oferta/',$t))return 'knowledge';
-  if(preg_match('/direcc|ubicaci|localiz|ubicad|donde|horario general|en que horario|horario atienden|abren|cierran/',$t))return 'information';
+  if(preg_match('/nombre.*(?:comercial|negocio|empresa|establecimiento)|razon social|como se llama (?:el|la) (?:negocio|empresa|establecimiento)|direcc|ubicaci|localiz|ubicad|donde|horario general|en que horario|horario atienden|abren|cierran/',$t))return 'information';
   if(preg_match('/precio|presio|cuesta|cuestan|costo|tarifa|cuanto (?:vale|sale|cobran)/',$t))return 'catalogue';
   // An explicit availability subject takes precedence over a reference to selected preferences.
   if(preg_match('/disponibilidad|horarios?.*(?:disponib|elegir|libres|opciones)/u',$t))return 'availability';

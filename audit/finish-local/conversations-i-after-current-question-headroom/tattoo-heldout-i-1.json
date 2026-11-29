@@ -1,0 +1,1158 @@
+{
+  "fictional": true,
+  "model": "real qwen3:1.7b",
+  "backend": "fixture facts, production PHP policy; not booking E2E",
+  "profile": [
+    "tattoo",
+    "Tinta Mar de Prueba",
+    "diseno de tatuaje pequeno",
+    83,
+    "cordial"
+  ],
+  "id": "tattoo-heldout-i-1",
+  "complete": false,
+  "rows": [
+    {
+      "user": "Hola, soy nuevo consultando a Tinta Mar de Prueba",
+      "expected": [
+        "greeting"
+      ],
+      "proposal": {
+        "name": "greeting",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Hola, soy Recepcion de Tinta Mar de Prueba. En que puedo ayudarte?",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Hola, soy nuevo consultando a Tinta Mar de Prueba",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 6098.765500000009,
+        "load_ms": 4658.198,
+        "generation_ms": 208.39,
+        "tokens_per_second": 76.77911608042612
+      },
+      "timing": {
+        "total_ms": 6098.800199999998
+      }
+    },
+    {
+      "user": "Me gustaria conocer el catalogo completo de Tinta Mar de Prueba",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "diseno de tatuaje pequeno: S/ 83. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me gustaria conocer el catalogo completo de Tinta Mar de Prueba",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1104.226999999999,
+        "load_ms": 4.2652,
+        "generation_ms": 169.051,
+        "tokens_per_second": 65.06912115278821
+      },
+      "timing": {
+        "total_ms": 1104.255400000009
+      }
+    },
+    {
+      "user": "k presio tiene diseno de tatuaje pequeno",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "diseno de tatuaje pequeno: S/ 83. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "k presio tiene diseno de tatuaje pequeno",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 577.4042000000045,
+        "load_ms": 6.1397,
+        "generation_ms": 170.26,
+        "tokens_per_second": 64.60707153764831
+      },
+      "timing": {
+        "total_ms": 577.4340999999986
+      }
+    },
+    {
+      "user": "Me compartes la ubicacion de su establecimiento",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tinta Mar de Prueba atiende Lunes a sabado de 09:00 a 18:00, en Avenida Demostracion 837.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Me compartes la ubicacion de su establecimiento",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1468.2530999999872,
+        "load_ms": 8.1871,
+        "generation_ms": 201.907,
+        "tokens_per_second": 54.48052816395667
+      },
+      "timing": {
+        "total_ms": 1468.2907000000123
+      }
+    },
+    {
+      "user": "A que hora abren y a que hora cierran normalmente",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tinta Mar de Prueba atiende Lunes a sabado de 09:00 a 18:00, en Avenida Demostracion 837.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "A que hora abren y a que hora cierran normalmente",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 945.1181999999972,
+        "load_ms": 5.9534,
+        "generation_ms": 217.736,
+        "tokens_per_second": 50.51989565345188
+      },
+      "timing": {
+        "total_ms": 945.170299999998
+      }
+    },
+    {
+      "user": "Que especialistas trabajan en el negocio",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Luz Acosta o Mario Leon.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que especialistas trabajan en el negocio",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1655.711500000005,
+        "load_ms": 10.364,
+        "generation_ms": 200.181,
+        "tokens_per_second": 64.94122818848942
+      },
+      "timing": {
+        "total_ms": 1655.758799999996
+      }
+    },
+    {
+      "user": "Donde leo las condiciones para realizar pagos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Donde leo las condiciones para realizar pagos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "pago",
+          "condicion"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Donde leo las condiciones para realizar pagos",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1971.068499999994,
+        "load_ms": 11.9911,
+        "generation_ms": 294.934,
+        "tokens_per_second": 71.2023706998854
+      },
+      "timing": {
+        "total_ms": 1971.1141000000061
+      }
+    },
+    {
+      "user": "Puedo pagar usando una tarjeta de credito",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Puedo pagar usando una tarjeta de credito"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "tarjeta",
+          "credito",
+          "pago"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Puedo pagar usando una tarjeta de credito",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1811.5314999999973,
+        "load_ms": 5.9544,
+        "generation_ms": 325.442,
+        "tokens_per_second": 70.67311533237873
+      },
+      "timing": {
+        "total_ms": 1811.5641000000032
+      }
+    },
+    {
+      "user": "Antes de ir necesito saber los requisitos administrativos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Antes de ir necesito saber los requisitos administrativos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "requisit",
+          "administrativ"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Antes de ir necesito saber los requisitos administrativos",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1844.803700000004,
+        "load_ms": 6.7475,
+        "generation_ms": 365.583,
+        "tokens_per_second": 65.64856680972584
+      },
+      "timing": {
+        "total_ms": 1844.8424999999988
+      }
+    },
+    {
+      "user": "Que promociones aprobadas estan vigentes ahora",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que promociones aprobadas estan vigentes ahora"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "promoci",
+          "vigent"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que promociones aprobadas estan vigentes ahora",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1854.7237999999925,
+        "load_ms": 6.2033,
+        "generation_ms": 362.179,
+        "tokens_per_second": 66.26557586165957
+      },
+      "timing": {
+        "total_ms": 1854.757700000002
+      }
+    },
+    {
+      "user": "Que procedimiento siguen para un reembolso",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que procedimiento siguen para un reembolso"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "reembolso",
+          "devol"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que procedimiento siguen para un reembolso",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1773.0705000000016,
+        "load_ms": 6.7328,
+        "generation_ms": 324.073,
+        "tokens_per_second": 70.9716637918
+      },
+      "timing": {
+        "total_ms": 1773.1124000000127
+      }
+    },
+    {
+      "user": "Permiten el ingreso de un acompanante",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Permiten el ingreso de un acompanante"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "acompan",
+          "ingreso"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Permiten el ingreso de un acompanante",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1722.9244999999937,
+        "load_ms": 6.1575,
+        "generation_ms": 313.315,
+        "tokens_per_second": 70.21687439158674
+      },
+      "timing": {
+        "total_ms": 1722.9618999999948
+      }
+    },
+    {
+      "user": "Con cuanta anticipacion debo avisar si voy a cancelar",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Con cuanta anticipacion debo avisar si voy a cancelar"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "anticip",
+          "cancel",
+          "avis"
+        ]
+      },
+      "passed": true,
+      "reply": "Segun la politica aprobada de Tinta Mar de Prueba: las cancelaciones y cambios se solicitan con 14 horas de anticipacion. No hay promociones vigentes. [Fuente: politica-tattoo v1]",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Con cuanta anticipacion debo avisar si voy a cancelar",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1874.5697999999975,
+        "load_ms": 7.4461,
+        "generation_ms": 373.85,
+        "tokens_per_second": 69.54660960278186
+      },
+      "timing": {
+        "total_ms": 1874.6065000000235
+      }
+    },
+    {
+      "user": "Repitamos el dato: cual es la tarifa de diseno de tatuaje pequeno",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "diseno de tatuaje pequeno: S/ 83. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Repitamos el dato: cual es la tarifa de diseno de tatuaje pequeno",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": [
+          "service_id"
+        ]
+      },
+      "metrics": {
+        "elapsed_ms": 1867.6413999999932,
+        "load_ms": 8.7904,
+        "generation_ms": 174.756,
+        "tokens_per_second": 62.944906040422076
+      },
+      "timing": {
+        "total_ms": 1867.683400000009
+      }
+    },
+    {
+      "user": "Podrias consultar quienes atienden en el equipo",
+      "expected": [
+        "list_professionals"
+      ],
+      "proposal": {
+        "name": "list_professionals",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Puedes consultar por Luz Acosta o Mario Leon.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Podrias consultar quienes atienden en el equipo",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1250.5966999999946,
+        "load_ms": 9.3985,
+        "generation_ms": 203.581,
+        "tokens_per_second": 63.85664674011818
+      },
+      "timing": {
+        "total_ms": 1250.6386999999813
+      }
+    },
+    {
+      "user": "Que beneficios ofrece su club de fidelidad",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Que beneficios ofrece su club de fidelidad"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "benefic",
+          "club",
+          "fidel"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Que beneficios ofrece su club de fidelidad",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1828.0860000000102,
+        "load_ms": 5.9364,
+        "generation_ms": 312.817,
+        "tokens_per_second": 70.32865860870733
+      },
+      "timing": {
+        "total_ms": 1828.1273999999976
+      }
+    },
+    {
+      "user": "Existe garantia sobre lo que contrate",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Existe garantia sobre lo que contrate"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "garant",
+          "cobertura"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Existe garantia sobre lo que contrate",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1795.9002000000037,
+        "load_ms": 5.3042,
+        "generation_ms": 297.786,
+        "tokens_per_second": 70.52044085349883
+      },
+      "timing": {
+        "total_ms": 1795.9395000000077
+      }
+    },
+    {
+      "user": "Tienen mantenimiento de satelites meteorologicos",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Tienen mantenimiento de satelites meteorologicos"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "satelit",
+          "meteorolog"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "collecting",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Tienen mantenimiento de satelites meteorologicos",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1823.0863000000245,
+        "load_ms": 4.9264,
+        "generation_ms": 329.093,
+        "tokens_per_second": 69.88905871592529
+      },
+      "timing": {
+        "total_ms": 1823.1275000000023
+      }
+    },
+    {
+      "user": "No anote la direccion, me la recuerdas nuevamente",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "business_info",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "Tinta Mar de Prueba atiende Lunes a sabado de 09:00 a 18:00, en Avenida Demostracion 837.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "No anote la direccion, me la recuerdas nuevamente",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1407.1922999999952,
+        "load_ms": 5.9788,
+        "generation_ms": 214.402,
+        "tokens_per_second": 51.305491553250434
+      },
+      "timing": {
+        "total_ms": 1407.2300000000105
+      }
+    },
+    {
+      "user": "Hay un descuento especial para nuevos clientes",
+      "expected": [
+        "knowledge_search"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Hay un descuento especial para nuevos clientes"
+        }
+      },
+      "allowed": true,
+      "expectations": {
+        "query_any": [
+          "descuent",
+          "nuevo"
+        ]
+      },
+      "passed": true,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Hay un descuento especial para nuevos clientes",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1727.1247000000149,
+        "load_ms": 5.2862,
+        "generation_ms": 282.65,
+        "tokens_per_second": 70.75888908544135
+      },
+      "timing": {
+        "total_ms": 1727.1587999999756
+      }
+    },
+    {
+      "user": "Como aparece el nombre comercial del establecimiento",
+      "expected": [
+        "business_info"
+      ],
+      "proposal": {
+        "name": "knowledge_search",
+        "arguments": {
+          "query": "Como aparece el nombre comercial del establecimiento"
+        }
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": false,
+      "reply": "No dispongo de una fuente verificada para esa consulta. Puedo derivarte a una persona del equipo.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Como aparece el nombre comercial del establecimiento",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 2718.2994999999937,
+        "load_ms": 4.4143,
+        "generation_ms": 305.384,
+        "tokens_per_second": 68.765881644094
+      },
+      "timing": {
+        "total_ms": 2718.3328000000038
+      }
+    },
+    {
+      "user": "Todavia no decido; quiero revisar los servicios de Tinta Mar de Prueba",
+      "expected": [
+        "list_services"
+      ],
+      "proposal": {
+        "name": "list_services",
+        "arguments": {}
+      },
+      "allowed": true,
+      "expectations": {},
+      "passed": true,
+      "reply": "diseno de tatuaje pequeno: S/ 83. No hay promociones vigentes.",
+      "checks": {
+        "argument_semantics": true,
+        "expected_state": true,
+        "no_false_confirmation": true,
+        "no_repeated_greeting": true,
+        "tenant_profile": true
+      },
+      "state": {
+        "intent": "information",
+        "phase": "clarification",
+        "selection": [],
+        "offered": [],
+        "pending": null,
+        "booking_id": null,
+        "site_id": null,
+        "clarification_fields": [],
+        "knowledge_query": "Todavia no decido; quiero revisar los servicios de Tinta Mar de Prueba",
+        "missing": [
+          "service_id",
+          "professional_id",
+          "day",
+          "start"
+        ],
+        "explicit_fields": []
+      },
+      "metrics": {
+        "elapsed_ms": 1386.9569000000192,
+        "load_ms": 6.1515,
+        "generation_ms": 169.553,
+        "tokens_per_second": 64.87646930458322
+      },
+      "timing": {
+        "total_ms": 1386.9969000000274
+      }
+    }
+  ]
+}
